@@ -1,0 +1,15 @@
+{
+ "style": "kamus",
+ "seed": 29,
+ "series": "KAMUS WARGA 60 DETIK",
+ "part": "PART 1",
+ "slides": [
+  {"type": "cover", "kicker": "Sering muncul di berita, jarang dijelaskan", "title": "Interpelasi, angket, apa bedanya?", "words": ["interpelasi", "angket", "menyatakan pendapat"], "sub": "3 hak DPRD kota dalam 60 detik. Geser, lalu tebak: mana yang paling \"keras\"?"},
+  {"type": "trio", "title": "DPRD kota punya 3 hak ini", "rows": [["1", "Interpelasi", "bertanya secara resmi"], ["2", "Angket", "menyelidiki"], ["3", "Menyatakan pendapat", "menyimpulkan dan memberi rekomendasi"]], "body": "Urutan mudahnya: tanya dulu, selidiki bila perlu, lalu sampaikan sikap.", "source": "Sumber: UU 23/2014 tentang Pemerintahan Daerah, Pasal 159 ayat (1)"},
+  {"type": "entry", "letter": "I", "word": "interpelasi", "syll": "in·ter·pe·la·si", "cls": "n. hak DPRD", "icon": "ask", "defs": ["Hak DPRD kabupaten/kota meminta keterangan kepada wali kota tentang kebijakan yang penting, strategis, dan berdampak luas bagi masyarakat."], "warga": "Pak Wali, tolong jelaskan: kenapa kebijakan ini diambil?", "source": "Sumber: UU 23/2014 Pasal 159 ayat (2)"},
+  {"type": "entry", "letter": "A", "word": "angket", "syll": "ang·ket", "cls": "n. hak DPRD", "icon": "search", "defs": ["Hak DPRD kabupaten/kota melakukan penyelidikan terhadap kebijakan pemerintah daerah yang penting, strategis, berdampak luas, dan diduga bertentangan dengan peraturan."], "warga": "Mari kita periksa: kebijakan ini sesuai aturan atau tidak?", "source": "Sumber: UU 23/2014 Pasal 159 ayat (3)"},
+  {"type": "entry", "letter": "M", "word": "menyatakan pendapat", "syll": "me·nya·ta·kan  pen·da·pat", "cls": "n. hak DPRD", "icon": "scale", "defs": ["Hak DPRD menyatakan pendapat atas kebijakan wali kota atau kejadian luar biasa di daerah, disertai rekomendasi penyelesaiannya.", "Bisa juga sebagai tindak lanjut interpelasi dan angket."], "warga": "Ini kesimpulan kami, dan ini usulan jalan keluarnya.", "source": "Sumber: UU 23/2014 Pasal 159 ayat (4)"},
+  {"type": "compare", "title": "Salah kaprah yang sering terdengar", "wrong": "Kalau DPRD pakai hak angket, berarti pasti ada yang salah.", "right": "Angket berangkat dari DUGAAN. Hasil penyelidikanlah yang menentukan, bukan kabar di grup WA.", "body": "Ketiganya hak lembaga DPRD. Tiap anggota punya hak sendiri, misalnya mengajukan pertanyaan serta menyampaikan usul dan pendapat (Pasal 160).", "source": "Sumber: UU 23/2014 Pasal 159 ayat (3) & Pasal 160"},
+  {"type": "closing", "title": "Istilah apa yang bikin kamu bingung?", "items": ["Tulis di komentar, satu kata saja", "Yang paling banyak diminta jadi Part 2", "Simpan, biar tidak bingung saat baca berita"], "cta": "Follow untuk Kamus Warga Part 2 minggu depan!"}
+ ]
+}
