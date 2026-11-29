@@ -10,6 +10,7 @@
 | 2026-11-27 18:00 | dunia (Jumat) | dunia + sampul renderer (Canva kuota habis) | KTT Iklim Dunia Gagal Sepakat. Lalu Kita? (COP31 Antalya) | 443805607 |
 | 2026-11-28 10:00 | kerja nyata | aspirasi + 9 foto (gaya photostory baru) | Reses Dapil 1: Malam Itu, Giliran Warga yang Bicara (+ edukasi reses PP 12/2018 Pasal 87–88) | 444638961 |
 | 2026-11-28 18:00 | Binjai Punya Cerita #1 (Sabtu) | gaya poster/majalah baru (tools/poster.py) | Kenapa Kota Kita Bernama Binjai? | 445180582 |
+| 2026-11-29 10:00 | Kamus Warga 60 Detik Part 1 (Minggu) | aspirasi + gaya KAMUS baru (tools/kamus.py) | Interpelasi, angket, apa bedanya? (3 hak DPRD kab/kota, UU 23/2014 Pasal 159-160) | 445972121 |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
 - Season 1 video (Nov 2026): syarat usulan/aspirasi gagal, jalur keluhan resmi vs grup WA, jadwal anggaran & Musrenbang, pokir bukan jatah dewan, pengawasan proyek oleh warga, Perda & partisipasi, menulis surat aspirasi yang kuat, menggalang suara warga, hak informasi publik/PPID, pengisian jabatan wapres (edisi khusus), season finale perjalanan aspirasi
@@ -17,4 +18,5 @@
 - Carousel: Benar atau Salah #1 (mitos layanan publik), RAPBD 2027 & Perkim, FKDM, COP31 gagal sepakat (27 Nov 2026: fosil, dana iklim US$120 M, COP32 Ethiopia)
 - Reses (28 Nov 2026): apa itu reses, 3 masa persidangan, maks 6 hari kerja, wajib lapor ke Pimpinan DPRD — Kamus Warga 'reses' jangan diulang dengan isi yang sama
 - Binjai Punya Cerita #1 (28 Nov 2026): asal nama pohon binjai di tepi Sungai Bingai, 22 km dari Medan, dulu ibu kota Langkat, 5 kecamatan/37 kelurahan, Kota Rambutan
+- Kamus Warga Part 1 (29 Nov 2026): hak interpelasi, angket, menyatakan pendapat DPRD kab/kota (Pasal 159), hak anggota (Pasal 160), salah kaprah 'angket = pasti salah'. Part 2 dari istilah yang diminta warga di komentar.
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
