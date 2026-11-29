@@ -1,0 +1,15 @@
+{
+ "style": "berita",
+ "seed": 6,
+ "label": "INFO PENTING MINGGU INI",
+ "ticker": "UMK 2027 Kota Binjai masih USULAN · ditetapkan lewat SK Gubernur Sumut · berlaku Januari 2027",
+ "slides": [
+  {"type": "cover", "tag": "EKONOMI WARGA · KOTA BINJAI", "big": "Rp3,61 JUTA", "biglabel": "Usulan UMK Kota Binjai 2027", "title": "Gaji minimum Binjai 2027 naik berapa?", "sub": "Angkanya sudah diusulkan ke Pemprov Sumut. Geser untuk tahu: siapa yang berhak, dan apa yang harus dilakukan kalau dibayar di bawahnya."},
+  {"type": "number", "tag": "ANGKA USULAN", "big": "+7,21%", "label": "Rp3.610.740,12 per bulan", "body": "Itu usulan UMK Kota Binjai untuk 2027. Kenaikan 7,21% ini termasuk yang paling tinggi di antara daerah yang mengusulkan UMK di Sumatera Utara.", "source": "Sumber: detikSumut & Sumut Pos (26/11/2026), data Disnaker Sumut"},
+  {"type": "bars", "tag": "BANDINGKAN", "title": "Binjai di antara tetangganya", "highlight": "Binjai", "bars": [["Medan", 4595310, "usulan UMK 2027"], ["Deli Serdang", 4288986, "usulan UMK 2027"], ["Binjai", 3610740, "usulan UMK 2027"], ["Langkat", 3599749, "usulan UMK 2027"], ["UMP Sumut", 3410000, "UMP 2027 (batas provinsi)"]], "note": "Daerah tanpa Dewan Pengupahan memakai UMP Sumut 2027: Rp3.410.000 (naik 5,61%).", "source": "Sumber: detikSumut & Sumut Pos (26/11/2026)"},
+  {"type": "steps", "tag": "MASIH USULAN", "title": "Belum final. Ini jalannya:", "steps": [["Diusulkan daerah", "Kota Binjai sudah mengirim usulan UMK 2027 ke Pemprov Sumut. Ada 23 kabupaten/kota yang mengusulkan."], ["Ditetapkan Gubernur", "Usulan diproses lalu ditetapkan lewat Surat Keputusan (SK) Gubernur Sumatera Utara."], ["Mulai berlaku", "UMK yang ditetapkan berlaku mulai Januari 2027. Pantau pengumuman resminya."]], "source": "Sumber: detikSumut & Sumut Pos (26/11/2026)"},
+  {"type": "steps", "tag": "SIAPA YANG BERHAK?", "title": "Tidak semua orang pakai angka UMK", "steps": [["Masa kerja di bawah 1 tahun", "Upah minimum berlaku bagi pekerja dengan masa kerja kurang dari 1 tahun di perusahaan itu (Pasal 88E ayat 1)."], ["Masa kerja 1 tahun atau lebih", "Upahnya berpedoman pada struktur dan skala upah yang wajib disusun perusahaan (Pasal 92)."], ["Usaha mikro dan kecil", "Dikecualikan dari UMK. Upahnya berdasarkan kesepakatan, dengan batas bawah yang diatur pemerintah (Pasal 90B)."]], "source": "Sumber: UU 13/2003 jo. UU 6/2023 (Cipta Kerja)"},
+  {"type": "rule", "tag": "ATURANNYA TEGAS", "title": "Kalau dibayar di bawah UMK?", "quote": "Pengusaha dilarang membayar upah lebih rendah dari upah minimum.", "pasal": "UU 13/2003 jo. UU 6/2023, Pasal 88E ayat (2)", "bad": "Diam saja karena takut, atau cuma mengeluh di grup WA.", "good": "Simpan slip gaji & bukti transfer, tanyakan ke HRD atau serikat pekerja, lalu adukan ke dinas ketenagakerjaan.", "source": "Sumber: UU 6/2023 (Cipta Kerja)"},
+  {"type": "closing", "title": "Naik 7,21%. Menurutmu cukup untuk biaya hidup di Binjai?", "items": ["A. Cukup", "B. Belum cukup", "C. Tergantung harga sembako tahun depan"], "cta": "Jawab A, B, atau C di komentar. Follow untuk kabar SK final!"}
+ ]
+}
