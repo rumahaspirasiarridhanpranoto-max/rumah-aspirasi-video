@@ -26,3 +26,7 @@
 - Bansos (30 Nov 2026, modul): IKD pintu masuk (QR petugas Dukcapil), perlinsos.kemensos.go.id daftar mandiri BPNT/PKH, Agen Perlinsos (agent-perlinsos.kemensos.go.id, sukarela, dilarang pungut biaya); cek status NIK di cekbansos.kemensos.go.id, data DTSEN, kosong ≠ tidak berhak, menu Usul (diri/keluarga/warga lain) & Sanggah di aplikasi Cek Bansos, jalur kelurahan, waspada link palsu/OTP. Belum dibahas: desil, nilai PKH/BPNT per tahap.
 - Pemutihan PKB Sumut (30 Nov 2026, hari terakhir): periode 2-30 Nov, 5 keringanan, bayar via SIGNAL/e-SAMSAT. Lanjutan wajar hanya bila ada program baru/perpanjangan resmi.
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
+
+## Bahan cadangan (belum dipakai)
+- Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
+- Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
