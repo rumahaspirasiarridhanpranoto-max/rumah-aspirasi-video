@@ -28,16 +28,16 @@
   {
    "type": "checklist",
    "bg": "yellow",
-   "title": "Cara ikut",
-   "hl": "ikut",
+   "title": "Cara ikut (2 bagian)",
+   "hl": "2 bagian",
    "items": [
-    "Tulis jawaban + CARA HITUNGNYA di komentar",
-    "1 akun = 1 jawaban (yang pertama dihitung)",
+    "A. Jawab soal + cara hitungnya",
+    "B. Buat 1 soal mirip pakai angkamu sendiri + jawabannya",
+    "Tulis A dan B dalam 1 komentar",
     "Batas: Minggu, 6 Des 2026 pukul 18.00 WIB",
-    "Usia minimal 17 tahun",
-    "Tidak wajib follow, like, atau share"
+    "Usia min. 17 tahun · tidak wajib follow/like/share"
    ],
-   "foot": "Jawaban tanpa cara hitung tidak dinilai."
+   "foot": "Bagian B tidak bisa dicontek, karena angkanya milikmu sendiri."
   },
   {
    "type": "checklist",
@@ -45,11 +45,12 @@
    "title": "Cara kami menilai",
    "hl": "menilai",
    "items": [
-    "Jawabannya benar",
-    "Cara hitungnya runtut & mudah dipahami orang lain",
-    "Ditulis sendiri, bukan salinan komentar lain"
+    "A benar dan cara hitungnya runtut",
+    "Soal B benar-benar mirip, angkanya baru, dan jawabannya tepat",
+    "Soal B tidak sama dengan peserta lain (kalau sama, yang lebih dulu yang dihitung)",
+    "Kalau lebih dari 5 yang lolos: 5 komentar paling awal yang menang"
    ],
-   "foot": "Dinilai tim Rumah Aspirasi. Tidak diundi."
+   "foot": "Soal B terbaik bisa jadi soal kuis berikutnya!"
   },
   {
    "type": "warn",
@@ -79,7 +80,7 @@
    "items": [
     "Pulpen + buku = Rp11.000. Buku Rp10.000 lebih mahal. Pulpennya berapa?"
    ],
-   "cta": "Tulis jawaban + cara hitungmu di komentar. Tantang temanmu yang paling jago hitung!"
+   "cta": "Tulis A (jawaban + cara) dan B (soal buatanmu) di komentar. Tantang temanmu!"
   }
  ]
 }

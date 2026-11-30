@@ -19,6 +19,11 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 4. Usia minimal 17 tahun.
 5. TIDAK wajib follow/like/share (aturan TikTok soal engagement buatan).
 
+## Anti-contek
+- Jawaban di komentar terlihat semua orang, jadi peserta wajib 2 bagian: A = jawaban + cara; B = membuat 1 soal mirip dengan angka/cerita sendiri + jawabannya. Bagian B tidak bisa disalin.
+- Soal B yang sama/hampir sama dengan peserta lain: hanya yang lebih dulu yang dihitung.
+- Bila yang lolos lebih dari kuota: urutan waktu komentar (paling awal menang). Rekam layar kolom komentar saat batas waktu sebagai bukti.
+
 ## Penilaian
 - Jawaban benar; cara/alasan runtut dengan bahasa sendiri; bukan salinan komentar lain.
 - Dinilai tim Rumah Aspirasi. Tidak diundi.
