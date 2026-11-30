@@ -1,6 +1,11 @@
-# Kuis Warga – Syarat & Ketentuan (S&K)
+# Kuis Asah Otak – Syarat & Ketentuan (S&K)
 
 Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan. Bentuknya KUIS (pemenang dinilai dari isi jawaban), BUKAN undian/acak, supaya tidak masuk kategori Undian Gratis Berhadiah yang wajib izin Kemensos.
+
+## Tema
+- Untuk meningkatkan SDM: logika, hitungan sehari-hari, bahasa, literasi keuangan pribadi, pengetahuan umum, keterampilan. BUKAN urusan pemerintahan/politik (permintaan pemilik, 30 Nov 2026).
+- Soal wajib punya satu jawaban benar yang bisa dibuktikan; peserta wajib menulis cara/alasannya.
+- Saat pengumuman pemenang, jelaskan pembahasan soal (pelajaran berpikirnya).
 
 ## Hadiah
 - Saldo GoPay Rp20.000 per pemenang, maksimal 5 pemenang per kuis.
@@ -15,7 +20,7 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 5. TIDAK wajib follow/like/share (aturan TikTok soal engagement buatan).
 
 ## Penilaian
-- Benar sesuai materi; alasan jelas dengan bahasa sendiri; bukan salinan komentar lain.
+- Jawaban benar; cara/alasan runtut dengan bahasa sendiri; bukan salinan komentar lain.
 - Dinilai tim Rumah Aspirasi. Tidak diundi.
 
 ## Aturan adil (kalau komentar sepi)
@@ -35,3 +40,6 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 - Pajak: nilai hadiah kecil; bila ada kewajiban pajak hadiah, ditanggung penyelenggara.
 - Sebelum kuis pertama: konsultasi singkat ke Sekretariat DPRD / Badan Kehormatan Kota Binjai soal kode etik.
 - Daftar pemenang TIDAK ditulis di repo ini (repo publik). Simpan di catatan pribadi.
+
+## Kunci jawaban Kuis Asah Otak #1
+- Pulpen Rp500, buku Rp10.500 (500 + 10.500 = 11.000; selisih 10.000). Jawaban jebakan: Rp1.000.
