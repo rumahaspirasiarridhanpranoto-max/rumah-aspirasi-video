@@ -227,7 +227,7 @@ def s_warn(sl, c, rnd, i, n):
     for x in range(-200, W + 100, 80): d.polygon([(x, 240), (x + 40, 240), (x - 20, 290), (x - 60, 290)], fill=YEL)
     f, li = fit(d, sl["title"], ARC, 92, W - 120, 220, 1.0); y = block(d, 0, 330, li, f, YEL, 1.0, center=True, stroke=7) + 50
     for k, it in enumerate(sl["items"]):
-        ft, lt = fit(d, it, FB, 48, W - 260, 220, 1.2); h = max(len(lt) * int(ft.size * 1.2) + 56, 140)
+        ft, lt = fit(d, it, FB, 48, W - 300, 220, 1.2); h = max(len(lt) * int(ft.size * 1.2) + 56, 140)
         d.rounded_rectangle((60, y, W - 60, y + h), radius=26, fill=WHITE, outline=INK, width=5)
         d.text((125, y + h / 2), "!", font=F(ARC, 80), fill=RED, anchor="mm")
         block(d, 190, y + 28, lt, ft, INK, 1.2); y += h + 26
