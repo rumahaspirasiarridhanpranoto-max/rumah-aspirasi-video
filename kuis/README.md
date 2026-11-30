@@ -9,8 +9,9 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 
 ## Hadiah
 - Saldo GoPay Rp20.000 per pemenang, maksimal 5 pemenang per kuis.
-- Hadiah atas nama RUMAH ASPIRASI (bukan atas nama pribadi). Dananya tetap dari kas Rumah Aspirasi, BUKAN anggaran DPRD/APBD, dana reses, atau pokir. Tanpa atribut partai.
-- Tidak dijalankan pada masa kampanye pemilu/pilkada.
+- Hadiah atas nama RUMAH ASPIRASI. Sumber dana: UANG PRIBADI pemilik yang disalurkan melalui Rumah Aspirasi (ditegaskan pemilik 30 Nov 2026). BUKAN anggaran DPRD/APBD, dana reses, atau pokir. Tanpa atribut partai.
+- Kuis tidak disponsori TikTok atau GoPay; tulis kalimat ini di caption dan slide. Nama GoPay boleh disebut sebagai alat bayar, tanpa logo.
+- Tidak dijalankan selama tahapan pemilu/pilkada berjalan (risiko laporan politik uang ke Bawaslu).
 
 ## Cara ikut
 1. Tulis jawaban + alasan di komentar video kuis.
@@ -40,6 +41,9 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 ## Pengumuman & penyerahan
 - Pemenang diumumkan HANYA di akun resmi (video/komentar balasan), menyebut username.
 - Pemenang mengirim nomor GoPay lewat DM akun resmi. Admin tidak pernah meminta OTP, PIN, atau transfer balik.
+- Data pribadi minimal (username + nomor GoPay). Nomor GoPay dihapus dari DM/catatan setelah transfer berhasil dan tidak pernah dipublikasikan (UU 27/2022 PDP).
+- Aturan yang sudah diumumkan TIDAK diubah selama kuis berjalan. Pengumuman & transfer tepat waktu.
+- Calon pemenang yang jelas masih di bawah 17 tahun tidak diberi hadiah; hadiahnya digulirkan.
 - Bukti transfer ditampilkan dengan nomor diburamkan.
 - Sematkan komentar peringatan akun palsu di setiap video kuis.
 

@@ -1,12 +1,95 @@
 {
- "style": "kuis", "seed": 7, "series": "KUIS ASAH OTAK #1",
+ "style": "kuis",
+ "seed": 7,
+ "series": "KUIS ASAH OTAK #1",
  "slides": [
-  {"type": "cover", "kicker": "HADIAH DARI RUMAH ASPIRASI", "title": "BERANI JAWAB?", "sub": "Soal hitungan 10 detik yang sering bikin orang salah. Yang paling teliti dapat GoPay!", "coin": "Rp20RB", "times": "x5 PEMENANG"},
-  {"type": "soal", "lines": ["Pulpen + Buku = Rp11.000", "Buku Rp10.000 lebih mahal"], "ask": "Aku berapa?", "burst": "AWAS JEBAKAN!"},
-  {"type": "tiles", "title": "Cara ikut (wajib semua!)", "tiles": [["FOLLOW", "@rumahaspirasi _arridhan"], ["LIKE", "video kuis ini"], ["SHARE", "bagikan / posting ulang video ini"], ["KOMEN A", "jawaban + cara hitungnya"], ["KOMEN B", "1 soal mirip buatanmu + jawabannya"], ["17+", "usia minimal 17 tahun"]], "foot": "1 akun = 1 komentar. Yang pertama yang dihitung."},
-  {"type": "contoh", "title": "Contoh komentar yang LOLOS", "comment": ["A: Pulpen Rp... karena ... (tulis cara hitungmu)", "B: Tas + sepatu = Rp250.000, sepatu Rp200.000 lebih mahal. Tas berapa? Jawabannya: Rp... (isi jawabanmu)"], "note": "Tanpa bagian B = tidak lolos!"},
-  {"type": "flow", "title": "Siapa yang menang?", "steps": ["A benar + soal B buatan sendiri benar = LOLOS", "Soal B kembar? Yang komen duluan yang dihitung", "Lolos lebih dari 5? 5 komentar paling awal menang", "Maks 5 pemenang, paling banyak separuh dari yang lolos"], "jackpot": "Tidak ada pemenang? Hadiah NUMPUK ke kuis berikutnya!"},
-  {"type": "warn", "title": "AWAS AKUN PALSU", "items": ["Pemenang hanya diumumkan di akun ini, Senin 7 Des 2026.", "Kami cuma minta nomor GoPay lewat DM akun resmi.", "Kami TIDAK PERNAH minta OTP, PIN, atau transfer balik."]},
-  {"type": "closing", "title": "Gas jawab sekarang!", "deadline": ["MINGGU", "6 DES", "18.00 WIB"], "cta": "Follow, like, share, lalu tulis A + B di komentar. Tantang teman paling jago hitung!"}
+  {
+   "type": "cover",
+   "kicker": "HADIAH DARI RUMAH ASPIRASI",
+   "title": "BERANI JAWAB?",
+   "sub": "Soal hitungan 10 detik yang sering bikin orang salah. Yang paling teliti dapat GoPay!",
+   "coin": "Rp20RB",
+   "times": "x5 PEMENANG"
+  },
+  {
+   "type": "soal",
+   "lines": [
+    "Pulpen + Buku = Rp11.000",
+    "Buku Rp10.000 lebih mahal"
+   ],
+   "ask": "Aku berapa?",
+   "burst": "AWAS JEBAKAN!"
+  },
+  {
+   "type": "tiles",
+   "title": "Cara ikut (wajib semua!)",
+   "tiles": [
+    [
+     "FOLLOW",
+     "@rumahaspirasi _arridhan"
+    ],
+    [
+     "LIKE",
+     "video kuis ini"
+    ],
+    [
+     "SHARE",
+     "bagikan / posting ulang video ini"
+    ],
+    [
+     "KOMEN A",
+     "jawaban + cara hitungnya"
+    ],
+    [
+     "KOMEN B",
+     "1 soal mirip buatanmu + jawabannya"
+    ],
+    [
+     "17+",
+     "usia minimal 17 tahun"
+    ]
+   ],
+   "foot": "1 akun = 1 komentar. Yang pertama yang dihitung."
+  },
+  {
+   "type": "contoh",
+   "title": "Contoh komentar yang LOLOS",
+   "comment": [
+    "A: Pulpen Rp... karena ... (tulis cara hitungmu)",
+    "B: Tas + sepatu = Rp250.000, sepatu Rp200.000 lebih mahal. Tas berapa? Jawabannya: Rp... (isi jawabanmu)"
+   ],
+   "note": "Tanpa bagian B = tidak lolos!"
+  },
+  {
+   "type": "flow",
+   "title": "Siapa yang menang?",
+   "steps": [
+    "A benar + soal B buatan sendiri benar = LOLOS",
+    "Soal B kembar? Yang komen duluan yang dihitung",
+    "Lolos lebih dari 5? 5 komentar paling awal menang",
+    "Maks 5 pemenang, paling banyak separuh dari yang lolos"
+   ],
+   "jackpot": "Tidak ada pemenang? Hadiah NUMPUK ke kuis berikutnya!"
+  },
+  {
+   "type": "warn",
+   "title": "AWAS AKUN PALSU",
+   "items": [
+    "Pemenang hanya diumumkan di akun ini, Senin 7 Des 2026.",
+    "Kami cuma minta nomor GoPay lewat DM akun resmi, lalu nomornya dihapus setelah transfer.",
+    "Kami TIDAK PERNAH minta OTP, PIN, atau transfer balik.",
+    "Kuis ini tidak disponsori TikTok atau GoPay."
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "Gas jawab sekarang!",
+   "deadline": [
+    "MINGGU",
+    "6 DES",
+    "18.00 WIB"
+   ],
+   "cta": "Follow, like, share, lalu tulis A + B di komentar. Tantang teman paling jago hitung!"
+  }
  ]
 }
