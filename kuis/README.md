@@ -41,5 +41,4 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 - Sebelum kuis pertama: konsultasi singkat ke Sekretariat DPRD / Badan Kehormatan Kota Binjai soal kode etik.
 - Daftar pemenang TIDAK ditulis di repo ini (repo publik). Simpan di catatan pribadi.
 
-## Kunci jawaban Kuis Asah Otak #1
-- Pulpen Rp500, buku Rp10.500 (500 + 10.500 = 11.000; selisih 10.000). Jawaban jebakan: Rp1.000.
+- JANGAN menulis kunci jawaban di repo ini (repo publik) sebelum pemenang diumumkan.
