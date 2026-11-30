@@ -21,10 +21,16 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 5. WAJIB follow akun, like video kuis, dan share/posting ulang (keputusan pemilik 30 Nov 2026). Risiko: TikTok bisa menahan video yang meminta like/follow dari FYP; pantau views kuis vs posting biasa.
 6. Verifikasi pada calon pemenang saja: follow dicek manual; repost dicek di tab Repost profilnya bila publik. Like & share tidak bisa dicek TikTok, jadi berlaku sistem kejujuran.
 
-## Anti-contek
-- Jawaban di komentar terlihat semua orang, jadi peserta wajib 2 bagian: A = jawaban + cara; B = membuat 1 soal mirip dengan angka/cerita sendiri + jawabannya. Bagian B tidak bisa disalin.
-- Soal B yang sama/hampir sama dengan peserta lain: hanya yang lebih dulu yang dihitung.
-- Bila yang lolos lebih dari kuota: urutan waktu komentar (paling awal menang). Rekam layar kolom komentar saat batas waktu sebagai bukti.
+## Anti-contek & bagian B
+- Peserta wajib 2 bagian dalam 1 komentar: A = jawaban + cara; B = USULAN 1 soal asah otak buatan sendiri + jawabannya (bebas tema: logika, hitungan, bahasa, pengetahuan umum, keterampilan; tidak harus mirip soal kuis).
+- Soal B dilarang: politik/pemilu, SARA, konten dewasa, menyinggung orang/kelompok.
+- Soal B kembar dengan peserta lain atau jelas salinan teka-teki terkenal dari internet: GUGUR.
+- Bila yang lolos lebih dari kuota: dipilih 5 soal B terbaik (jelas, jawabannya benar & bisa dibuktikan, kreatif/"keren"). TIDAK memakai urutan waktu komentar (data jam komentar tidak tersedia untuk diperiksa).
+- Soal B terbaik boleh dipakai jadi soal kuis berikutnya dengan menyebut username pembuatnya.
+
+## Pemeriksaan
+- Komentar ditarik & dinilai otomatis oleh asisten (Windsor tiktok_organic) setelah batas waktu; hasil dikirim ke pemilik untuk disetujui.
+- Pemilik/admin mengecek follow & repost calon pemenang di aplikasi, membaca DM, dan mentransfer GoPay.
 
 ## Penilaian
 - Jawaban benar; cara/alasan runtut dengan bahasa sendiri; bukan salinan komentar lain.

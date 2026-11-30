@@ -42,7 +42,7 @@
     ],
     [
      "KOMEN B",
-     "1 soal mirip buatanmu + jawabannya"
+     "usulkan 1 soal asah otak buatanmu + jawabannya"
     ],
     [
      "17+",
@@ -56,17 +56,17 @@
    "title": "Contoh komentar yang LOLOS",
    "comment": [
     "A: Pulpen Rp... karena ... (tulis cara hitungmu)",
-    "B: Tas + sepatu = Rp250.000, sepatu Rp200.000 lebih mahal. Tas berapa? Jawabannya: Rp... (isi jawabanmu)"
+    "B: Soal usulanku (bebas tema: logika, hitungan, bahasa, pengetahuan umum): ... Jawabannya: ..."
    ],
-   "note": "Tanpa bagian B = tidak lolos!"
+   "note": "Soal B terbaik jadi soal kuis berikutnya + namamu disebut!"
   },
   {
    "type": "flow",
    "title": "Siapa yang menang?",
    "steps": [
-    "A benar + soal B buatan sendiri benar = LOLOS",
-    "Soal B kembar? Yang komen duluan yang dihitung",
-    "Lolos lebih dari 5? 5 komentar paling awal menang",
+    "A benar + soal B jelas, orisinal, dan jawabannya benar = LOLOS",
+    "Soal B kembar atau salinan dari internet? GUGUR",
+    "Lolos lebih dari 5? 5 soal B paling keren yang menang",
     "Maks 5 pemenang, paling banyak separuh dari yang lolos"
    ],
    "jackpot": "Tidak ada pemenang? Hadiah NUMPUK ke kuis berikutnya!"
