@@ -17,7 +17,8 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 2. 1 akun = 1 jawaban; jawaban pertama yang dihitung.
 3. Batas waktu tercantum di video (umumnya 2×24 jam).
 4. Usia minimal 17 tahun.
-5. TIDAK wajib follow/like/share (aturan TikTok soal engagement buatan).
+5. WAJIB follow akun, like video kuis, dan share/posting ulang (keputusan pemilik 30 Nov 2026). Risiko: TikTok bisa menahan video yang meminta like/follow dari FYP; pantau views kuis vs posting biasa.
+6. Verifikasi pada calon pemenang saja: follow dicek manual; repost dicek di tab Repost profilnya bila publik. Like & share tidak bisa dicek TikTok, jadi berlaku sistem kejujuran.
 
 ## Anti-contek
 - Jawaban di komentar terlihat semua orang, jadi peserta wajib 2 bagian: A = jawaban + cara; B = membuat 1 soal mirip dengan angka/cerita sendiri + jawabannya. Bagian B tidak bisa disalin.
@@ -31,7 +32,8 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 ## Aturan adil (kalau komentar sepi)
 - Jumlah pemenang = paling banyak SEPARUH dari jawaban yang memenuhi syarat (dibulatkan ke bawah), maksimal 5.
   Contoh: 4 jawaban layak → 2 pemenang; 1 jawaban layak → 0 pemenang (hadiah tetap digulirkan).
-- Hadiah yang tidak terbagi DIGULIRKAN ke kuis berikutnya (kuis berikutnya bisa lebih dari 5 pemenang / hadiah lebih besar).
+- Hadiah yang tidak terbagi DIGULIRKAN ke kuis berikutnya sebagai JACKPOT (mis. sisa Rp100rb → kuis berikutnya total Rp200rb). Batas jackpot Rp300rb.
+- Jika 3 kuis berturut-turut tetap sepi: soal dibuat lebih mudah, batas waktu 3–4 hari, kuis dipromosikan di caption/komentar sematan posting lain, dan coba format video. Jackpot tetap dibagikan, tidak hangus.
 - Pemenang tidak bisa menang lagi di 2 kuis berikutnya (jeda), supaya hadiah tidak berputar di orang yang sama.
 - Keluarga & staf Rumah Aspirasi tidak boleh ikut.
 

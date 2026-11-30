@@ -1,86 +1,12 @@
 {
- "seed": 42,
- "series": "KUIS ASAH OTAK #1",
+ "style": "kuis", "seed": 7, "series": "KUIS ASAH OTAK #1",
  "slides": [
-  {
-   "type": "cover",
-   "bg": "paper",
-   "art": "quiz",
-   "coin": "Rp20RB",
-   "kicker": "KUIS ASAH OTAK #1",
-   "title": "Teliti Sedikit, Dapat GoPay",
-   "hl": "GoPay",
-   "sub": "Soal hitungan sederhana yang sering bikin orang salah. 5 jawaban terbaik dapat Rp20 ribu dari Rumah Aspirasi. Bukan undian.",
-   "chips": [
-    "5 pemenang",
-    "Rp20 ribu",
-    "Gratis"
-   ]
-  },
-  {
-   "type": "quiz",
-   "bg": "blue",
-   "buttons": false,
-   "tag": "SOALNYA",
-   "q": "Pulpen + buku = Rp11.000. Buku Rp10.000 lebih mahal dari pulpen. Berapa harga pulpen?",
-   "hint": "Jangan buru-buru. Jawaban pertama yang terlintas sering salah!"
-  },
-  {
-   "type": "checklist",
-   "bg": "yellow",
-   "title": "Cara ikut (2 bagian)",
-   "hl": "2 bagian",
-   "items": [
-    "A. Jawab soal + cara hitungnya",
-    "B. Buat 1 soal mirip pakai angkamu sendiri + jawabannya",
-    "Tulis A dan B dalam 1 komentar",
-    "Batas: Minggu, 6 Des 2026 pukul 18.00 WIB",
-    "Usia min. 17 tahun · tidak wajib follow/like/share"
-   ],
-   "foot": "Bagian B tidak bisa dicontek, karena angkanya milikmu sendiri."
-  },
-  {
-   "type": "checklist",
-   "bg": "paper",
-   "title": "Cara kami menilai",
-   "hl": "menilai",
-   "items": [
-    "A benar dan cara hitungnya runtut",
-    "Soal B benar-benar mirip, angkanya baru, dan jawabannya tepat",
-    "Soal B kembar? Yang lebih dulu yang dihitung",
-    "Kalau lebih dari 5 yang lolos: 5 komentar paling awal yang menang"
-   ],
-   "foot": "Soal B terbaik bisa jadi soal kuis berikutnya!"
-  },
-  {
-   "type": "warn",
-   "bg": "paper",
-   "title": "BIAR ADIL",
-   "items": [
-    "Maksimal 5 pemenang, dan paling banyak separuh dari jawaban yang memenuhi syarat. Sisa hadiah ditambahkan ke kuis berikutnya.",
-    "Pemenang kuis ini tidak bisa menang lagi di 2 kuis berikutnya.",
-    "Keluarga dan staf Rumah Aspirasi tidak boleh ikut."
-   ]
-  },
-  {
-   "type": "warn",
-   "bg": "paper",
-   "title": "WASPADA AKUN PALSU",
-   "items": [
-    "Pemenang hanya diumumkan di akun @rumahaspirasi_arridhan, Senin 7 Des 2026.",
-    "Kami hanya meminta nomor GoPay lewat DM akun resmi ini.",
-    "Kami TIDAK PERNAH meminta OTP, PIN, atau transfer balik."
-   ]
-  },
-  {
-   "type": "closing",
-   "bg": "navy",
-   "title": "Siap jawab?",
-   "hl": "jawab?",
-   "items": [
-    "Pulpen + buku = Rp11.000. Buku Rp10.000 lebih mahal. Pulpennya berapa?"
-   ],
-   "cta": "Tulis A (jawaban + cara) dan B (soal buatanmu) di komentar. Tantang temanmu!"
-  }
+  {"type": "cover", "kicker": "HADIAH DARI RUMAH ASPIRASI", "title": "BERANI JAWAB?", "sub": "Soal hitungan 10 detik yang sering bikin orang salah. Yang paling teliti dapat GoPay!", "coin": "Rp20RB", "times": "x5 PEMENANG"},
+  {"type": "soal", "lines": ["Pulpen + Buku = Rp11.000", "Buku Rp10.000 lebih mahal"], "ask": "Aku berapa?", "burst": "AWAS JEBAKAN!"},
+  {"type": "tiles", "title": "Cara ikut (wajib semua!)", "tiles": [["FOLLOW", "@rumahaspirasi _arridhan"], ["LIKE", "video kuis ini"], ["SHARE", "bagikan / posting ulang video ini"], ["KOMEN A", "jawaban + cara hitungnya"], ["KOMEN B", "1 soal mirip buatanmu + jawabannya"], ["17+", "usia minimal 17 tahun"]], "foot": "1 akun = 1 komentar. Yang pertama yang dihitung."},
+  {"type": "contoh", "title": "Contoh komentar yang LOLOS", "comment": ["A: Pulpen Rp... karena ... (tulis cara hitungmu)", "B: Tas + sepatu = Rp250.000, sepatu Rp200.000 lebih mahal. Tas berapa? Jawabannya: Rp... (isi jawabanmu)"], "note": "Tanpa bagian B = tidak lolos!"},
+  {"type": "flow", "title": "Siapa yang menang?", "steps": ["A benar + soal B buatan sendiri benar = LOLOS", "Soal B kembar? Yang komen duluan yang dihitung", "Lolos lebih dari 5? 5 komentar paling awal menang", "Maks 5 pemenang, paling banyak separuh dari yang lolos"], "jackpot": "Tidak ada pemenang? Hadiah NUMPUK ke kuis berikutnya!"},
+  {"type": "warn", "title": "AWAS AKUN PALSU", "items": ["Pemenang hanya diumumkan di akun ini, Senin 7 Des 2026.", "Kami cuma minta nomor GoPay lewat DM akun resmi.", "Kami TIDAK PERNAH minta OTP, PIN, atau transfer balik."]},
+  {"type": "closing", "title": "Gas jawab sekarang!", "deadline": ["MINGGU", "6 DES", "18.00 WIB"], "cta": "Follow, like, share, lalu tulis A + B di komentar. Tantang teman paling jago hitung!"}
  ]
 }
