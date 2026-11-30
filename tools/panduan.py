@@ -58,7 +58,22 @@ def block(d, x, y, li, f, fill, lh=1.15, center=False, xw=W):
         d.text((xx, y), l, font=f, fill=fill); y += int(f.size * lh)
     return y
 
+THEMES = {  # bg, ink(teks), aksen(label), titik grid, stabilo
+    "paper": (PAPER, INK, BLUE, (214, 220, 236), YEL),
+    "blue": (BLUE, WHITE, YEL, (78, 102, 200), (14, 22, 58)),
+    "yellow": (YEL, INK, BLUE, (226, 218, 20), WHITE),
+    "navy": (NAVY, WHITE, YEL, (34, 44, 92), BLUE),
+}
+T = {"k": "paper"}
+def th(i): return THEMES[T["k"]][i]
+
 def paper(rnd):
+    if T["k"] != "paper":
+        im = Image.new("RGB", (W, H), th(0)); d = ImageDraw.Draw(im)
+        for y in range(40, H, 54):
+            for x in range(27, W, 54): d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=th(3))
+        n = Image.effect_noise((W, H), 20).convert("RGB")
+        return Image.blend(im, n, .025)
     im = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(im)
     for y in range(40, H, 54):
         for x in range(27, W, 54): d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=(214, 220, 236))
@@ -74,8 +89,16 @@ def header(d, series, i, n):
     f = F(POP, 30); s = "Rumah Aspirasi · Arridhan Pranoto"; w = d.textlength(s, font=f)
     d.rounded_rectangle((60, 70, 60 + w + 50, 130), radius=30, fill=BLUE); d.text((85, 78), s, font=f, fill=WHITE)
     fp = F(FB, 30); p = f"{i}/{n}"; pw = d.textlength(p, font=fp)
-    d.rounded_rectangle((W - 60 - pw - 44, 70, W - 60, 130), radius=30, outline=INK, width=3); d.text((W - 60 - pw - 22, 82), p, font=fp, fill=INK)
-    fs = F(FK, 30); d.text((62, 156), series, font=fs, fill=BLUE)
+    d.rounded_rectangle((W - 60 - pw - 44, 70, W - 60, 130), radius=30, outline=th(1), width=3); d.text((W - 60 - pw - 22, 82), p, font=fp, fill=th(1))
+    fs = F(FK, 30); d.text((62, 156), series, font=fs, fill=th(2))
+    lv = T.get("level")
+    if lv:  # progress level ala game
+        tot = T.get("levels", 5); x = W - 60 - tot * 64
+        d.text((x - 150, 152), "LEVEL", font=F(FK, 30), fill=th(2))
+        for k in range(1, tot + 1):
+            on = k <= lv; xx = x + (k - 1) * 64
+            d.rounded_rectangle((xx, 154, xx + 52, 188), radius=10, fill=(WHITE if T["k"] == "yellow" else YEL) if on else None, outline=th(1), width=3)
+            if k == lv: d.text((xx + 26, 171), str(k), font=F(FK, 26), fill=INK, anchor="mm")
 
 def highlight_title(d, x, y, t, hl, f, mw, lh=1.12):
     li = wrap(d, t, f, mw); hw = set(str(hl).lower().split()) if hl else set()
@@ -84,8 +107,9 @@ def highlight_title(d, x, y, t, hl, f, mw, lh=1.12):
         for w in l.split():
             ww = d.textlength(w, font=f)
             if w.lower().strip("?,.!") in hw:
-                d.rectangle((xx - 8, y + f.size * .35, xx + ww + 8, y + f.size * 1.05), fill=YEL)
-            d.text((xx, y), w, font=f, fill=INK); xx += ww + d.textlength(" ", font=f)
+                d.rectangle((xx - 8, y + f.size * .35, xx + ww + 8, y + f.size * 1.05), fill=th(4))
+                d.text((xx, y), w, font=f, fill=INK if th(4) in (YEL, WHITE) else WHITE); xx += ww + d.textlength(" ", font=f); continue
+            d.text((xx, y), w, font=f, fill=th(1)); xx += ww + d.textlength(" ", font=f)
         y += int(f.size * lh)
     return y
 
@@ -93,7 +117,7 @@ def source(d, t, y=1500):
     if not t: return
     f = F(FM, 26); li = wrap(d, "Sumber: " + t, f, W - 140)
     yy = y
-    for l in li: d.text((70, yy), l, font=f, fill=GREY); yy += 32
+    for l in li: d.text((70, yy), l, font=f, fill=GREY if T["k"] == "paper" else th(1)); yy += 32
 
 def phone(im, top, screen, callout=None, rnd=None):
     d = ImageDraw.Draw(im); x0, x1 = 230, 850; y1 = H + 60
@@ -180,12 +204,12 @@ def s_cover(sl, c, rnd, i, n):
 def s_step(sl, c, rnd, i, n):
     im = paper(rnd); d = ImageDraw.Draw(im); header(d, c["series"], i, n)
     fn = F(ARC, 210); no = str(sl["no"])
-    d.text((54, 200), no, font=fn, fill=YEL, stroke_width=7, stroke_fill=INK)
+    d.text((54, 200), no, font=fn, fill=YEL if T["k"] != "yellow" else WHITE, stroke_width=7, stroke_fill=INK)
     nw = d.textlength(no, font=fn)
-    d.text((80 + nw, 250), "LANGKAH", font=F(FK, 36), fill=BLUE)
+    d.text((80 + nw, 250), sl.get("label", "LANGKAH"), font=F(FK, 36), fill=th(2))
     ft, lt = fit(d, sl["title"], ARC, 62, W - 130 - nw - 30, 170, 1.1, 40)
-    block(d, 80 + nw, 300, lt, ft, INK, 1.1)
-    fb, lb = fit(d, sl["body"], FM, 42, W - 130, 220, 1.25, 30); y = block(d, 64, 480, lb, fb, INK, 1.28)
+    block(d, 80 + nw, 300, lt, ft, th(1), 1.1)
+    fb, lb = fit(d, sl["body"], FM, 44, W - 130, 220, 1.25, 30); y = block(d, 64, 480, lb, fb, th(1), 1.28)
     phone(im, max(y + 30, 700), sl.get("screen", []), sl.get("callout"), rnd)
     d = ImageDraw.Draw(im)
     if sl.get("source"):
@@ -208,7 +232,7 @@ DJ = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 def _compare(d, sl):
     f = F(ARC, 78); y = highlight_title(d, 62, 0, sl["title"], sl.get("hl"), f, W - 130)
-    fb, lb = fit(d, sl.get("body", ""), FM, 44, W - 130, 180, 1.25); y = block(d, 64, y + 24, lb, fb, INK, 1.25) + 40
+    fb, lb = fit(d, sl.get("body", ""), FM, 44, W - 130, 180, 1.25); y = block(d, 64, y + 24, lb, fb, th(1), 1.25) + 40
     for lab, txt, col, mark in (("KURANG KUAT", sl["bad"], RED, "✕"), ("LEBIH KUAT", sl["good"], GREEN, "✓")):
         ft, lt = fit(d, txt, FB, 50, W - 260, 340, 1.22); h = len(lt) * int(ft.size * 1.22) + 130
         d.rounded_rectangle((60, y, W - 60, y + h), radius=26, fill=WHITE, outline=col, width=7)
@@ -249,12 +273,60 @@ def _with_source(fn):
 
 s_compare = _with_source(_compare); s_warn = _with_source(_warn); s_closing = _with_source(_closing)
 
-TYPES = {"cover": s_cover, "step": s_step, "compare": s_compare, "warn": s_warn, "closing": s_closing}
+def _roadmap(d, sl):
+    f = F(ARC, 84); y = highlight_title(d, 62, 0, sl["title"], sl.get("hl"), f, W - 130) + 20
+    if sl.get("sub"):
+        fs, ls = fit(d, sl["sub"], FM, 44, W - 130, 120, 1.25); y = block(d, 64, y, ls, fs, th(1), 1.25) + 50
+    x = 150; gap = 200; n = len(sl["nodes"])
+    for k in range(n - 1):  # jalur putus-putus vertikal
+        for t in range(int(y + 70 + k * gap), int(y + 70 + (k + 1) * gap), 26):
+            d.ellipse((x - 6, t - 6, x + 6, t + 6), fill=th(2))
+    for k, (lab, desc) in enumerate(sl["nodes"], 1):
+        yy = y + 70 + (k - 1) * gap
+        d.rounded_rectangle((x + 40, yy - 70, W - 60, yy + 70), radius=28, fill=(255, 255, 255) if T["k"] != "paper" else WHITE, outline=INK, width=4)
+        d.ellipse((x - 66, yy - 66, x + 66, yy + 66), fill=YEL, outline=INK, width=6)
+        d.text((x, yy + 2), str(k), font=F(ARC, 66), fill=INK, anchor="mm")
+        d.text((x + 100, yy - 46), lab, font=F(FK, 48), fill=INK)
+        d.text((x + 100, yy + 12), desc, font=F(FM, 36), fill=GREY)
+        if k == 2 and sl.get("warn2"):
+            fw = F(FK, 30); tw = d.textlength(sl["warn2"], font=fw)
+            d.rounded_rectangle((W - 90 - tw - 30, yy - 54, W - 90, yy - 8), radius=12, fill=RED)
+            d.text((W - 90 - tw - 15, yy - 50), sl["warn2"], font=fw, fill=WHITE)
+
+def _quiz(d, sl):
+    d.text((W / 2, 0), "?", font=F(ARC, 360), fill=YEL, anchor="ma", stroke_width=10, stroke_fill=INK)
+    fk = F(FK, 52); tw = d.textlength(sl.get("tag", "TEBAK DULU!"), font=fk)
+    d.rounded_rectangle((W / 2 - tw / 2 - 30, 470, W / 2 + tw / 2 + 30, 550), radius=40, fill=INK)
+    d.text((W / 2, 510), sl.get("tag", "TEBAK DULU!"), font=fk, fill=YEL, anchor="mm")
+    f, li = fit(d, sl["q"], ARC, 104, W - 140, 520, 1.1); y = block(d, 0, 600, li, f, th(1), 1.1, center=True) + 70
+    bw = 400
+    for k, (lab, col) in enumerate((("BENAR", GREEN), ("SALAH", RED))):
+        x = 100 + k * (bw + 80) - 20
+        d.rounded_rectangle((x + 10, y + 14, x + bw + 10, y + 184), radius=40, fill=INK)
+        d.rounded_rectangle((x, y, x + bw, y + 170), radius=40, fill=col, outline=INK, width=6)
+        d.text((x + bw / 2, y + 85), lab, font=F(ARC, 64), fill=WHITE, anchor="mm")
+    y += 260
+    d.text((W / 2, y), sl.get("hint", "Tulis tebakanmu, lalu geser"), font=F(FB, 44), fill=th(1), anchor="ma")
+
+def _checklist(d, sl):
+    f = F(ARC, 80); y = highlight_title(d, 62, 0, sl["title"], sl.get("hl"), f, W - 130) + 40
+    for it in sl["items"]:
+        ft, lt = fit(d, it, FB, 50, W - 270, 150, 1.2); h = max(len(lt) * int(ft.size * 1.2) + 56, 130)
+        d.rounded_rectangle((60, y, W - 60, y + h), radius=24, fill=WHITE, outline=INK, width=5)
+        d.rounded_rectangle((90, y + h / 2 - 38, 166, y + h / 2 + 38), radius=14, outline=INK, width=6)
+        block(d, 200, y + 28, lt, ft, INK, 1.2); y += h + 26
+    if sl.get("foot"):
+        ff, lf = fit(d, sl["foot"], FK, 44, W - 160, 150, 1.2); block(d, 0, y + 20, lf, ff, th(1), 1.2, center=True)
+
+s_roadmap = _with_source(_roadmap); s_quiz = _with_source(_quiz); s_checklist = _with_source(_checklist)
+
+TYPES = {"roadmap": s_roadmap, "quiz": s_quiz, "checklist": s_checklist, "cover": s_cover, "step": s_step, "compare": s_compare, "warn": s_warn, "closing": s_closing}
 
 def main(cp, out):
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
     n = len(c["slides"]); ims = []
     for i, s in enumerate(c["slides"], 1):
+        T["k"] = s.get("bg", "paper"); T["level"] = s.get("level"); T["levels"] = c.get("levels", 5)
         im = TYPES[s["type"]](s, c, rnd, i, n); im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92); ims.append(im)
     tw = 270; th = int(tw * H / W); cols = 4; rows = math.ceil(n / cols)
     pv = Image.new("RGB", (cols * tw, rows * th), PAPER)

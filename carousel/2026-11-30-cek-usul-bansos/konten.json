@@ -4,23 +4,51 @@
  "slides": [
   {
    "type": "cover",
-   "kicker": "MODUL LENGKAP",
+   "kicker": "MODUL WARGA · 5 LEVEL",
    "title": "Daftar Bansos Kini Lewat HP. Sudah Siap?",
    "hl": "Lewat HP.",
-   "sub": "Dari cek status, aktivasi IKD, daftar mandiri, usul & sanggah, sampai cara jadi Agen Perlinsos. Simpan modul ini.",
+   "sub": "Selesaikan 5 level ini, kamu (dan tetanggamu) siap daftar bansos sendiri. Simpan dulu!",
    "chips": [
-    "Cek NIK",
-    "IKD",
-    "Perlinsos",
-    "Usul & Sanggah",
-    "Agen"
+    "12 slide",
+    "Gratis",
+    "HP + kelurahan"
    ]
+  },
+  {
+   "type": "roadmap",
+   "bg": "navy",
+   "title": "Peta jalannya cuma 5 level",
+   "hl": "5 level",
+   "sub": "Ikuti urutannya dari atas ke bawah.",
+   "nodes": [
+    [
+     "CEK NIK",
+     "status bansosmu"
+    ],
+    [
+     "AKTIFKAN IKD",
+     "KTP digital"
+    ],
+    [
+     "DAFTAR",
+     "Perlinsos Digital"
+    ],
+    [
+     "USUL/SANGGAH",
+     "koreksi data"
+    ],
+    [
+     "JADI AGEN",
+     "bantu tetangga"
+    ]
+   ],
+   "warn2": "PALING PENTING"
   },
   {
    "type": "step",
    "no": 1,
    "title": "Cek status pakai NIK",
-   "body": "Buka cekbansos.kemensos.go.id, masukkan 16 digit NIK sesuai KTP, ketik kode huruf, tekan Cari Data. Kalau kosong, belum tentu tidak berhak: bisa jadi datanya belum padan.",
+   "body": "Buka cekbansos.kemensos.go.id, isi NIK, tekan Cari Data. Kosong? Belum tentu tidak berhak.",
    "screen": [
     [
      "url",
@@ -41,13 +69,16 @@
     ]
    ],
    "callout": "Pakai NIK, bukan nomor KK",
-   "source": "Liputan6 (26/11/2026), detikNews"
+   "source": "Liputan6 (26/11/2026), detikNews",
+   "bg": "paper",
+   "level": 1,
+   "label": "LEVEL 1"
   },
   {
    "type": "step",
    "no": 2,
    "title": "Aktifkan IKD dulu",
-   "body": "IKD (KTP digital) jadi pintu masuk utama bansos digital. Unduh aplikasi IKD resmi, isi NIK, email, nomor HP, verifikasi wajah, lalu pindai QR dari petugas Dukcapil/kecamatan.",
+   "body": "IKD = KTP digital, pintu masuk utama bansos digital. Isi NIK, email, no. HP, selfie, lalu scan QR petugas.",
    "screen": [
     [
      "h",
@@ -69,13 +100,16 @@
     ]
    ],
    "callout": "QR hanya dari petugas resmi",
-   "source": "Dukcapil Kemendagri (30/11/2026), Suara.com (13/11/2026)"
+   "source": "Dukcapil Kemendagri (30/11/2026), Suara.com (13/11/2026)",
+   "bg": "blue",
+   "level": 2,
+   "label": "LEVEL 2"
   },
   {
    "type": "step",
    "no": 3,
    "title": "Daftar mandiri di Perlinsos",
-   "body": "Buka perlinsos.kemensos.go.id, masuk dengan IKD, verifikasi wajah, pilih BPNT/PKH, isi data diri & ID pelanggan PLN. Tetap diseleksi dan diverifikasi.",
+   "body": "Masuk dengan IKD, verifikasi wajah, pilih BPNT/PKH, isi data diri & ID pelanggan PLN.",
    "screen": [
     [
      "url",
@@ -95,13 +129,16 @@
     ]
    ],
    "callout": "Daftar ≠ otomatis dapat",
-   "source": "CNN Indonesia (23/11/2026), detikSumbagsel"
+   "source": "CNN Indonesia (23/11/2026), detikSumbagsel",
+   "bg": "paper",
+   "level": 3,
+   "label": "LEVEL 3"
   },
   {
    "type": "step",
    "no": 4,
-   "title": "Usul & sanggah lewat aplikasi",
-   "body": "Aplikasi resmi Cek Bansos (Kemensos RI): usulkan diri sendiri atau tetangga yang layak, atau beri sanggahan atas penerima yang dinilai tidak layak. Wajib alasan jelas.",
+   "title": "Usul & sanggah",
+   "body": "Di aplikasi resmi Cek Bansos: usulkan diri/tetangga yang layak, atau sanggah penerima yang tidak layak.",
    "screen": [
     [
      "h",
@@ -121,7 +158,10 @@
     ]
    ],
    "callout": "Tetangga juga boleh diusulkan",
-   "source": "App Store Cek Bansos (Kemensos RI), detikNews"
+   "source": "App Store Cek Bansos (Kemensos RI), detikNews",
+   "bg": "yellow",
+   "level": 4,
+   "label": "LEVEL 4"
   },
   {
    "type": "compare",
@@ -130,13 +170,21 @@
    "body": "Minta bantuan Agen Perlinsos atau datang ke kelurahan membawa KTP dan KK.",
    "bad": "Titip KTP, PIN, dan uang ke orang yang menawarkan \"jasa daftar bansos\".",
    "good": "Dibantu Agen Perlinsos atau petugas kelurahan, gratis, dan PIN tetap kamu yang pegang.",
-   "source": "Metro TV (7/10/2026), detikSumbagsel, Liputan6"
+   "source": "Metro TV (7/10/2026), detikSumbagsel, Liputan6",
+   "bg": "paper"
+  },
+  {
+   "type": "quiz",
+   "bg": "blue",
+   "tag": "TEBAK DULU!",
+   "q": "Agen Perlinsos digaji pemerintah?",
+   "hint": "Tulis tebakanmu di komentar, lalu geser"
   },
   {
    "type": "step",
    "no": 5,
-   "title": "Mau jadi Agen Perlinsos?",
-   "body": "Syarat: e-KTP dan IKD aktif. Daftar di agent-perlinsos.kemensos.go.id. Agen membantu warga mendaftar, bukan penentu siapa yang dapat.",
+   "title": "Jadi Agen Perlinsos",
+   "body": "Jawabannya: SALAH. Agen itu sukarela. Syarat: e-KTP & IKD aktif. Tugasnya membantu warga mendaftar.",
    "screen": [
     [
      "url",
@@ -151,8 +199,11 @@
      "Verifikasi wajah → setujui Pernyataan Komitmen Agen."
     ]
    ],
-   "callout": "Sukarela, tanpa gaji",
-   "source": "CNN Indonesia, detikSumbagsel, Metro TV"
+   "callout": "Bukan penentu siapa yang dapat",
+   "source": "CNN Indonesia, detikSumbagsel, Metro TV",
+   "bg": "paper",
+   "level": 5,
+   "label": "LEVEL 5"
   },
   {
    "type": "warn",
@@ -162,18 +213,34 @@
     "Hanya situs berakhiran kemensos.go.id; aplikasi IKD & Cek Bansos dari Play Store/App Store.",
     "Jangan berikan PIN IKD, kode OTP, atau PIN ATM kepada siapa pun."
    ],
-   "source": "detikSumbagsel, Metro TV (7/10/2026), Journalarta"
+   "source": "detikSumbagsel, Metro TV (7/10/2026), Journalarta",
+   "bg": "paper"
+  },
+  {
+   "type": "checklist",
+   "bg": "yellow",
+   "title": "Screenshot checklist ini",
+   "hl": "Screenshot",
+   "items": [
+    "KTP-el & KK siap",
+    "IKD sudah aktif (PIN rahasia!)",
+    "Cek NIK di cekbansos.kemensos.go.id",
+    "ID pelanggan PLN dicatat",
+    "Daftar di perlinsos.kemensos.go.id"
+   ],
+   "foot": "Semua gratis. Ada yang minta bayaran? Tolak."
   },
   {
    "type": "closing",
-   "title": "Kamu di posisi mana?",
-   "hl": "posisi",
+   "title": "Kamu tersangkut di level berapa?",
+   "hl": "level",
    "items": [
-    "A. IKD sudah aktif",
-    "B. Belum aktivasi IKD",
-    "C. Mau jadi Agen Perlinsos"
+    "A. Level 1–2 (IKD belum aktif)",
+    "B. Level 3–4 (sudah daftar)",
+    "C. Mau jadi agen (Level 5)"
    ],
-   "cta": "Jawab A/B/C di komentar + sebut kelurahanmu. Follow untuk modul warga berikutnya!"
+   "cta": "Jawab A/B/C di komentar + sebut kelurahanmu. Follow untuk modul warga berikutnya!",
+   "bg": "navy"
   }
  ]
 }
