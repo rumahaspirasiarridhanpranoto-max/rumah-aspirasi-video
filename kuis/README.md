@@ -1,0 +1,37 @@
+# Kuis Warga – Syarat & Ketentuan (S&K)
+
+Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan. Bentuknya KUIS (pemenang dinilai dari isi jawaban), BUKAN undian/acak, supaya tidak masuk kategori Undian Gratis Berhadiah yang wajib izin Kemensos.
+
+## Hadiah
+- Saldo GoPay Rp20.000 per pemenang, maksimal 5 pemenang per kuis.
+- Dana pribadi pemilik akun. Tidak memakai anggaran DPRD, dana reses, atau pokir. Tanpa atribut partai.
+- Tidak dijalankan pada masa kampanye pemilu/pilkada.
+
+## Cara ikut
+1. Tulis jawaban + alasan di komentar video kuis.
+2. 1 akun = 1 jawaban; jawaban pertama yang dihitung.
+3. Batas waktu tercantum di video (umumnya 2×24 jam).
+4. Usia minimal 17 tahun.
+5. TIDAK wajib follow/like/share (aturan TikTok soal engagement buatan).
+
+## Penilaian
+- Benar sesuai materi; alasan jelas dengan bahasa sendiri; bukan salinan komentar lain.
+- Dinilai tim Rumah Aspirasi. Tidak diundi.
+
+## Aturan adil (kalau komentar sepi)
+- Jumlah pemenang = paling banyak SEPARUH dari jawaban yang memenuhi syarat (dibulatkan ke bawah), maksimal 5.
+  Contoh: 4 jawaban layak → 2 pemenang; 1 jawaban layak → 0 pemenang (hadiah tetap digulirkan).
+- Hadiah yang tidak terbagi DIGULIRKAN ke kuis berikutnya (kuis berikutnya bisa lebih dari 5 pemenang / hadiah lebih besar).
+- Pemenang tidak bisa menang lagi di 2 kuis berikutnya (jeda), supaya hadiah tidak berputar di orang yang sama.
+- Keluarga & staf Rumah Aspirasi tidak boleh ikut.
+
+## Pengumuman & penyerahan
+- Pemenang diumumkan HANYA di akun resmi (video/komentar balasan), menyebut username.
+- Pemenang mengirim nomor GoPay lewat DM akun resmi. Admin tidak pernah meminta OTP, PIN, atau transfer balik.
+- Bukti transfer ditampilkan dengan nomor diburamkan.
+- Sematkan komentar peringatan akun palsu di setiap video kuis.
+
+## Catatan
+- Pajak: nilai hadiah kecil; bila ada kewajiban pajak hadiah, ditanggung penyelenggara.
+- Sebelum kuis pertama: konsultasi singkat ke Sekretariat DPRD / Badan Kehormatan Kota Binjai soal kode etik.
+- Daftar pemenang TIDAK ditulis di repo ini (repo publik). Simpan di catatan pribadi.

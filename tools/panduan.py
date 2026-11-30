@@ -9,7 +9,11 @@ konten.json:
 {
   "seed": 5, "series": "SUARA WARGA MINGGU INI",
   "slides": [
-    {"type": "cover", "kicker": "...", "title": "Judul hook", "hl": "kata distabilo", "sub": "...", "chips": ["A","B"]},
+    {"type": "cover", "kicker": "...", "title": "Judul hook", "hl": "kata distabilo", "sub": "...", "chips": ["A","B"], "art": "phone|quiz", "coin": "Rp20RB"},
+    {"type": "roadmap", "title": "...", "nodes": [["LABEL","ket"], ...], "warn2": "label merah di node 2"},
+    {"type": "quiz", "q": "pertanyaan", "tag": "TEBAK DULU!", "hint": "...", "buttons": true},
+    {"type": "checklist", "title": "...", "items": ["..."], "foot": "..."},
+    (semua slide boleh "bg": paper|blue|yellow|navy dan "level": n untuk penanda level; konten.json boleh "levels": total)
     {"type": "step", "no": 1, "title": "...", "body": "...", "source": "...",
      "screen": [["url","cekbansos.kemensos.go.id"], ["h","Judul layar"], ["input","Label","isi"],
                 ["btn","Cari Data"], ["card",["baris1","baris2"]], ["menu",["Usul","Sanggah"],0], ["note","teks"]],
@@ -87,7 +91,7 @@ def paper(rnd):
 
 def header(d, series, i, n):
     f = F(POP, 30); s = "Rumah Aspirasi · Arridhan Pranoto"; w = d.textlength(s, font=f)
-    d.rounded_rectangle((60, 70, 60 + w + 50, 130), radius=30, fill=BLUE); d.text((85, 78), s, font=f, fill=WHITE)
+    d.rounded_rectangle((60, 70, 60 + w + 50, 130), radius=30, fill=NAVY if T["k"] == "blue" else BLUE); d.text((85, 78), s, font=f, fill=WHITE)
     fp = F(FB, 30); p = f"{i}/{n}"; pw = d.textlength(p, font=fp)
     d.rounded_rectangle((W - 60 - pw - 44, 70, W - 60, 130), radius=30, outline=th(1), width=3); d.text((W - 60 - pw - 22, 82), p, font=fp, fill=th(1))
     fs = F(FK, 30); d.text((62, 156), series, font=fs, fill=th(2))
@@ -182,6 +186,26 @@ def s_cover(sl, c, rnd, i, n):
         s -= 4
     y = highlight_title(d, 62, 360, sl["title"], sl.get("hl"), f, W - 130)
     fs, ls = fit(d, sl["sub"], FM, 44, W - 140, 170, 1.25); y = block(d, 64, y + 30, ls, fs, INK, 1.25)
+    if sl.get("art") == "quiz":  # koin hadiah + kotak kado
+        x = 62; yc = y + 40; fc = F(FB, 36)
+        for ch in sl.get("chips", []):
+            w = d.textlength(ch, font=fc)
+            if x + w + 40 > W - 60: x = 62; yc += 80
+            d.rounded_rectangle((x, yc, x + w + 44, yc + 64), radius=32, fill=WHITE, outline=INK, width=3)
+            d.text((x + 22, yc + 10), ch, font=fc, fill=INK); x += w + 64
+        cy = max(yc + 120, 1080); cx = W - 300
+        for k in range(3, 0, -1):
+            d.ellipse((cx - 190 + k * 10, cy + k * 12, cx + 190 + k * 10, cy + 380 + k * 12), fill=(200, 150, 0) if k > 1 else INK)
+        d.ellipse((cx - 190, cy, cx + 190, cy + 380), fill=YEL, outline=INK, width=8)
+        d.ellipse((cx - 150, cy + 40, cx + 150, cy + 340), outline=INK, width=5)
+        d.text((cx, cy + 150), sl.get("coin", "Rp20RB"), font=F(ARC, 54), fill=INK, anchor="mm")
+        d.text((cx, cy + 235), "GoPay", font=F(FK, 40), fill=INK, anchor="mm")
+        gx, gy = 90, cy + 120
+        d.rectangle((gx, gy + 80, gx + 260, gy + 300), fill=RED, outline=INK, width=6)
+        d.rectangle((gx - 20, gy + 30, gx + 280, gy + 100), fill=RED, outline=INK, width=6)
+        d.rectangle((gx + 110, gy + 30, gx + 150, gy + 300), fill=YEL, outline=INK, width=4)
+        d.ellipse((gx + 40, gy - 40, gx + 130, gy + 40), outline=INK, width=8); d.ellipse((gx + 130, gy - 40, gx + 220, gy + 40), outline=INK, width=8)
+        return im
     # HP kecil miring + tanda tanya
     ph = Image.new("RGBA", (400, 640), (0, 0, 0, 0)); p = ImageDraw.Draw(ph)
     p.rounded_rectangle((0, 0, 400, 640), radius=50, fill=NAVY); p.rounded_rectangle((18, 18, 382, 622), radius=36, fill=WHITE)
@@ -300,12 +324,12 @@ def _quiz(d, sl):
     d.text((W / 2, 510), sl.get("tag", "TEBAK DULU!"), font=fk, fill=YEL, anchor="mm")
     f, li = fit(d, sl["q"], ARC, 104, W - 140, 520, 1.1); y = block(d, 0, 600, li, f, th(1), 1.1, center=True) + 70
     bw = 400
-    for k, (lab, col) in enumerate((("BENAR", GREEN), ("SALAH", RED))):
+    for k, (lab, col) in enumerate((("BENAR", GREEN), ("SALAH", RED)) if sl.get("buttons", True) else ()):
         x = 100 + k * (bw + 80) - 20
         d.rounded_rectangle((x + 10, y + 14, x + bw + 10, y + 184), radius=40, fill=INK)
         d.rounded_rectangle((x, y, x + bw, y + 170), radius=40, fill=col, outline=INK, width=6)
         d.text((x + bw / 2, y + 85), lab, font=F(ARC, 64), fill=WHITE, anchor="mm")
-    y += 260
+    y += 260 if sl.get("buttons", True) else 0
     d.text((W / 2, y), sl.get("hint", "Tulis tebakanmu, lalu geser"), font=F(FB, 44), fill=th(1), anchor="ma")
 
 def _checklist(d, sl):

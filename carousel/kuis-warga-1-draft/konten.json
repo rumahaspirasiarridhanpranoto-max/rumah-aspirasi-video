@@ -1,0 +1,25 @@
+{
+ "seed": 41, "series": "KUIS WARGA #1",
+ "slides": [
+  {"type": "cover", "bg": "paper", "art": "quiz", "coin": "Rp20RB", "kicker": "KUIS WARGA #1", "title": "Jawab Paling Jelas, Dapat GoPay", "hl": "GoPay",
+   "sub": "5 jawaban terbaik masing-masing dapat Rp20 ribu. Bukan undian, dinilai dari isi jawaban.", "chips": ["5 pemenang", "Rp20 ribu", "Gratis"]},
+  {"type": "quiz", "bg": "blue", "buttons": false, "tag": "PERTANYAANNYA", "q": "Kenapa IKD harus aktif sebelum daftar bansos lewat HP?", "hint": "Jawab di komentar pakai bahasamu sendiri"},
+  {"type": "checklist", "bg": "yellow", "title": "Cara ikut", "hl": "ikut",
+   "items": ["Tulis jawaban + alasannya di komentar video ini", "1 akun = 1 jawaban (yang pertama dihitung)", "Batas: Minggu, 6 Des 2026 pukul 18.00 WIB", "Usia minimal 17 tahun", "Tidak wajib follow, like, atau share"],
+   "foot": "Petunjuk: jawabannya ada di modul bansos 5 level di akun ini."},
+  {"type": "checklist", "bg": "paper", "title": "Cara kami menilai", "hl": "menilai",
+   "items": ["Jawabannya benar sesuai materi", "Alasannya jelas & mudah dipahami", "Ditulis sendiri, bukan salinan komentar lain"],
+   "foot": "Dinilai tim Rumah Aspirasi. Tidak diundi."},
+  {"type": "warn", "bg": "paper", "title": "BIAR ADIL", "items": [
+    "Maksimal 5 pemenang, dan paling banyak separuh dari jawaban yang memenuhi syarat. Sisa hadiah ditambahkan ke kuis berikutnya.",
+    "Pemenang kuis ini tidak bisa menang lagi di 2 kuis berikutnya.",
+    "Keluarga dan staf Rumah Aspirasi tidak boleh ikut."]},
+  {"type": "warn", "bg": "paper", "title": "WASPADA AKUN PALSU", "items": [
+    "Pemenang hanya diumumkan di akun @rumahaspirasi_arridhan, Senin 7 Des 2026.",
+    "Kami hanya meminta nomor GoPay lewat DM akun resmi ini.",
+    "Kami TIDAK PERNAH meminta OTP, PIN, atau transfer balik."]},
+  {"type": "closing", "bg": "navy", "title": "Siap jawab?", "hl": "jawab?",
+   "items": ["Kenapa IKD harus aktif sebelum daftar bansos lewat HP?"],
+   "cta": "Tulis jawabanmu di komentar sekarang. Ajak tetangga ikut belajar!"}
+ ]
+}
