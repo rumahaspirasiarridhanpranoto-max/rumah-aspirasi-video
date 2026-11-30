@@ -58,7 +58,7 @@
     "A: Pulpen Rp... karena ... (tulis cara hitungmu)",
     "B: Soal usulanku (bebas tema: logika, hitungan, bahasa, pengetahuan umum): ... Jawabannya: ..."
    ],
-   "note": "Soal B terbaik jadi soal kuis berikutnya + namamu disebut!"
+   "note": "Soal B terbaik jadi kuis berikutnya!"
   },
   {
    "type": "flow",
