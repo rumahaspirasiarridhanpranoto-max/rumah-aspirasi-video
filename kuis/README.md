@@ -9,7 +9,8 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 
 ## Hadiah
 - Saldo GoPay Rp20.000 per pemenang, maksimal 5 pemenang per kuis.
-- Hadiah atas nama RUMAH ASPIRASI. Sumber dana: UANG PRIBADI pemilik yang disalurkan melalui Rumah Aspirasi (ditegaskan pemilik 30 Nov 2026). BUKAN anggaran DPRD/APBD, dana reses, atau pokir. Tanpa atribut partai.
+- Hadiah atas nama RUMAH ASPIRASI. Sumber dana: uang pribadi pemilik ATAU dana CSR usaha milik pemilik, disalurkan melalui Rumah Aspirasi (30 Nov 2026). BUKAN anggaran DPRD/APBD, dana reses, atau pokir. Tanpa atribut partai.
+- Caption cukup menulis "Hadiah dari Rumah Aspirasi, bukan dana pemerintah" (benar untuk kedua sumber). Bila dana CSR usaha: usaha tersebut sebaiknya bukan rekanan/penyedia Pemkot Binjai; nama usaha tidak perlu ditampilkan, dan bila ditampilkan tulis jujur sebagai pendukung.
 - Kuis tidak disponsori TikTok atau GoPay; tulis kalimat ini di caption dan slide. Nama GoPay boleh disebut sebagai alat bayar, tanpa logo.
 - Tidak dijalankan selama tahapan pemilu/pilkada berjalan (risiko laporan politik uang ke Bawaslu).
 
