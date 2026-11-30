@@ -330,7 +330,7 @@ def _quiz(d, sl):
         d.rounded_rectangle((x, y, x + bw, y + 170), radius=40, fill=col, outline=INK, width=6)
         d.text((x + bw / 2, y + 85), lab, font=F(ARC, 64), fill=WHITE, anchor="mm")
     y += 260 if sl.get("buttons", True) else 0
-    d.text((W / 2, y), sl.get("hint", "Tulis tebakanmu, lalu geser"), font=F(FB, 44), fill=th(1), anchor="ma")
+    fh, lh_ = fit(d, sl.get("hint", "Tulis tebakanmu, lalu geser"), FB, 46, W - 160, 200, 1.2); block(d, 0, y, lh_, fh, th(1), 1.2, center=True)
 
 def _checklist(d, sl):
     f = F(ARC, 80); y = highlight_title(d, 62, 0, sl["title"], sl.get("hl"), f, W - 130) + 40
