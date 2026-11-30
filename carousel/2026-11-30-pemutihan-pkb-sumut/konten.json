@@ -1,0 +1,12 @@
+{
+ "style": "berita", "seed": 11,
+ "label": "INFO PENTING · HARI TERAKHIR",
+ "ticker": "Pemutihan PKB Sumut berakhir 30 November 2026 · bayar lewat aplikasi SIGNAL atau e-SAMSAT · syarat & ketentuan berlaku",
+ "slides": [
+  {"type": "cover", "tag": "PAJAK KENDARAAN · SUMUT", "big": "HARI INI", "biglabel": "Hari terakhir pemutihan PKB Sumut", "title": "Pajak motor nunggak? Hari ini terakhir", "sub": "Denda dan tunggakan lama bisa dihapus, tapi hanya sampai 30 November 2026. Geser, lalu kirim ke yang pajaknya mati."},
+  {"type": "number", "tag": "PERIODE", "big": "2–30 NOV", "label": "Program hanya berlaku satu bulan", "body": "Sampai konten ini dibuat, kami belum menemukan pengumuman perpanjangan. Jangan menunggu besok.", "source": "Sumber: Kompas.com (1/11/2026), detikOto (3/11/2026), DDTC News (6/11/2026)"},
+  {"type": "steps", "tag": "YANG DIHAPUS", "title": "5 keringanan pemutihan", "steps": [["Tunggakan lama", "Pokok tunggakan PKB tahun ketiga dan seterusnya dibebaskan."], ["Denda PKB", "Seluruh denda PKB dibebaskan."], ["BBNKB II", "Pokok dan denda balik nama kendaraan bekas dibebaskan."], ["Progresif", "Pajak progresif dibebaskan."], ["Denda SWDKLLJ", "Denda SWDKLLJ tahun sebelumnya dibebaskan."]], "source": "Sumber: Bapenda Sumut via detikOto (3/11/2026), DDTC News (6/11/2026)"},
+  {"type": "steps", "tag": "CARANYA", "title": "Bayar dari HP, tanpa calo", "steps": [["Buka aplikasi resmi", "Bayar lewat aplikasi SIGNAL atau e-SAMSAT."], ["Cek tagihanmu", "Pastikan keringanan sudah terhitung sebelum membayar. Syarat dan ketentuan berlaku."], ["Ragu? Tanya resmi", "Hubungi Samsat atau Bapenda Sumut, jangan lewat perantara yang minta uang tambahan."]], "source": "Sumber: detikOto (3/11/2026), DDTC News (6/11/2026)"},
+  {"type": "closing", "title": "Kendaraanmu termasuk yang mana?", "items": ["A. Pajak aman, tidak nunggak", "B. Nunggak 1–2 tahun", "C. Nunggak 3 tahun lebih"], "cta": "Jawab A/B/C di komentar & tag teman yang pajaknya mati. Follow untuk info penting berikutnya!"}
+ ]
+}
