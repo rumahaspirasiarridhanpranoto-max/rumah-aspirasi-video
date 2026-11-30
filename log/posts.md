@@ -12,6 +12,7 @@
 | 2026-11-28 18:00 | Binjai Punya Cerita #1 (Sabtu) | gaya poster/majalah baru (tools/poster.py) | Kenapa Kota Kita Bernama Binjai? | 445180582 |
 | 2026-11-29 10:00 | Kamus Warga 60 Detik Part 1 (Minggu) | aspirasi + gaya KAMUS baru (tools/kamus.py) | Interpelasi, angket, apa bedanya? (3 hak DPRD kab/kota, UU 23/2014 Pasal 159-160) | 445972121 |
 | 2026-11-29 18:00 | Info Penting Minggu Ini (sisipan) | ekonomi warga + gaya BERITA TV baru (tools/berita.py) | UMK Binjai 2027 diusulkan naik 7,21% (usulan Rp3.610.740; siapa berhak, Pasal 88E/90B/92 UU 6/2023) | 446226965 |
+| 2026-11-30 13:15 | Info Penting (sisipan, mendesak) | ekonomi warga + gaya BERITA TV (tools/berita.py) | Hari terakhir pemutihan PKB Sumut (2-30 Nov 2026: 5 keringanan, bayar via SIGNAL/e-SAMSAT) | 447229121 |
 | 2026-11-30 15:00 | Suara Warga Minggu Ini (Senin; komentar minggu ini kosong → edukasi kewargaan) | aspirasi + gaya PANDUAN HP v2 (tools/panduan.py: warna per slide, level, roadmap, kuis, checklist), 12 slide | Daftar Bansos Kini Lewat HP. Sudah Siap? (cek NIK, aktivasi IKD, daftar mandiri Perlinsos Digital, usul & sanggah Cek Bansos, Agen Perlinsos, waspada pungutan) | 447225297 (telat dari 10:00; 12 slide modul 5 LEVEL + kuis + checklist, disetujui pemilik) |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
@@ -23,4 +24,5 @@
 - Kamus Warga Part 1 (29 Nov 2026): hak interpelasi, angket, menyatakan pendapat DPRD kab/kota (Pasal 159), hak anggota (Pasal 160), salah kaprah 'angket = pasti salah'. Part 2 dari istilah yang diminta warga di komentar.
 - Info Penting (29 Nov 2026): usulan UMK 2027 Binjai/Medan/Deli Serdang/Langkat & UMP Sumut, alur penetapan SK Gubernur, siapa berhak UMK, larangan bayar di bawah UMK. Lanjutan wajar: kabar SK final (angka resmi) bila sudah terbit.
 - Bansos (30 Nov 2026, modul): IKD pintu masuk (QR petugas Dukcapil), perlinsos.kemensos.go.id daftar mandiri BPNT/PKH, Agen Perlinsos (agent-perlinsos.kemensos.go.id, sukarela, dilarang pungut biaya); cek status NIK di cekbansos.kemensos.go.id, data DTSEN, kosong ≠ tidak berhak, menu Usul (diri/keluarga/warga lain) & Sanggah di aplikasi Cek Bansos, jalur kelurahan, waspada link palsu/OTP. Belum dibahas: desil, nilai PKH/BPNT per tahap.
+- Pemutihan PKB Sumut (30 Nov 2026, hari terakhir): periode 2-30 Nov, 5 keringanan, bayar via SIGNAL/e-SAMSAT. Lanjutan wajar hanya bila ada program baru/perpanjangan resmi.
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
