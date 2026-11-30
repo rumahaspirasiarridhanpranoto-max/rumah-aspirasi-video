@@ -110,7 +110,9 @@ def phone(im, top, screen, callout=None, rnd=None):
         if k == "url":
             d.rounded_rectangle((cx, y, cx + cw, y + 60), radius=30, fill=(236, 240, 248))
             d.ellipse((cx + 20, y + 20, cx + 40, y + 40), outline=GREEN, width=4)
-            d.text((cx + 56, y + 13), el[1], font=F(FM, 32), fill=INK); y += 90
+            fs = 32
+            while fs > 20 and d.textlength(el[1], font=F(FM, fs)) > cw - 76: fs -= 1
+            d.text((cx + 56, y + 30), el[1], font=F(FM, fs), fill=INK, anchor="lm"); y += 90
         elif k == "h":
             f, li = fit(d, el[1], FB, 46, cw, 120); y = block(d, cx, y, li, f, INK, 1.15) + 14
         elif k == "input":

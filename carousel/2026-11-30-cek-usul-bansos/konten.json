@@ -1,24 +1,26 @@
 {
- "seed": 30,
- "series": "SUARA WARGA MINGGU INI",
+ "seed": 31,
+ "series": "MODUL WARGA · BANSOS DIGITAL",
  "slides": [
   {
    "type": "cover",
-   "kicker": "PANDUAN HP",
-   "title": "Layak Dapat Bansos, Tapi Namanya Tak Ada?",
-   "hl": "Tak Ada?",
-   "sub": "Banyak warga cuma mengeluh di grup. Padahal ada jalur resmi untuk cek, mengusulkan, dan menyanggah.",
+   "kicker": "MODUL LENGKAP",
+   "title": "Daftar Bansos Kini Lewat HP. Sudah Siap?",
+   "hl": "Lewat HP.",
+   "sub": "Dari cek status, aktivasi IKD, daftar mandiri, usul & sanggah, sampai cara jadi Agen Perlinsos. Simpan modul ini.",
    "chips": [
-    "Cek pakai NIK",
+    "Cek NIK",
+    "IKD",
+    "Perlinsos",
     "Usul & Sanggah",
-    "Jalur kelurahan"
+    "Agen"
    ]
   },
   {
    "type": "step",
    "no": 1,
    "title": "Cek status pakai NIK",
-   "body": "Buka cekbansos.kemensos.go.id, masukkan 16 digit NIK sesuai KTP, ketik kode huruf, lalu tekan Cari Data. Gratis.",
+   "body": "Buka cekbansos.kemensos.go.id, masukkan 16 digit NIK sesuai KTP, ketik kode huruf, tekan Cari Data. Kalau kosong, belum tentu tidak berhak: bisa jadi datanya belum padan.",
    "screen": [
     [
      "url",
@@ -34,53 +36,72 @@
      "1275 •••• •••• ••••"
     ],
     [
-     "input",
-     "Kode huruf",
-     "XK7P2"
-    ],
-    [
      "btn",
      "Cari Data"
     ]
    ],
    "callout": "Pakai NIK, bukan nomor KK",
-   "source": "Liputan6 & Journalarta, 26/11/2026"
+   "source": "Liputan6 (26/11/2026), detikNews"
   },
   {
    "type": "step",
    "no": 2,
-   "title": "Baca hasilnya dengan tenang",
-   "body": "Muncul nama dan status program (Sembako, PKH, PBI-JK). Data kini dari DTSEN. Kalau kosong, belum tentu kamu tidak berhak: bisa jadi datanya belum padan.",
+   "title": "Aktifkan IKD dulu",
+   "body": "IKD (KTP digital) jadi pintu masuk utama bansos digital. Unduh aplikasi IKD resmi, isi NIK, email, nomor HP, verifikasi wajah, lalu pindai QR dari petugas Dukcapil/kecamatan.",
    "screen": [
     [
-     "url",
-     "cekbansos.kemensos.go.id"
-    ],
-    [
      "h",
-     "Hasil Pencarian"
+     "Identitas Kependudukan Digital"
     ],
     [
-     "card",
-     [
-      "Nama: B••• S•••",
-      "Program: ...",
-      "Status: ..."
-     ]
+     "input",
+     "NIK",
+     "1275 •••• •••• ••••"
     ],
     [
-     "note",
-     "Contoh ilustrasi, bukan data asli."
+     "input",
+     "Email & No. HP",
+     "••••@mail.com"
+    ],
+    [
+     "btn",
+     "Scan QR Petugas"
     ]
    ],
-   "callout": "Kosong? Cek ulang NIK dulu",
-   "source": "Liputan6 & Journalarta, 26/11/2026"
+   "callout": "QR hanya dari petugas resmi",
+   "source": "Dukcapil Kemendagri (30/11/2026), Suara.com (13/11/2026)"
   },
   {
    "type": "step",
    "no": 3,
-   "title": "Usulkan lewat aplikasi",
-   "body": "Unduh aplikasi resmi Cek Bansos (pengembang: Kementerian Sosial RI), daftar akun dengan data diri sesuai KTP & KK. Lewat fitur usul, kamu bisa mengusulkan diri sendiri atau tetangga yang layak.",
+   "title": "Daftar mandiri di Perlinsos",
+   "body": "Buka perlinsos.kemensos.go.id, masuk dengan IKD, verifikasi wajah, pilih BPNT/PKH, isi data diri & ID pelanggan PLN. Tetap diseleksi dan diverifikasi.",
+   "screen": [
+    [
+     "url",
+     "perlinsos.kemensos.go.id"
+    ],
+    [
+     "btn",
+     "Masuk dengan IKD"
+    ],
+    [
+     "menu",
+     [
+      "BPNT",
+      "PKH"
+     ],
+     0
+    ]
+   ],
+   "callout": "Daftar ≠ otomatis dapat",
+   "source": "CNN Indonesia (23/11/2026), detikSumbagsel"
+  },
+  {
+   "type": "step",
+   "no": 4,
+   "title": "Usul & sanggah lewat aplikasi",
+   "body": "Aplikasi resmi Cek Bansos (Kemensos RI): usulkan diri sendiri atau tetangga yang layak, atau beri sanggahan atas penerima yang dinilai tidak layak. Wajib alasan jelas.",
    "screen": [
     [
      "h",
@@ -96,67 +117,63 @@
     ],
     [
      "note",
-     "Aplikasi sering gagal login? Pakai jalur kelurahan (slide 6)."
+     "Sering gagal login? Pakai jalur kelurahan."
     ]
    ],
    "callout": "Tetangga juga boleh diusulkan",
-   "source": "App Store: Cek Bansos (Kemensos RI); kemensos.go.id; detikNews"
-  },
-  {
-   "type": "step",
-   "no": 4,
-   "title": "Sanggah yang tidak tepat",
-   "body": "Lewat fitur sanggah, warga bisa memberi tanggapan atas penerima di sekitar wilayahnya yang dinilai tidak layak. Sertakan alasan yang jelas, bukan sekadar curiga.",
-   "screen": [
-    [
-     "h",
-     "Aplikasi Cek Bansos"
-    ],
-    [
-     "menu",
-     [
-      "Usul",
-      "Sanggah"
-     ],
-     1
-    ],
-    [
-     "note",
-     "Sanggah = koreksi data, bukan untuk menyerang orang."
-    ]
-   ],
-   "callout": "Wajib alasan yang jelas",
-   "source": "App Store: Cek Bansos (Kemensos RI); detikNews"
+   "source": "App Store Cek Bansos (Kemensos RI), detikNews"
   },
   {
    "type": "compare",
-   "title": "Datang ke kelurahan? Begini biar didengar",
-   "hl": "kelurahan?",
-   "body": "Tidak punya HP yang mendukung? Datangi kantor kelurahan dengan KTP dan KK.",
-   "bad": "\"Pak, kok tetangga dapat, saya nggak?\"",
-   "good": "Bawa KTP + KK asli, sebut hasil cek NIK, tunjukkan bukti kondisi (mis. foto rumah, tagihan listrik).",
-   "source": "Liputan6 (26/11/2026), detikNews (25/9/2025)"
+   "title": "Tak punya HP atau gaptek?",
+   "hl": "HP",
+   "body": "Minta bantuan Agen Perlinsos atau datang ke kelurahan membawa KTP dan KK.",
+   "bad": "Titip KTP, PIN, dan uang ke orang yang menawarkan \"jasa daftar bansos\".",
+   "good": "Dibantu Agen Perlinsos atau petugas kelurahan, gratis, dan PIN tetap kamu yang pegang.",
+   "source": "Metro TV (7/10/2026), detikSumbagsel, Liputan6"
+  },
+  {
+   "type": "step",
+   "no": 5,
+   "title": "Mau jadi Agen Perlinsos?",
+   "body": "Syarat: e-KTP dan IKD aktif. Daftar di agent-perlinsos.kemensos.go.id. Agen membantu warga mendaftar, bukan penentu siapa yang dapat.",
+   "screen": [
+    [
+     "url",
+     "agent-perlinsos.kemensos.go.id"
+    ],
+    [
+     "btn",
+     "Daftar Menjadi Agen"
+    ],
+    [
+     "note",
+     "Verifikasi wajah → setujui Pernyataan Komitmen Agen."
+    ]
+   ],
+   "callout": "Sukarela, tanpa gaji",
+   "source": "CNN Indonesia, detikSumbagsel, Metro TV"
   },
   {
    "type": "warn",
-   "title": "WASPADA LINK PALSU",
+   "title": "WASPADA PENIPUAN",
    "items": [
-    "Cek hanya di situs berakhiran kemensos.go.id atau aplikasi Cek Bansos dari Play Store/App Store.",
-    "Link dari pesan berantai WA/Telegram dan Google Form bukan jalur resmi.",
-    "Jangan pernah berikan PIN ATM, kode OTP, atau uang \"administrasi\" kepada siapa pun."
+    "Agen dilarang memungut biaya apa pun. Ada yang minta uang untuk daftar bansos atau jadi agen? Tolak.",
+    "Hanya situs berakhiran kemensos.go.id; aplikasi IKD & Cek Bansos dari Play Store/App Store.",
+    "Jangan berikan PIN IKD, kode OTP, atau PIN ATM kepada siapa pun."
    ],
-   "source": "Journalarta (26/11/2026), Liputan6"
+   "source": "detikSumbagsel, Metro TV (7/10/2026), Journalarta"
   },
   {
    "type": "closing",
-   "title": "Sudah pernah cek NIK keluargamu?",
-   "hl": "NIK",
+   "title": "Kamu di posisi mana?",
+   "hl": "posisi",
    "items": [
-    "A. Sudah, terdaftar",
-    "B. Sudah, tapi tidak ditemukan",
-    "C. Belum pernah cek"
+    "A. IKD sudah aktif",
+    "B. Belum aktivasi IKD",
+    "C. Mau jadi Agen Perlinsos"
    ],
-   "cta": "Jawab A/B/C di komentar + sebut kelurahanmu. Follow untuk panduan warga berikutnya!"
+   "cta": "Jawab A/B/C di komentar + sebut kelurahanmu. Follow untuk modul warga berikutnya!"
   }
  ]
 }
