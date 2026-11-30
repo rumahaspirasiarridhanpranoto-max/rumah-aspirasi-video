@@ -1,0 +1,33 @@
+{
+  "seed": 30, "series": "SUARA WARGA MINGGU INI",
+  "slides": [
+    {"type": "cover", "kicker": "PANDUAN HP", "title": "Layak Dapat Bansos, Tapi Namanya Tak Ada?", "hl": "Tak Ada?",
+     "sub": "Banyak warga cuma mengeluh di grup. Padahal ada jalur resmi untuk cek, mengusulkan, dan menyanggah.",
+     "chips": ["Cek pakai NIK", "Usul & Sanggah", "Jalur kelurahan"]},
+    {"type": "step", "no": 1, "title": "Cek status pakai NIK", "body": "Buka cekbansos.kemensos.go.id, masukkan 16 digit NIK sesuai KTP, ketik kode huruf, lalu tekan Cari Data. Gratis.",
+     "screen": [["url","cekbansos.kemensos.go.id"], ["h","Cek Penerima Bansos"], ["input","NIK (16 digit)","1275 •••• •••• ••••"], ["input","Kode huruf","XK7P2"], ["btn","Cari Data"]],
+     "callout": "Pakai NIK, bukan nomor KK", "source": "Liputan6 & Journalarta, 26/11/2026"},
+    {"type": "step", "no": 2, "title": "Baca hasilnya dengan tenang", "body": "Muncul nama dan status program (Sembako, PKH, PBI-JK). Data kini dari DTSEN. Kalau kosong, belum tentu kamu tidak berhak: bisa jadi datanya belum padan.",
+     "screen": [["url","cekbansos.kemensos.go.id"], ["h","Hasil Pencarian"], ["card",["Nama: B••• S•••","Program: ...","Status: ..."]], ["note","Contoh ilustrasi, bukan data asli."]],
+     "callout": "Kosong? Cek ulang NIK dulu", "source": "Liputan6 & Journalarta, 26/11/2026"},
+    {"type": "step", "no": 3, "title": "Usulkan lewat aplikasi", "body": "Di aplikasi resmi Cek Bansos, daftar akun (NIK, KK, foto KTP, swafoto). Menu USUL: usulkan diri sendiri, keluarga, atau tetangga yang layak.",
+     "screen": [["h","Aplikasi Cek Bansos"], ["menu",["Usul","Sanggah"],0], ["note","Isi data sesuai KTP & KK, beri alasan jelas, unggah bukti."]],
+     "callout": "Tetangga juga boleh diusulkan", "source": "detikNews (25/9/2025), Liputan6"},
+    {"type": "step", "no": 4, "title": "Sanggah yang tidak tepat", "body": "Menu SANGGAH untuk menanggapi penerima yang dinilai tidak layak atau data yang keliru. Pengajuan diverifikasi petugas Dinas Sosial.",
+     "screen": [["h","Aplikasi Cek Bansos"], ["menu",["Usul","Sanggah"],1], ["note","Bukti pendukung: SKTM, foto rumah, tagihan listrik, dll."]],
+     "callout": "Wajib alasan + bukti", "source": "detikNews, 25/9/2025"},
+    {"type": "compare", "title": "Datang ke kelurahan? Begini biar didengar", "hl": "kelurahan?",
+     "body": "Tidak punya HP yang mendukung? Datangi kantor kelurahan dengan KTP dan KK.",
+     "bad": "\"Pak, kok tetangga dapat, saya nggak?\"",
+     "good": "Bawa KTP + KK asli, sebut hasil cek NIK, tunjukkan bukti kondisi (mis. foto rumah, tagihan listrik).",
+     "source": "Liputan6 (26/11/2026), detikNews (25/9/2025)"},
+    {"type": "warn", "title": "WASPADA LINK PALSU", "items": [
+       "Cek hanya di situs berakhiran kemensos.go.id atau aplikasi Cek Bansos dari Play Store/App Store.",
+       "Link dari pesan berantai WA/Telegram dan Google Form bukan jalur resmi.",
+       "Jangan pernah berikan PIN ATM, kode OTP, atau uang \"administrasi\" kepada siapa pun."],
+     "source": "Journalarta (26/11/2026), Liputan6"},
+    {"type": "closing", "title": "Sudah pernah cek NIK keluargamu?", "hl": "NIK",
+     "items": ["A. Sudah, terdaftar", "B. Sudah, tapi tidak ditemukan", "C. Belum pernah cek"],
+     "cta": "Jawab A/B/C di komentar + sebut kelurahanmu. Follow untuk panduan warga berikutnya!"}
+  ]
+}
