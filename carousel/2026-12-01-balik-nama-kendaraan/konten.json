@@ -1,0 +1,125 @@
+{
+ "seed": 1201,
+ "series": "TIPS SELASA",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BELI MOTOR/MOBIL BEKAS?",
+   "title": "STNK Masih Nama Orang Lain?",
+   "hl": "Orang|Lain?",
+   "sub": "Tahun ini masih dilonggarkan. Tahun depan, tidak lagi.",
+   "card": [
+    "NAMA PEMILIK",
+    "BUKAN NAMAMU"
+   ],
+   "stamp": "WAJIB 2027"
+  },
+  {
+   "type": "doc",
+   "no": "01",
+   "title": "Kelonggaran 2026",
+   "hl": "2026",
+   "big": "Tanpa KTP pemilik lama",
+   "body": "Sepanjang 2026, Samsat diminta Korlantas melayani bayar pajak tahunan walau KTP pemilik lama tidak ada. Syaratnya: isi formulir pernyataan bahwa kamu akan balik nama.",
+   "stamp": "ISI FORMULIR",
+   "source": "Korlantas Polri via detikOto (17/5/2026), DDTCNews (26/4/2026)"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Tenggatnya: tahun depan",
+   "hl": "Tenggatnya",
+   "big": "2027",
+   "body": "Korlantas menyebut kelonggaran ini hanya untuk 2026. Mulai 2027, kendaraan bekas diminta sudah dibalik nama ke pemilik sekarang. Jangan tunggu antrean menumpuk di akhir tahun.",
+   "stamp": "JANGAN TUNDA",
+   "source": "Dirregident Korlantas Polri via detikOto (17/5/2026), DDTCNews (26/4/2026)"
+  },
+  {
+   "type": "receipt",
+   "title": "Kabar baik: bea balik nama kendaraan bekas Rp0",
+   "head": [
+    "",
+    "MOTOR",
+    "MOBIL"
+   ],
+   "rows": [
+    [
+     "BBN bekas",
+     "Rp0",
+     "Rp0",
+     "green"
+    ],
+    [
+     "STNK baru",
+     "100.000",
+     "200.000"
+    ],
+    [
+     "Plat (TNKB)",
+     "60.000",
+     "100.000"
+    ],
+    [
+     "BPKB baru",
+     "225.000",
+     "375.000"
+    ]
+   ],
+   "total": [
+    "PNBP",
+    "385.000",
+    "675.000"
+   ],
+   "note": "Ditambah pajak (PKB) & SWDKLLJ tahun berjalan sesuai notis. Bayar hanya di loket/kanal resmi Samsat.",
+   "source": "UU 1/2022 (HKPD) & PP 76/2020 via detikOto (4/1/2026), DDTCNews"
+  },
+  {
+   "type": "checklist",
+   "title": "Siapkan berkas ini",
+   "hl": "berkas",
+   "items": [
+    "e-KTP pemilik baru (kamu)",
+    "STNK asli + fotokopi",
+    "BPKB asli + fotokopi",
+    "Notis pajak terakhir",
+    "Kwitansi jual-beli bermeterai",
+    "Bawa kendaraannya untuk cek fisik"
+   ],
+   "foot": "Tip: pastikan BPKB asli di tanganmu sebelum melunasi kendaraan bekas.",
+   "source": "detikOto (4/1/2026); ketentuan bisa berbeda per Samsat, tanyakan petugas"
+  },
+  {
+   "type": "compare",
+   "title": "Cara urus: mana yang lebih aman?",
+   "bad": [
+    "KURANG AMAN",
+    "Titip ke calo, bayar \"paket\" tanpa rincian, tidak pegang bukti bayar resmi."
+   ],
+   "good": [
+    "LEBIH AMAN",
+    "Datang sendiri ke Samsat, bayar sesuai notis di loket resmi, simpan semua bukti bayar."
+   ],
+   "source": "Tarif resmi: PP 76/2020"
+  },
+  {
+   "type": "doc",
+   "no": "03",
+   "title": "\"Pemutihan masih ada?\"",
+   "hl": "Pemutihan",
+   "big": "Sudah tutup 30 Nov",
+   "body": "Menjawab pertanyaan warga di komentar: pemutihan pajak kendaraan Sumut berlaku 2 sampai 30 November 2026 dan sudah berakhir. Balik nama tetap bisa diurus kapan saja.",
+   "stamp": "BERAKHIR",
+   "source": "DDTCNews (6/11/2026), Industry.co.id (22/11/2026)"
+  },
+  {
+   "type": "closing",
+   "title": "Kendaraanmu masuk yang mana?",
+   "options": [
+    "A Sudah atas nama sendiri",
+    "B Masih nama pemilik lama",
+    "C Masih kredit, BPKB di leasing"
+   ],
+   "cta": "Jawab A, B, atau C di komentar. Follow untuk Tips Selasa berikutnya!"
+  }
+ ]
+}
