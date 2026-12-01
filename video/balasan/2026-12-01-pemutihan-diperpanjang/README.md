@@ -1,0 +1,1 @@
+Video "Membalas @rollykesemeleke": pemutihan PKB Sumut DIPERPANJANG sampai 26 Des 2026 (Sekretaris Bapenda Sumut via Mistar.id 1/12/2026; Suara.com 1/12/2026) + ralat carousel 1 Des slide 7 ("sudah tutup 30 Nov") + KTP pemilik lama tidak wajib selama 2026 (Korlantas). Diminta pemilik 1 Des 2026.

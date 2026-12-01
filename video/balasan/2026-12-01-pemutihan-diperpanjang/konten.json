@@ -1,0 +1,31 @@
+{
+ "comment": "masi ada pemutihan? kalau urus pajak sekalian balik nama apa harus ada foto copy ktp pemilik pertama?",
+ "user": "@rollykesemeleke",
+ "bg": [
+  "video/balasan/2026-12-01-pemutihan-diperpanjang/latar.jpg"
+ ],
+ "headline": "Pemutihan Sumut|DIPERPANJANG!",
+ "intro": "Sampai 26 Desember 2026:",
+ "items": [
+  "Tunggakan PKB thn ke-3 dst hapus",
+  "BBNKB II & pajak progresif bebas",
+  "Denda SWDKLLJ tahun lalu bebas"
+ ],
+ "outro": "Soal KTP pemilik lama?|Tahun ini tidak wajib",
+ "cta": "Isi formulir balik nama",
+ "mood": "nasional",
+ "basis": {
+  "tag": "SUMBER RESMI",
+  "title": "Ralat & dasar|informasinya",
+  "cards": [
+   {
+    "text": "Ralat: tadi pagi kami tulis pemutihan sudah tutup. Bapenda Sumut kini memperpanjangnya sampai 26 Desember 2026.",
+    "src": "Bapenda Sumut via Mistar.id & Suara.com, 1/12/2026"
+   },
+   {
+    "text": "Sepanjang 2026, pajak tahunan bisa dibayar tanpa KTP pemilik lama, asal mengisi formulir/pernyataan untuk balik nama.",
+    "src": "Korlantas via detikOto (17/5/2026)"
+   }
+  ]
+ }
+}
