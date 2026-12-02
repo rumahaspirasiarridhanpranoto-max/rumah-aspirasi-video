@@ -17,7 +17,7 @@
 | 2026-12-04 18:00 | Kuis Asah Otak #1 (sisipan; hadiah GoPay dari uang pribadi via Rumah Aspirasi) | gaya GAME SHOW baru (tools/kuis.py) | Berani Jawab? (soal pulpen + buku; A jawaban+cara, B usulan soal bebas tema; batas 6 Des 18.00; penilaian otomatis 7 Des 07.47) | 447250785 |
 | 2026-12-01 10:00 | Tips & trik (Selasa) | tips + gaya BERKAS baru (tools/berkas.py: map dokumen, cap, struk biaya) | STNK Masih Nama Orang Lain? (bayar pajak tanpa KTP pemilik lama 2026, balik nama 2027, BBN bekas Rp0 + PNBP, berkas, jawaban 'pemutihan sudah tutup') | 448676034 |
 | 2026-12-01 19:30 | Membalas @komentar (sisipan, ralat) | video balas (tools/balas_video.py) | Membalas @rollykesemeleke: Pemutihan Sumut DIPERPANJANG s.d. 26 Des 2026 + ralat slide 7 carousel pagi | 449196105 |
-| 2026-12-02 10:00 | Waspada Penipuan Pekan Ini (Rabu) | tekno + gaya LAYAR HP baru (tools/layar.py: mockup chat ilustrasi, tanda bahaya bernomor, kuis A/B, langkah darurat) | Pesan Tilang Ini Bisa Kuras Rekeningmu (APK tilang ETLE palsu, link pemutihan palsu .xyz/.click, ciri ETLE resmi, terlanjur klik → bank & IASC OJK) | (menyusul) |
+| 2026-12-02 10:00 | Waspada Penipuan Pekan Ini (Rabu) | tekno + gaya LAYAR HP baru (tools/layar.py: mockup chat ilustrasi, tanda bahaya bernomor, kuis A/B, langkah darurat) | Pesan Tilang Ini Bisa Kuras Rekeningmu (APK tilang ETLE palsu, link pemutihan palsu .xyz/.click, ciri ETLE resmi, terlanjur klik → bank & IASC OJK) | 450307983 |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
 - Season 1 video (Nov 2026): syarat usulan/aspirasi gagal, jalur keluhan resmi vs grup WA, jadwal anggaran & Musrenbang, pokir bukan jatah dewan, pengawasan proyek oleh warga, Perda & partisipasi, menulis surat aspirasi yang kuat, menggalang suara warga, hak informasi publik/PPID, pengisian jabatan wapres (edisi khusus), season finale perjalanan aspirasi
@@ -34,5 +34,6 @@
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
 
 ## Bahan cadangan (belum dipakai)
+- Suara Warga (Senin 7 Des) dari komentar balik nama 1-2 Des: keluhan calo/ordal, mutasi antar daerah harus cabut berkas & data Samsat belum terintegrasi, biaya balik nama di lapangan jauh di atas tarif resmi (4,5-6 jt), balik nama saat masih kredit, STNK vs BPKB beda tarif, showroom mobil bekas. Lanjutan Tips: mutasi antar provinsi langkah demi langkah (riset resmi dulu).
 - Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
