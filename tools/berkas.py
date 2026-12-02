@@ -17,8 +17,12 @@ konten.json:
      "total": ["TOTAL", "385.000", "675.000"], "note": "...", "stamp": "BBN Rp0", "source": "..."},
     {"type": "checklist", "title": "...", "items": ["..."], "foot": "...", "source": "..."},
     {"type": "compare", "title": "...", "bad": ["judul", "isi"], "good": ["judul", "isi"], "source": "..."},
-    {"type": "closing", "title": "...", "options": ["A ...", "B ...", "C ..."], "cta": "..."}
+    {"type": "closing", "title": "...", "options": ["A ...", "B ...", "C ..."], "cta": "..."},
+    {"type": "kwitansi", "title": "...", "fields": [["Telah terima dari", "Budi (CONTOH)", 1], ...],
+     "amount": "Rp12.500.000", "sign": "Penjual", "legend": [[1, "keterangan penanda 1"], ...], "source": "..."}
   ]
+  (cover boleh "cardtitle" & "cardrows" [[label, isi], [label, isi]] untuk kartu ilustrasi; kwitansi = contoh kuitansi isian fiktif
+   bertanda CONTOH dengan penanda bernomor + kotak meterai)
 }
 Area aman TikTok: konten utama y 150-1560.
 """
@@ -139,13 +143,13 @@ def s_cover(sl, c, rnd, i, n):
     cw, ch = 820, 470; card = Image.new("RGBA", (cw, ch), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
     cd.rounded_rectangle((0, 0, cw, ch), radius=34, fill=(236, 240, 252, 255), outline=(255, 255, 255, 255), width=4)
     cd.rounded_rectangle((0, 0, cw, 96), radius=34, fill=BLUE + (255,)); cd.rectangle((0, 60, cw, 96), fill=BLUE + (255,))
-    cd.text((40, 48), "SURAT KENDARAAN", font=F(FK, 44), fill=WHITE, anchor="lm")
+    cd.text((40, 48), sl.get("cardtitle", "SURAT KENDARAAN"), font=F(FK, 44), fill=WHITE, anchor="lm")
     cd.text((cw - 40, 48), "ILUSTRASI", font=F(FB, 26), fill=(200, 215, 255), anchor="rm")
     lab, val = (sl.get("card") or ["NAMA PEMILIK", "ORANG LAIN?"])[:2]
     cd.text((44, 140), lab, font=F(FB, 32), fill=GREY)
     cd.text((44, 186), val, font=F(ARC, 64), fill=INK)
     tw = cd.textlength(val, font=F(ARC, 64)); cd.line((36, 232, 52 + tw, 222), fill=RED, width=10)
-    for k, (a, b) in enumerate((("NOMOR RANGKA", "MH1 •••• ••••"), ("MASA BERLAKU", "•• / •• / ••••"))):
+    for k, (a, b) in enumerate(sl.get("cardrows") or (("NOMOR RANGKA", "MH1 •••• ••••"), ("MASA BERLAKU", "•• / •• / ••••"))):
         cd.text((44 + k * 390, 300), a, font=F(FB, 28), fill=GREY); cd.text((44 + k * 390, 340), b, font=F(MONO, 38), fill=INK)
     cd.rounded_rectangle((cw - 170, 130, cw - 44, 270), radius=16, fill=(205, 214, 240, 255))
     card = card.rotate(-5, expand=True, resample=Image.BICUBIC)
@@ -260,7 +264,49 @@ def s_closing(sl, c, rnd, i, n):
     block(d, 0, y + 50, lc, fc, INK, 1.25, center=True)
     header(im, c, i, n); return im
 
-TYPES = {"cover": s_cover, "doc": s_doc, "receipt": s_receipt, "checklist": s_checklist, "compare": s_compare, "closing": s_closing}
+def s_kwitansi(sl, c, rnd, i, n):
+    im = desk(rnd); d0 = ImageDraw.Draw(im)
+    ft, lt = fit(d0, sl["title"], ARC, 62, W - 140, 150, 1.1); block(d0, 70, 165, lt, ft, WHITE, 1.1)
+    kw, kh = 960, 860; k = Image.new("RGBA", (kw, kh), (255, 253, 244, 255)); d = ImageDraw.Draw(k)
+    d.rectangle((0, 0, 70, kh), fill=(214, 226, 250, 255))
+    for yy in range(30, kh, 46): d.line((14, yy, 56, yy), fill=(170, 190, 235, 255), width=3)
+    d.text((kw / 2 + 35, 36), "KUITANSI", font=F(ANT, 64), fill=INK, anchor="ma")
+    d.text((kw - 30, 46), "CONTOH", font=F(FK, 30), fill=RED, anchor="ra")
+    y = 140; fl, fv = F(FB, 27), F(FM, 31); marks = []
+    for lab, val, no in sl["fields"]:
+        d.text((100, y), lab, font=fl, fill=GREY)
+        lines = wrap(d, val, fv, kw - 140)
+        yy = y + 34
+        for ln in lines:
+            d.text((100, yy), ln, font=fv, fill=INK); yy += 38
+        for x in range(100, kw - 40, 14): d.point((x, yy + 2), fill=(170, 170, 170, 255))
+        marks.append((no, y + 6)); y = yy + 18
+    d.rounded_rectangle((100, y + 6, 470, y + 86), radius=14, fill=(230, 236, 252, 255), outline=BLUE, width=3)
+    d.text((285, y + 46), sl.get("amount", ""), font=F(ARC, 40), fill=BLUE, anchor="mm")
+    mx, my = kw - 330, y - 4
+    d.rectangle((mx, my, mx + 150, my + 110), outline=RED, width=4)
+    d.text((mx + 75, my + 30), "METERAI", font=F(FK, 24), fill=RED, anchor="mm")
+    d.text((mx + 75, my + 70), "Rp10.000", font=F(FK, 28), fill=RED, anchor="mm")
+    d.line((mx - 30, my + 90, mx + 40, my + 40, mx + 90, my + 100, mx + 190, my + 50), fill=INK, width=4, joint="curve")
+    d.text((mx + 75, my + 130), sl.get("sign", "Penjual"), font=F(FB, 28), fill=INK, anchor="ma")
+    marks.append((sl.get("signno", 6), my + 10))
+    for no, yy in marks:
+        x0 = kw - 74 if no != sl.get("signno", 6) else mx - 70
+        d.ellipse((x0, yy - 4, x0 + 50, yy + 46), fill=YEL, outline=INK, width=3)
+        d.text((x0 + 25, yy + 21), str(no), font=F(ARC, 30), fill=INK, anchor="mm")
+    k = k.crop((0, 0, kw, min(kh, my + 180)))
+    k = k.rotate(-1.5, expand=True, resample=Image.BICUBIC)
+    sh = Image.new("RGBA", k.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 150), (0, 0), k); sh = sh.filter(ImageFilter.GaussianBlur(20))
+    im.paste(sh, (80, 380), sh); im.paste(k, (55, 350), k)
+    d = ImageDraw.Draw(im); y = 350 + k.height + 30
+    for no, txt in sl.get("legend", []):
+        d.ellipse((70, y, 116, y + 46), fill=YEL); d.text((93, y + 23), str(no), font=F(ARC, 28), fill=INK, anchor="mm")
+        fl2, ll = fit(d, txt, FB, 34, W - 220, 90, 1.15); block(d, 136, y + 4, ll, fl2, WHITE, 1.15)
+        y += max(58, len(ll) * int(fl2.size * 1.15) + 18)
+    source(d, 70, max(y + 6, 1500), sl.get("source"), W - 140)
+    header(im, c, i, n); return im
+
+TYPES = {"cover": s_cover, "doc": s_doc, "receipt": s_receipt, "checklist": s_checklist, "compare": s_compare, "closing": s_closing, "kwitansi": s_kwitansi}
 
 def main(cp, out):
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)

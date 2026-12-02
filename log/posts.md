@@ -18,6 +18,7 @@
 | 2026-12-01 10:00 | Tips & trik (Selasa) | tips + gaya BERKAS baru (tools/berkas.py: map dokumen, cap, struk biaya) | STNK Masih Nama Orang Lain? (bayar pajak tanpa KTP pemilik lama 2026, balik nama 2027, BBN bekas Rp0 + PNBP, berkas, jawaban 'pemutihan sudah tutup') | 448676034 |
 | 2026-12-01 19:30 | Membalas @komentar (sisipan, ralat) | video balas (tools/balas_video.py) | Membalas @rollykesemeleke: Pemutihan Sumut DIPERPANJANG s.d. 26 Des 2026 + ralat slide 7 carousel pagi | 449196105 |
 | 2026-12-02 10:00 | Waspada Penipuan Pekan Ini (Rabu) | tekno + gaya LAYAR HP baru (tools/layar.py: mockup chat ilustrasi, tanda bahaya bernomor, kuis A/B, langkah darurat) | Pesan Tilang Ini Bisa Kuras Rekeningmu (APK tilang ETLE palsu, link pemutihan palsu .xyz/.click, ciri ETLE resmi, terlanjur klik → bank & IASC OJK) | 450307983 |
+| 2026-12-02 18:00 | Membalas @komentar (sisipan; janji ke @ansyari28_rahima09) | tips + gaya BERKAS (tipe baru 'kwitansi' di tools/berkas.py) | Contoh Kuitansi Motor Bekas (Perpol 7/2021 Pasal 29-30 kuitansi bermeterai cukup; UU 10/2020 Pasal 3(2)g & 5 meterai Rp10.000 >Rp5 juta; contoh isian fiktif; cek sebelum tanda tangan) | METRICOOL_ID |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
 - Season 1 video (Nov 2026): syarat usulan/aspirasi gagal, jalur keluhan resmi vs grup WA, jadwal anggaran & Musrenbang, pokir bukan jatah dewan, pengawasan proyek oleh warga, Perda & partisipasi, menulis surat aspirasi yang kuat, menggalang suara warga, hak informasi publik/PPID, pengisian jabatan wapres (edisi khusus), season finale perjalanan aspirasi
@@ -37,5 +38,5 @@
 - Suara Warga (Senin 7 Des) dari komentar balik nama 1-2 Des: keluhan calo/ordal, mutasi antar daerah harus cabut berkas & data Samsat belum terintegrasi, biaya balik nama di lapangan jauh di atas tarif resmi (4,5-6 jt), balik nama saat masih kredit, STNK vs BPKB beda tarif, showroom mobil bekas. Lanjutan Tips: mutasi antar provinsi langkah demi langkah (riset resmi dulu).
 - Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
-- DIJANJIKAN ke warga (balasan komentar 2 Des 2026): contoh isi kuitansi jual-beli kendaraan (identitas penjual/pembeli, data kendaraan, harga, tanggal, meterai Rp10.000).
+- SUDAH DIPENUHI 2 Des 2026 18:00: contoh isi kuitansi jual-beli kendaraan (identitas penjual/pembeli, data kendaraan, harga, tanggal, meterai Rp10.000).
 - Bahan Suara Warga (komentar postingan balik nama 1 Des): mutasi antar daerah ribet/bolak-balik cabut berkas, minta data Samsat terintegrasi, biaya mutasi, calo/ordal. Pertanyaan belum terjawab (perlu sumber resmi): showroom mokas, STNK atas nama CV, plat mati 6 thn + STNK hilang, progresif saat cabut berkas.

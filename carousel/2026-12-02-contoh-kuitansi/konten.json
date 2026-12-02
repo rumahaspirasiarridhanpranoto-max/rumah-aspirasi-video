@@ -1,0 +1,138 @@
+{
+ "seed": 1202,
+ "series": "MEMBALAS KOMENTAR",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BALASAN UNTUK @ansyari28_rahima09",
+   "title": "Contoh Kuitansi Motor Bekas",
+   "hl": "Kuitansi",
+   "sub": "Satu lembar ini menentukan balik namamu lancar atau tersendat.",
+   "cardtitle": "KUITANSI",
+   "card": [
+    "DIISI",
+    "ASAL-ASALAN?"
+   ],
+   "stamp": "CEK DULU",
+   "cardrows": [
+    [
+     "UANG SEJUMLAH",
+     "Rp •••.•••"
+    ],
+    [
+     "TANDA TANGAN",
+     "••••"
+    ]
+   ]
+  },
+  {
+   "type": "doc",
+   "no": "01",
+   "title": "Kenapa kuitansi penting?",
+   "hl": "kuitansi",
+   "big": "Bukti pindah tangan",
+   "body": "Saat balik nama, Samsat meminta bukti pemindahtanganan kepemilikan. Untuk jual beli, bentuknya kuitansi pembelian bermeterai cukup dan/atau surat pelepasan hak.",
+   "stamp": "WAJIB ADA",
+   "source": "Perpol 7/2021 Pasal 29 huruf b angka 5 & Pasal 30 huruf a"
+  },
+  {
+   "type": "kwitansi",
+   "title": "Contoh isinya (data fiktif)",
+   "fields": [
+    [
+     "Sudah terima dari (pembeli)",
+     "Rina Lestari · NIK 1275•••••••••••• · Binjai",
+     1
+    ],
+    [
+     "Uang sejumlah",
+     "Dua belas juta lima ratus ribu rupiah",
+     2
+    ],
+    [
+     "Untuk pembayaran",
+     "1 unit Honda Beat 2019 hitam, BK 1234 XX, No. Rangka MH1•••••••••••••, No. Mesin •••••••••••",
+     3
+    ],
+    [
+     "Tempat, tanggal",
+     "Binjai, 2 Desember 2026",
+     4
+    ]
+   ],
+   "amount": "Rp12.500.000",
+   "sign": "Budi Santoso (penjual), NIK 1275•••",
+   "signno": 5,
+   "legend": [
+    [
+     1,
+     "Nama & NIK pembeli dan penjual sesuai KTP"
+    ],
+    [
+     2,
+     "Harga ditulis dengan huruf dan angka"
+    ],
+    [
+     3,
+     "Data kendaraan sama persis dengan BPKB & STNK"
+    ],
+    [
+     4,
+     "Tempat dan tanggal transaksi"
+    ],
+    [
+     5,
+     "Tanda tangan penjual di atas meterai Rp10.000"
+    ]
+   ],
+   "source": "Tidak ada format baku; ini contoh agar lengkap. Syarat bermeterai: Perpol 7/2021 Pasal 30"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Soal meterai",
+   "hl": "meterai",
+   "big": "Rp10.000",
+   "body": "Dokumen yang menyatakan penerimaan uang di atas Rp5 juta wajib bermeterai Rp10.000. Aturan registrasi Polri juga menyebut kuitansi pembelian bermeterai cukup, jadi tempel meterai supaya berkas tidak ditolak.",
+   "stamp": "TEMPEL",
+   "source": "UU 10/2020 Pasal 3 ayat (2) huruf g & Pasal 5; Perpol 7/2021 Pasal 30"
+  },
+  {
+   "type": "checklist",
+   "title": "Cek sebelum tanda tangan",
+   "hl": "Cek",
+   "items": [
+    "Nomor rangka & mesin dicocokkan langsung ke fisik kendaraan",
+    "Harga ditulis angka dan huruf, tanpa coretan",
+    "Jangan pernah menandatangani kuitansi kosong",
+    "Buat 2 lembar: untuk pembeli dan penjual",
+    "Penjual bukan nama di BPKB? Tanyakan ke Samsat dokumen tambahan yang diperlukan"
+   ],
+   "foot": "Simpan juga foto KTP penjual dan bukti transfer.",
+   "source": "Saran praktis; syarat resmi: Perpol 7/2021 Pasal 29-30"
+  },
+  {
+   "type": "compare",
+   "title": "Mana kuitansi yang lebih kuat?",
+   "bad": [
+    "KURANG KUAT",
+    "Tulisan seadanya: tanpa nomor rangka, tanpa meterai, ditandatangani bukan oleh penjual."
+   ],
+   "good": [
+    "LEBIH KUAT",
+    "Data kendaraan sesuai BPKB, meterai Rp10.000, ditandatangani penjual, ada salinan untuk kedua pihak."
+   ],
+   "source": "Perpol 7/2021 Pasal 30; UU 10/2020 Pasal 5"
+  },
+  {
+   "type": "closing",
+   "title": "Waktu beli kendaraan bekas, kamu pakai kuitansi apa?",
+   "options": [
+    "A Lengkap & bermeterai",
+    "B Seadanya, tulis tangan",
+    "C Tidak pakai kuitansi"
+   ],
+   "cta": "Jawab di komentar. Simpan contoh ini sebelum transaksi!"
+  }
+ ]
+}
