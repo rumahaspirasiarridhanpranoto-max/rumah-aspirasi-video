@@ -37,3 +37,5 @@
 - Suara Warga (Senin 7 Des) dari komentar balik nama 1-2 Des: keluhan calo/ordal, mutasi antar daerah harus cabut berkas & data Samsat belum terintegrasi, biaya balik nama di lapangan jauh di atas tarif resmi (4,5-6 jt), balik nama saat masih kredit, STNK vs BPKB beda tarif, showroom mobil bekas. Lanjutan Tips: mutasi antar provinsi langkah demi langkah (riset resmi dulu).
 - Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
+- DIJANJIKAN ke warga (balasan komentar 2 Des 2026): contoh isi kuitansi jual-beli kendaraan (identitas penjual/pembeli, data kendaraan, harga, tanggal, meterai Rp10.000).
+- Bahan Suara Warga (komentar postingan balik nama 1 Des): mutasi antar daerah ribet/bolak-balik cabut berkas, minta data Samsat terintegrasi, biaya mutasi, calo/ordal. Pertanyaan belum terjawab (perlu sumber resmi): showroom mokas, STNK atas nama CV, plat mati 6 thn + STNK hilang, progresif saat cabut berkas.
