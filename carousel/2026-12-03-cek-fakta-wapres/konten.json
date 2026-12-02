@@ -102,6 +102,17 @@
    ],
    "cta": "Pernah hampir share kabar yang ternyata keliru? Cerita di komentar & follow untuk Cek Fakta Kamis berikutnya!",
    "label": "CEK FAKTA KAMIS"
+  },
+  {
+   "type": "poll",
+   "label": "GILIRANMU",
+   "title": "Kalau kamu anggota MPR, pilih siapa?",
+   "photo": "(foto kiriman pemilik 2 Des 2026, tidak disimpan di repo)",
+   "names": [
+    "A · Andi Amran Sulaiman",
+    "B · Sugiono"
+   ],
+   "note": "Jawab A atau B di komentar. Yang memilih wapres adalah anggota MPR pada sidang paripurna 11 Desember 2026, bukan suara warga. Rumah Aspirasi tidak mendukung calon mana pun."
   }
  ]
 }

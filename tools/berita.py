@@ -12,6 +12,7 @@ konten.json:
     {"type": "bars", "tag": "...", "title": "...", "bars": [["Medan", 4595310, "usulan"], ...], "highlight": "Binjai", "note": "...", "source": "..."},
     {"type": "steps", "tag": "...", "title": "...", "steps": [["judul","isi"], ...], "source": "..."},
     {"type": "rule", "tag": "...", "title": "...", "quote": "kutipan pasal", "pasal": "UU ... Pasal ...", "bad": "...", "good": "...", "badlabel": "SALAH KAPRAH", "goodlabel": "FAKTANYA", "source": "..."},
+    {"type": "poll", "title": "...", "photo": "path foto kiriman pemilik", "names": ["A ...", "B ..."], "note": "..."},
     (closing boleh "label" untuk pita atas, default SUARA WARGA)
     {"type": "closing", "title": "...", "items": ["A ...","B ..."], "cta": "..."}
   ]
@@ -188,7 +189,28 @@ def s_closing(sl, c, rnd, i, n):
         d.rectangle((60, y, W - 60, y + h), fill=YEL); block(d, 0, y + 20, lc, fc, DEEP, 1.2, center=True)
     ticker(d, c["ticker"], i, n); return im
 
-TYPES = {"cover": s_cover, "number": s_number, "bars": s_bars, "steps": s_steps, "rule": s_rule, "closing": s_closing}
+def s_poll(sl, c, rnd, i, n):
+    """Polling A/B dengan foto kiriman pemilik (sl["photo"]: path; kiri = A, kanan = B)."""
+    im = studio(rnd); d = ImageDraw.Draw(im); badge(d); label_bar(d, sl.get("label", "GILIRANMU"), i, n)
+    y = lower_third(d, 290, sl["title"], 200) + 30
+    ph = Image.open(sl["photo"]).convert("RGB"); ph_h = 1330 - y; ph_w = int(ph.width * ph_h / ph.height)
+    ph = ph.resize((ph_w, ph_h), Image.LANCZOS); x = (W - ph_w) // 2
+    card = Image.new("RGB", (ph_w + 24, ph_h + 24), WHITE); im.paste(card, (x - 12, y - 12)); im.paste(ph, (x, y))
+    d = ImageDraw.Draw(im)
+    for k, (lab, col) in enumerate((("A", BLUE), ("B", RED))):
+        cx = x + (ph_w * (0.27 if k == 0 else 0.73)); cy = y + ph_h - 70
+        d.ellipse((cx - 62, cy - 62, cx + 62, cy + 62), fill=col, outline=WHITE, width=6)
+        d.text((cx, cy), lab, font=F(ANTON, 80), fill=WHITE, anchor="mm")
+    y += ph_h + 30
+    for k, nm in enumerate(sl["names"]):
+        col = BLUE if k == 0 else RED; xx = 60 if k == 0 else W / 2 + 10; ww = W / 2 - 70
+        d.rectangle((xx, y, xx + ww, y + 100), fill=col)
+        fn, ln = fit(d, nm, FK, 40, ww - 30, 90, 1.1); block(d, xx + 18, y + 50 - len(ln) * int(fn.size * 1.1) / 2, ln, fn, WHITE, 1.1)
+    y += 125
+    fd, ld = fit(d, sl.get("note", ""), FM, 30, 940, 1570 - y, 1.25); block(d, 70, y, ld, fd, WHITE, 1.25)
+    ticker(d, c["ticker"], i, n); return im
+
+TYPES = {"cover": s_cover, "number": s_number, "bars": s_bars, "steps": s_steps, "rule": s_rule, "closing": s_closing, "poll": s_poll}
 
 def main(cp, out):
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
