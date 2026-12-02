@@ -11,7 +11,8 @@ konten.json:
     {"type": "number", "tag": "...", "big": "Rp3.610.740", "label": "...", "body": "...", "source": "..."},
     {"type": "bars", "tag": "...", "title": "...", "bars": [["Medan", 4595310, "usulan"], ...], "highlight": "Binjai", "note": "...", "source": "..."},
     {"type": "steps", "tag": "...", "title": "...", "steps": [["judul","isi"], ...], "source": "..."},
-    {"type": "rule", "tag": "...", "title": "...", "quote": "kutipan pasal", "pasal": "UU ... Pasal ...", "bad": "...", "good": "...", "source": "..."},
+    {"type": "rule", "tag": "...", "title": "...", "quote": "kutipan pasal", "pasal": "UU ... Pasal ...", "bad": "...", "good": "...", "badlabel": "SALAH KAPRAH", "goodlabel": "FAKTANYA", "source": "..."},
+    (closing boleh "label" untuk pita atas, default SUARA WARGA)
     {"type": "closing", "title": "...", "items": ["A ...","B ..."], "cta": "..."}
   ]
 }
@@ -168,7 +169,7 @@ def s_rule(sl, c, rnd, i, n):
     d.rectangle((60, y, W - 60, y + h), fill=YEL)
     yy = block(d, 100, y + 24, lq, fq, DEEP, 1.25); fp = F(FB, 34); d.text((100, yy + 14), sl.get("pasal", ""), font=fp, fill=RED2)
     y += h + 50
-    for lab, txt, col in [("JANGAN", sl.get("bad"), RED), ("LEBIH BAIK", sl.get("good"), GREEN)]:
+    for lab, txt, col in [(sl.get("badlabel", "JANGAN"), sl.get("bad"), RED), (sl.get("goodlabel", "LEBIH BAIK"), sl.get("good"), GREEN)]:
         if not txt: continue
         fl = F(FK, 34); d.rectangle((70, y, 70 + d.textlength(lab, font=fl) + 36, y + 52), fill=col)
         d.text((88, y + 7), lab, font=fl, fill=WHITE); y += 66
@@ -176,7 +177,7 @@ def s_rule(sl, c, rnd, i, n):
     src(d, sl.get("source")); ticker(d, c["ticker"], i, n); return im
 
 def s_closing(sl, c, rnd, i, n):
-    im = studio(rnd); d = ImageDraw.Draw(im); badge(d); label_bar(d, "SUARA WARGA", i, n)
+    im = studio(rnd); d = ImageDraw.Draw(im); badge(d); label_bar(d, sl.get("label", "SUARA WARGA"), i, n)
     y = lower_third(d, 300, sl["title"], 420) + 60
     for it in sl.get("items", []):
         fi, li = fit(d, it, FB, 50, 820, 140, 1.2); h = len(li) * int(fi.size * 1.2) + 40

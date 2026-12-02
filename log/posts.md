@@ -19,6 +19,7 @@
 | 2026-12-01 19:30 | Membalas @komentar (sisipan, ralat) | video balas (tools/balas_video.py) | Membalas @rollykesemeleke: Pemutihan Sumut DIPERPANJANG s.d. 26 Des 2026 + ralat slide 7 carousel pagi | 449196105 |
 | 2026-12-02 10:00 | Waspada Penipuan Pekan Ini (Rabu) | tekno + gaya LAYAR HP baru (tools/layar.py: mockup chat ilustrasi, tanda bahaya bernomor, kuis A/B, langkah darurat) | Pesan Tilang Ini Bisa Kuras Rekeningmu (APK tilang ETLE palsu, link pemutihan palsu .xyz/.click, ciri ETLE resmi, terlanjur klik → bank & IASC OJK) | 450307983 |
 | 2026-12-02 18:00 | Membalas @komentar (sisipan; janji ke @ansyari28_rahima09) | tips + gaya BERKAS (tipe baru 'kwitansi' di tools/berkas.py) | Contoh Kuitansi Motor Bekas (Perpol 7/2021 Pasal 29-30 kuitansi bermeterai cukup; UU 10/2020 Pasal 3(2)g & 5 meterai Rp10.000 >Rp5 juta; contoh isian fiktif; cek sebelum tanda tangan) | 450602784 |
+| 2026-12-03 10:00 | Cek fakta berita viral (Kamis; rotasi, dibuat 2 Des atas permintaan pemilik) | viral + gaya BERITA TV (tools/berita.py) | Wapres Baru Dipilih 4 Desember? (klaim 'wapres sudah ditetapkan' KELIRU; jadwal 2→9→11 Des; tahapan 23 Nov-2 Des; UUD 1945 Pasal 8(2); musyawarah dulu, voting opsi terakhir; TANPA nama calon) | METRICOOL_ID |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
 - Season 1 video (Nov 2026): syarat usulan/aspirasi gagal, jalur keluhan resmi vs grup WA, jadwal anggaran & Musrenbang, pokir bukan jatah dewan, pengawasan proyek oleh warga, Perda & partisipasi, menulis surat aspirasi yang kuat, menggalang suara warga, hak informasi publik/PPID, pengisian jabatan wapres (edisi khusus), season finale perjalanan aspirasi
@@ -32,6 +33,7 @@
 - Pemutihan PKB Sumut (30 Nov 2026, hari terakhir): periode 2-30 Nov, 5 keringanan, bayar via SIGNAL/e-SAMSAT. Lanjutan wajar hanya bila ada program baru/perpanjangan resmi. UPDATE 1 Des 2026: DIPERPANJANG s.d. 26 Des 2026 (Bapenda Sumut via Mistar.id, Suara.com) — dibahas di video balasan 1 Des; pengingat 'H-3 pemutihan berakhir' wajar sekitar 23 Des.
 - Balik nama kendaraan bekas (1 Des 2026, Tips Selasa): kelonggaran Korlantas bayar pajak tanpa KTP pemilik lama hanya 2026 + formulir pernyataan, balik nama diminta 2027, BBNKB bekas Rp0 (UU 1/2022), PNBP STNK/TNKB/BPKB (PP 76/2020), daftar berkas, calo vs loket resmi, pemutihan Sumut berakhir 30 Nov. Lanjutan wajar: BPKB elektronik / mutasi antar daerah.
 - Waspada Penipuan #1 (2 Des 2026): surat tilang ETLE palsu berupa APK via WA/SMS, kanal ETLE resmi (Pos, email, chatbot ETLE Nasional centang biru, situs ETLE), link 'daftar pemutihan' .xyz/.click hoaks (Korlantas), langkah terlanjur klik + lapor IASC OJK (iasc.ojk.go.id / 157). Belum dibahas: modus undangan nikah APK, kurir paket, OTP/kode verifikasi WA, investasi bodong.
+- Cek fakta wapres (3 Des 2026): jadwal sidang paripurna MPR 11 Des 2026, klaim keliru 'sudah ditetapkan', tahapan verifikasi, musyawarah/voting. Lanjutan wajar: hasil sidang 11 Des (netral, proses saja). PEMILIK: jangan bahas pajak kendaraan terus-menerus dulu (2 Des 2026).
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
 
 ## Bahan cadangan (belum dipakai)

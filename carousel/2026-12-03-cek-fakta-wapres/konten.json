@@ -1,0 +1,107 @@
+{
+ "style": "berita",
+ "seed": 1203,
+ "label": "CEK FAKTA KAMIS",
+ "ticker": "Sidang Paripurna MPR pengisian jabatan Wakil Presiden dijadwalkan Jumat, 11 Desember 2026 · cek tanggal & sumber sebelum membagikan kabar politik",
+ "slides": [
+  {
+   "type": "cover",
+   "tag": "POLITIK NASIONAL · CEK FAKTA",
+   "big": "11 DES",
+   "biglabel": "Jadwal terbaru Sidang Paripurna MPR",
+   "title": "Wapres baru dipilih 4 Desember?",
+   "sub": "Tanggalnya sudah bergeser beberapa kali. Ini jadwal dan tahapan resminya, tanpa memihak siapa pun."
+  },
+  {
+   "type": "number",
+   "tag": "KLAIM YANG BEREDAR",
+   "big": "KELIRU",
+   "label": "\"MPR sudah menetapkan wapres terpilih\"",
+   "body": "Unggahan di Facebook dan TikTok menyebut wapres pengganti sudah ditetapkan akhir November. Faktanya, sampai 2 Desember MPR baru menetapkan dua calon. Penetapan wapres dilakukan di sidang paripurna.",
+   "source": "Sumber: Tempo Cek Fakta (2/12/2026), detikNews (2/12/2026)"
+  },
+  {
+   "type": "steps",
+   "tag": "JADWAL BERGESER",
+   "title": "Dari 2 Desember ke 11 Desember",
+   "steps": [
+    [
+     "Rencana awal",
+     "Sidang paripurna sempat dijadwalkan 2 Desember 2026."
+    ],
+    [
+     "Bergeser",
+     "Jadwal kemudian diundur ke 9 Desember 2026."
+    ],
+    [
+     "Final: 11 Desember",
+     "Ada masukan bahwa tenggat 14 hari harus dihitung hari kerja, bukan hari kalender (UU MD3)."
+    ]
+   ],
+   "source": "Sumber: Tempo (23/11/2026), Tempo Cek Fakta (2/12/2026)"
+  },
+  {
+   "type": "steps",
+   "tag": "TAHAPAN SEJAUH INI",
+   "title": "Yang sudah terjadi",
+   "steps": [
+    [
+     "23 November",
+     "Presiden menyerahkan dua nama calon kepada MPR."
+    ],
+    [
+     "25–26 November",
+     "Verifikasi ke Polri, Kemenkeu, dan KPK, lalu tes kesehatan."
+    ],
+    [
+     "2 Desember",
+     "Pimpinan MPR menetapkan dua calon untuk dipilih di sidang paripurna."
+    ]
+   ],
+   "source": "Sumber: Tempo Cek Fakta (2/12/2026), detikNews (2/12/2026)"
+  },
+  {
+   "type": "rule",
+   "tag": "DASAR HUKUM",
+   "title": "Siapa yang memilih?",
+   "quote": "Dalam hal terjadi kekosongan Wakil Presiden, selambat-lambatnya dalam waktu enam puluh hari, MPR menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan oleh Presiden.",
+   "pasal": "UUD 1945 Pasal 8 ayat (2)",
+   "bad": "Dipilih lewat pemilu ulang",
+   "good": "Dipilih MPR dari 2 calon usulan Presiden",
+   "source": "Sumber: UUD 1945",
+   "badlabel": "SALAH KAPRAH",
+   "goodlabel": "FAKTANYA"
+  },
+  {
+   "type": "steps",
+   "tag": "11 DESEMBER",
+   "title": "Cara memilihnya nanti",
+   "steps": [
+    [
+     "Musyawarah dulu",
+     "MPR sepakat mengutamakan musyawarah mufakat."
+    ],
+    [
+     "Voting opsi terakhir",
+     "Bila mufakat tidak tercapai, dipilih suara terbanyak."
+    ],
+    [
+     "Ditetapkan & dilantik",
+     "Wapres baru ditetapkan dan dilantik dalam sidang paripurna."
+    ]
+   ],
+   "source": "Sumber: CNN Indonesia & ANTARA (2/12/2026); Tata Tertib MPR 1/2024 Pasal 140 ayat (5)"
+  },
+  {
+   "type": "closing",
+   "title": "Sebelum share kabar politik, cek 3 hal ini",
+   "items": [
+    "A. Siapa sumber resminya?",
+    "B. Kapan tanggal beritanya?",
+    "C. Apakah media lain juga memuat?"
+   ],
+   "cta": "Pernah hampir share kabar yang ternyata keliru? Cerita di komentar & follow untuk Cek Fakta Kamis berikutnya!",
+   "label": "CEK FAKTA KAMIS"
+  }
+ ]
+}
