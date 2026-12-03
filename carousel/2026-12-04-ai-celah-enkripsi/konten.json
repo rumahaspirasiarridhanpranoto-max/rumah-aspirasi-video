@@ -1,0 +1,110 @@
+{
+ "seed": 1204,
+ "series": "DUNIA & TEKNOLOGI",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "> kabar dunia pekan ini",
+   "title": "AI Temukan Celah Gembok Digital|M-Banking Aman?",
+   "lock": "open",
+   "sub": "Pemerintah AS dan 8 raksasa teknologi ikut bersuara. Ini faktanya, tanpa bikin panik."
+  },
+  {
+   "type": "fact",
+   "tag": "01 // APA YANG TERJADI",
+   "title": "Celahnya ditemukan di atas kertas",
+   "body": "Perusahaan AI asal AS, Anthropic, mengumumkan temuan teoretis: celah pada dua standar enkripsi generasi baru yang disiapkan untuk era komputer kuantum. Temuan ini lebih dulu dibagikan ke pakar kriptografi dan pemerintah AS.",
+   "chips": [
+    "ML-KEM",
+    "ML-DSA",
+    "Senin, 30 Nov 2026"
+   ],
+   "source": "Al Jazeera (1/12/2026); Anadolu Agency (1/12/2026)"
+  },
+  {
+   "type": "fact",
+   "tag": "02 // DUNIA BERSUARA",
+   "title": "Pemerintah AS & 8 raksasa teknologi bereaksi",
+   "body": "Rabu (2/12), tiga lembaga AS (ONCD, NSA, CISA) mengakui AI menemukan celah pada sebagian enkripsi. Di hari yang sama, delapan perusahaan teknologi mendesak pengaman internet segera diganti ke gembok digital baru.",
+   "chips": [
+    "Amazon",
+    "Anthropic",
+    "Apple",
+    "Cloudflare",
+    "Google",
+    "Microsoft",
+    "OpenAI",
+    "Oracle"
+   ],
+   "source": "JawaPos (3/12/2026); Bloomberg (3/12/2026)"
+  },
+  {
+   "type": "terminal",
+   "tag": "03 // ENKRIPSI ITU APA?",
+   "title": "Gembok digital di HP-mu",
+   "lines": [
+    [
+     "info",
+     "Mengacak isi chat, password, dan transaksi m-banking"
+    ],
+    [
+     "info",
+     "Hanya yang punya kunci yang bisa membukanya"
+    ],
+    [
+     "warn",
+     "Komputer kuantum masa depan diprediksi bisa membuka gembok lama seperti RSA"
+    ],
+    [
+     "ok",
+     "Karena itu dunia sedang beralih ke gembok baru tahan kuantum"
+    ]
+   ],
+   "foot": "Celah temuan AI ada di gembok BARU itu, dan sifatnya masih teoretis.",
+   "source": "Al Jazeera (1/12/2026); JawaPos (3/12/2026)"
+  },
+  {
+   "type": "big",
+   "tag": "04 // PERLU PANIK?",
+   "big": "TIDAK.",
+   "title": "Belum ada ancaman nyata hari ini",
+   "body": "Anthropic menyebut tidak ada ancaman praktis terhadap data terenkripsi saat ini. Pakar kriptografi Universitas Michigan: untuk benar-benar membobolnya butuh komputer sebesar galaksi. Pakar lain berpesan: jangan panik, tapi jangan tunda pembaruan.",
+   "source": "Al Jazeera (1/12/2026); Anadolu Agency (1/12/2026)"
+  },
+  {
+   "type": "steps",
+   "tag": "05 // YANG BISA KAMU LAKUKAN",
+   "title": "Pengaman baru datang lewat update",
+   "items": [
+    "Nyalakan update otomatis HP & aplikasi, termasuk m-banking",
+    "Unduh aplikasi hanya dari Play Store atau App Store",
+    "Jangan pernah berikan OTP, PIN, atau password ke siapa pun",
+    "Cari info hanya dari kanal resmi bank"
+   ],
+   "source": "Saran pakar: jangan tunda pembaruan (Al Jazeera, 1/12/2026)"
+  },
+  {
+   "type": "scam",
+   "tag": "06 // AWAS PENIPU NUMPANG ISU",
+   "title": "Isu ini bisa dipakai penipu",
+   "msg": "PERINGATAN! Rekening Anda terancam dibobol AI. Segera amankan dana: klik tautan verifikasi di bawah ini dan masukkan kode OTP Anda.",
+   "flags": [
+    "Menakut-nakuti dan mendesak",
+    "Tautan aneh, bukan situs resmi bank",
+    "Meminta OTP, padahal bank tidak pernah memintanya"
+   ],
+   "foot": "Ragu? Telepon call center resmi yang tertera di kartu ATM-mu.",
+   "source": "Contoh pesan ilustrasi buatan Rumah Aspirasi"
+  },
+  {
+   "type": "closing",
+   "title": "Kamu rutin update aplikasi?",
+   "options": [
+    "A Selalu, otomatis",
+    "B Kalau sempat aja",
+    "C Jarang, memori penuh"
+   ],
+   "cta": "Kirim ke grup keluarga biar nggak gampang termakan isu. Follow untuk kabar dunia berikutnya!"
+  }
+ ]
+}
