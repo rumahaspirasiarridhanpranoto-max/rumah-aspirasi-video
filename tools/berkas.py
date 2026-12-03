@@ -23,6 +23,7 @@ konten.json:
   ]
   (cover boleh "cardtitle" & "cardrows" [[label, isi], [label, isi]] untuk kartu ilustrasi; kwitansi = contoh kuitansi isian fiktif
    bertanda CONTOH dengan penanda bernomor + kotak meterai)
+  {"type": "track", "title": "...", "sub": "...", "panels": [[judul, ket] x4: rem, U-turn, huruf S, rem menghindar], "foot": "...", "source": "..."} = ilustrasi 4 lintasan ujian praktik SIM C
 }
 Area aman TikTok: konten utama y 150-1560.
 """
@@ -306,7 +307,53 @@ def s_kwitansi(sl, c, rnd, i, n):
     source(d, 70, max(y + 6, 1500), sl.get("source"), W - 140)
     header(im, c, i, n); return im
 
-TYPES = {"cover": s_cover, "doc": s_doc, "receipt": s_receipt, "checklist": s_checklist, "compare": s_compare, "closing": s_closing, "kwitansi": s_kwitansi}
+def _lane(d, pts, w=74):
+    dense = []
+    for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+        m = max(1, int(math.hypot(x2 - x1, y2 - y1) / 3))
+        dense += [(x1 + (x2 - x1) * t / m, y1 + (y2 - y1) * t / m) for t in range(m)]
+    dense.append(pts[-1])
+    for r, col in (((w + 14) / 2, YEL), (w / 2, (58, 62, 78))):
+        for x, y in dense: d.ellipse((x - r, y - r, x + r, y + r), fill=col)
+def _cone(d, x, y, s=16):
+    d.polygon([(x, y - s), (x - s * 0.8, y + s * 0.7), (x + s * 0.8, y + s * 0.7)], fill=(255, 128, 30), outline=WHITE)
+
+def s_track(sl, c, rnd, i, n):
+    """4 panel ilustrasi lintasan ujian praktik: sl['panels'] = [[judul, keterangan], x4] urutan: rem, U-turn, S, menghindar."""
+    im = desk(rnd); d = ImageDraw.Draw(im)
+    ft, lt = fit(d, sl["title"], ARC, 64, W - 140, 170, 1.1); y = block(d, 70, 165, lt, ft, WHITE, 1.1)
+    if sl.get("sub"):
+        fs, ls = fit(d, sl["sub"], FM, 36, W - 140, 90, 1.2); y = block(d, 72, y + 10, ls, fs, (200, 210, 240), 1.2)
+    top = max(y + 30, 330); pw, ph, gap = 460, 490, 20
+    for k, (tt, ds) in enumerate(sl["panels"][:4]):
+        x0 = 70 + (k % 2) * (pw + gap); y0 = top + (k // 2) * (ph + gap)
+        d.rounded_rectangle((x0, y0, x0 + pw, y0 + ph), radius=28, fill=(236, 240, 252), outline=WHITE, width=3)
+        d.ellipse((x0 + 22, y0 + 22, x0 + 82, y0 + 82), fill=BLUE); d.text((x0 + 52, y0 + 52), str(k + 1), font=F(ARC, 34), fill=WHITE, anchor="mm")
+        ftt, ltt = fit(d, tt, FK, 38, pw - 120, 90, 1.05); block(d, x0 + 98, y0 + 26, ltt, ftt, INK, 1.05)
+        cx, cy = x0 + pw / 2, y0 + 245
+        if k == 0:
+            _lane(d, [(cx, cy + 80), (cx, cy - 110)])
+            for yy in range(int(cy + 60), int(cy - 70), -42): _cone(d, cx - 52, yy); _cone(d, cx + 52, yy)
+            d.rectangle((cx - 34, cy - 118, cx + 34, cy - 84), fill=YEL); d.text((cx, cy - 101), "STOP", font=F(FK, 22), fill=INK, anchor="mm")
+        elif k == 1:
+            pts = [(cx - 70, cy + 85), (cx - 70, cy - 40)] + [(cx + 70 * math.cos(math.pi - a * math.pi / 12), cy - 40 - 70 * math.sin(math.pi - a * math.pi / 12)) for a in range(13)] + [(cx + 70, cy + 85)]
+            _lane(d, pts, 62)
+        elif k == 2:
+            pts = [(cx - 150 + t * 300 / 40, cy + 110 * math.sin(t / 40 * 2 * math.pi) * 0.9) for t in range(41)]
+            _lane(d, pts, 62)
+        else:
+            pts = [(cx - 160, cy + 60), (cx - 40, cy + 60), (cx + 40, cy - 60), (cx + 160, cy - 60)]
+            _lane(d, pts, 66); _cone(d, cx + 20, cy + 60, 22); _cone(d, cx + 70, cy + 60, 22)
+        fd, ld = fit(d, ds, FM, 31, pw - 50, 120, 1.18); block(d, x0 + 26, y0 + ph - 20 - len(ld) * int(fd.size * 1.18), ld, fd, INK, 1.18)
+    if sl.get("foot"):
+        ff, lf = fit(d, sl["foot"], FB, 34, W - 180, 100, 1.2); yb = top + 2 * ph + gap + 30
+        ye = yb + len(lf) * int(ff.size * 1.2) + 34
+        d.rounded_rectangle((70, yb, W - 70, ye), radius=18, fill=YEL); block(d, 95, yb + 17, lf, ff, INK, 1.2)
+    else: ye = top + 2 * ph + gap
+    source(d, 70, ye + 18, sl.get("source"), W - 140)
+    header(im, c, i, n); return im
+
+TYPES = {"cover": s_cover, "doc": s_doc, "receipt": s_receipt, "checklist": s_checklist, "compare": s_compare, "closing": s_closing, "kwitansi": s_kwitansi, "track": s_track}
 
 def main(cp, out):
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)

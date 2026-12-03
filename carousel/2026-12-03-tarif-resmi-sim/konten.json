@@ -4,59 +4,66 @@
  "slides": [
   {
    "type": "cover",
-   "kicker": "MAU BIKIN ATAU PERPANJANG SIM?",
-   "title": "SIM Resmi Tak Sampai Rp300 Ribu",
-   "hl": "Rp300|Ribu",
-   "sub": "Kalau kamu bayar jauh lebih mahal, selisihnya lari ke mana?",
-   "cardtitle": "SURAT IZIN MENGEMUDI",
+   "kicker": "TAKUT GAGAL UJIAN SIM?",
+   "title": "Angka 8 & Zig-zag Sudah Dihapus",
+   "hl": "Sudah|Dihapus",
+   "sub": "Banyak yang masih mengira ujiannya seperti dulu. Ini lintasan barunya, plus tarif resminya.",
+   "cardtitle": "UJIAN PRAKTIK SIM C",
    "card": [
-    "JALUR \"TITIP\"",
-    "BAYAR LEBIH"
+    "MATERI LAMA",
+    "ANGKA 8"
    ],
    "cardrows": [
     [
-     "GOLONGAN",
-     "C"
+     "DIGANTI",
+     "HURUF S"
     ],
     [
-     "MASA BERLAKU",
-     "5 TAHUN"
+     "LINTASAN",
+     "DIPERLEBAR"
     ]
    ],
-   "stamp": "TARIF RESMI"
+   "stamp": "DIHAPUS"
+  },
+  {
+   "type": "track",
+   "title": "Lintasan ujian SIM C sekarang",
+   "sub": "Ilustrasi, bukan denah resmi",
+   "panels": [
+    [
+     "Reaksi rem",
+     "Lurus 20 m, berhenti di kotak STOP"
+    ],
+    [
+     "Putar balik (U)",
+     "Lintasan 10 m, belok tanpa turunkan kaki"
+    ],
+    [
+     "Huruf S",
+     "35 m, pengganti angka 8"
+    ],
+    [
+     "Rem menghindar",
+     "24 m, belok menghindari patok"
+    ]
+   ],
+   "foot": "Gagal otomatis kalau kaki turun sebelum waktunya atau roda keluar garis.",
+   "source": "Desain sirkuit & NTMC Korlantas, via detikOto"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Ujian teori: minimal 70",
+   "hl": "minimal 70",
+   "big": "Gagal? Boleh ulang 2x",
+   "body": "Nilai lulus paling rendah 70. Kalau belum lulus, kamu bisa mengulang paling banyak 2 kali dalam 14 hari kerja. Pelajari rambu, marka, dan etika berlalu lintas sebelum datang.",
+   "stamp": "JANGAN PANIK",
+   "stampc": "blue",
+   "source": "Perpol 5/2021 Pasal 15 ayat (2), via Viva & CNA"
   },
   {
    "type": "receipt",
-   "title": "Tarif negara untuk penerbitan SIM",
-   "sub": "PNBP Polri, berlaku nasional",
-   "head": [
-    "",
-    "BARU",
-    "PERPANJANG"
-   ],
-   "rows": [
-    [
-     "SIM C",
-     "100.000",
-     "75.000"
-    ],
-    [
-     "SIM A",
-     "120.000",
-     "80.000"
-    ],
-    [
-     "SIM D",
-     "50.000",
-     "30.000"
-    ]
-   ],
-   "note": "Ini biaya penerbitan kartunya saja. Dibayar di loket atau kanal resmi Polri, dan kamu berhak menerima bukti bayarnya.",
-   "source": "PP 76/2020 tentang PNBP Polri, via detikOto (29/10/2026)"
-  },
-  {
-   "type": "receipt",
-   "title": "Hitung total SIM C baru",
+   "title": "Totalnya ternyata segini",
    "sub": "perkiraan, hemat vs maksimal",
    "head": [
     "",
@@ -91,12 +98,12 @@
     "207.500",
     "300.000"
    ],
-   "note": "Tes psikologi online Rp77.500, di Satpas Rp100.000. *Asuransi sifatnya tidak wajib.",
-   "source": "detikOto (29/10/2026); tarif tes kesehatan bisa berbeda per lokasi"
+   "note": "Psikologi online Rp77.500, di Satpas Rp100.000. *Asuransi tidak wajib. Perpanjang SIM C cuma Rp75.000 (SIM A Rp80.000).",
+   "source": "PP 76/2020; detikOto (29/10/2026); tes kesehatan bisa beda per lokasi"
   },
   {
    "type": "doc",
-   "no": "01",
+   "no": "03",
    "title": "Asuransi SIM tidak wajib",
    "hl": "tidak wajib",
    "big": "Boleh ditolak",
@@ -107,38 +114,13 @@
   },
   {
    "type": "doc",
-   "no": "02",
+   "no": "04",
    "title": "Cek tanggal di SIM-mu",
    "hl": "tanggal",
    "big": "Telat 1 hari = bikin baru",
    "body": "Sejak 2019, masa berlaku SIM dihitung 5 tahun dari tanggal terbit, bukan tanggal lahir. Lewat sehari saja harus ujian teori dan praktik lagi. Perpanjangan bisa diurus mulai 90 hari sebelum habis.",
    "stamp": "CEK SEKARANG",
    "source": "Perpol 5/2021 Pasal 4 ayat (3); Korlantas via detikOto"
-  },
-  {
-   "type": "doc",
-   "no": "03",
-   "title": "Ujian teori: minimal 70",
-   "hl": "minimal 70",
-   "big": "Gagal? Boleh ulang 2x",
-   "body": "Nilai lulus paling rendah 70. Kalau belum lulus, kamu bisa mengulang paling banyak 2 kali dalam 14 hari kerja. Pelajari rambu, marka, dan etika berlalu lintas sebelum datang.",
-   "stamp": "JANGAN PANIK",
-   "stampc": "blue",
-   "source": "Perpol 5/2021 Pasal 15 ayat (2), via Viva & CNA"
-  },
-  {
-   "type": "checklist",
-   "title": "Ujian praktik SIM C sekarang",
-   "hl": "praktik",
-   "items": [
-    "Zig-zag & angka 8 sudah dihapus",
-    "Diganti lintasan huruf S yang lebih lebar",
-    "Hindari: kaki turun ke aspal sebelum waktunya",
-    "Hindari: roda keluar garis batas",
-    "Gas halus, mata ke depan, jangan buru-buru"
-   ],
-   "foot": "Grogi itu wajar. Tarik napas, anggap saja jalan depan rumah.",
-   "source": "Korlantas/NTMC via detikOto (21/10/2026)"
   },
   {
    "type": "compare",
@@ -155,13 +137,13 @@
   },
   {
    "type": "closing",
-   "title": "SIM-mu masuk yang mana?",
+   "title": "Ujian SIM-mu dulu gimana?",
    "options": [
-    "A Masih berlaku, aman",
-    "B Ternyata sudah mati",
-    "C Belum punya SIM"
+    "A Lulus sekali jalan",
+    "B Pernah gagal, ulang lagi",
+    "C Belum pernah ujian"
    ],
-   "cta": "Jawab A, B, atau C di komentar. Follow untuk info publik berikutnya!"
+   "cta": "Ceritakan di komentar, pengalamanmu bisa bantu yang mau ujian. Follow untuk info publik berikutnya!"
   }
  ]
 }
