@@ -7,7 +7,7 @@
    "kicker": "TAKUT GAGAL UJIAN SIM?",
    "title": "Angka 8 & Zig-zag Sudah Dihapus",
    "hl": "Sudah|Dihapus",
-   "sub": "Lewat calo kabarnya SIM C Rp750 ribu. Jalur resmi tak sampai Rp300 ribu, dan ujiannya kini lebih mudah.",
+   "sub": "Ditawari bikin SIM C Rp750 ribu? Jalur resmi tak sampai Rp300 ribu, dan Korlantas sudah mempermudah ujiannya.",
    "cardtitle": "UJIAN PRAKTIK SIM C",
    "card": [
     "MATERI LAMA",
@@ -103,7 +103,7 @@
   },
   {
    "type": "receipt",
-   "title": "Resmi vs kabar harga calo",
+   "title": "Kalau ditawari harga segini...",
    "sub": "resmi = batas maksimal",
    "head": [
     "",
@@ -118,7 +118,7 @@
      "green"
     ],
     [
-     "Calo*",
+     "Ditawari*",
      "750.000",
      "900.000"
     ]
@@ -128,8 +128,8 @@
     "450.000",
     "580.000"
    ],
-   "note": "*Angka yang beredar di masyarakat, bukan tarif resmi. Resmi SIM A = kartu Rp120rb + tes kesehatan + psikologi + asuransi opsional.",
-   "source": "Tarif resmi: PP 76/2020 & detikOto (29/10/2026); angka jalur titip: informasi warga"
+   "note": "*Contoh angka penawaran jasa perantara yang sering diceritakan warga, bukan tarif resmi. Resmi SIM A = kartu Rp120rb + tes kesehatan + psikologi + asuransi opsional.",
+   "source": "Tarif resmi: PP 76/2020 & detikOto (29/10/2026)"
   },
   {
    "type": "doc",
@@ -157,7 +157,7 @@
    "title": "Mau cepat beres: mana yang aman?",
    "bad": [
     "KURANG AMAN",
-    "Ambil tawaran \"lulus tanpa ujian\", bayar paket tanpa rincian, tidak pegang bukti bayar resmi."
+    "Lewat perantara, bayar paket tanpa rincian, tidak pegang bukti bayar resmi."
    ],
    "good": [
     "LEBIH AMAN",
