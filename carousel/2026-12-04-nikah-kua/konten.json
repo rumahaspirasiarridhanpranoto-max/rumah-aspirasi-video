@@ -16,13 +16,14 @@
     ]
    ],
    "script": "Padahal...",
-   "title": "biaya nikah resmi di KUA cuma",
+   "title": "Biaya nikah resmi di KUA:",
    "big": "Rp0",
-   "sub": "Uangnya simpan buat mahar & masa depan. Geser, biar nggak salah bayar."
+   "sub": "Uangnya simpan buat mahar & masa depan. Geser, biar nggak salah bayar.",
+   "tape": "BUKAN PROMO"
   },
   {
    "type": "price",
-   "script": "Rincian Biaya",
+   "script": "Rincian resmi",
    "title": "Tarif resmi cuma ada tiga",
    "rows": [
     [
@@ -92,7 +93,7 @@
   },
   {
    "type": "rsvp",
-   "script": "RSVP di komentar",
+   "script": "Jawab di komentar",
    "title": "Kamu tim yang mana?",
    "options": [
     "A Udah nikah di KUA, Rp0",
@@ -101,5 +102,6 @@
    ],
    "cta": "Tag dia yang lagi nabung buat nikah. Follow untuk info publik berikutnya!"
   }
- ]
+ ],
+ "theme": "tegas"
 }

@@ -37,6 +37,17 @@ FB = _find("FiraSans-Bold.ttf"); FM = _find("FiraSans-Medium.ttf"); FK = _find("
 CREAM, BLUSH, INK, ROSE, GOLD, SAGE = (251, 245, 238), (246, 226, 222), (34, 38, 74), (190, 72, 96), (186, 146, 82), (128, 158, 126)
 NAVY, YEL, BLUE, LB, WHITE, GREY = (14, 22, 58), (245, 238, 27), (52, 78, 184), (83, 166, 245), (255, 255, 255), (120, 112, 112)
 RED = (200, 60, 64)
+CARD, BUB, LINE, CIRC, MUTED, ON, PILLBG, PILLFG = WHITE, WHITE, (232, 218, 200), (220, 232, 218), (200, 160, 160), WHITE, NAVY, YEL
+THEME = "undangan"
+
+def set_theme(name):
+    """'undangan' (krem, bunga) atau 'tegas' (gelap, tipografi besar, motif cincin garis, aksen kuning)."""
+    global THEME, CREAM, BLUSH, INK, ROSE, GOLD, GREY, CARD, BUB, LINE, CIRC, MUTED, ON, PILLBG, PILLFG, PF, SCRIPT
+    THEME = name
+    if name == "tegas":
+        CREAM, BLUSH, INK, ROSE, GOLD, GREY = (17, 17, 21), (34, 26, 24), (244, 240, 232), YEL, (78, 78, 92), (150, 150, 162)
+        CARD, BUB, LINE, CIRC, MUTED, ON, PILLBG, PILLFG = (30, 30, 38), (44, 44, 54), (60, 60, 72), (52, 52, 64), (110, 110, 124), (17, 17, 21), YEL, (17, 17, 21)
+        PF = _find("Anton-Regular.ttf"); SCRIPT = FK
 
 # Playfair default angka gaya lama ("0" mirip "o"): paksa angka tegak (lnum) untuk font Playfair.
 _t0, _l0 = ImageDraw.ImageDraw.text, ImageDraw.ImageDraw.textlength
@@ -51,7 +62,9 @@ ImageDraw.ImageDraw.text, ImageDraw.ImageDraw.textlength = _text, _tlen
 
 def F(p, s, wt=None):
     f = ImageFont.truetype(p, s)
-    if wt: f.set_variation_by_axes([wt])
+    if wt:
+        try: f.set_variation_by_axes([wt])
+        except Exception: pass
     return f
 def wrap(d, t, f, mw):
     out, cur = [], ""
@@ -105,7 +118,22 @@ def sprig(d, x, y, ang, rnd, scale=1.0):
             d.ellipse((cx - r * 0.75, cy - r * 0.75, cx + r * 0.75, cy + r * 0.75), fill=(236, 170, 178, 255))
         d.ellipse((fx - r * 0.45, fy - r * 0.45, fx + r * 0.45, fy + r * 0.45), fill=GOLD + (255,))
 
+def dark(rnd):
+    im = Image.new("RGB", (W, H), CREAM)
+    g = Image.new("L", (W, H), 0); ImageDraw.Draw(g).ellipse((-500, 700, W + 500, H + 900), fill=255)
+    g = g.filter(ImageFilter.GaussianBlur(320)); im = Image.composite(Image.new("RGB", (W, H), BLUSH), im, g)
+    noise = Image.effect_noise((W // 2, H // 2), 30).resize((W, H)).convert("L")
+    im = Image.blend(im, Image.merge("RGB", (noise, noise, noise)), 0.05).convert("RGBA")
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    cx, cy, r = W - 120 + rnd.randint(-30, 30), 300 + rnd.randint(-40, 60), 250   # dua cincin bertaut (garis)
+    d.ellipse((cx - r - 150, cy - r, cx + r - 150, cy + r), outline=(245, 238, 27, 34), width=26)
+    d.ellipse((cx - r + 60, cy - r + 40, cx + r + 60, cy + r + 40), outline=(245, 238, 27, 34), width=26)
+    for (x, y, sx, sy) in ((54, 160, 1, 1), (W - 54, 160, -1, 1), (54, 1560, 1, -1), (W - 54, 1560, -1, -1)):
+        d.line((x, y, x + 70 * sx, y), fill=YEL + (255,), width=6); d.line((x, y, x, y + 70 * sy), fill=YEL + (255,), width=6)
+    im.alpha_composite(lay); return im
+
 def paper(rnd):
+    if THEME == "tegas": return dark(rnd)
     im = Image.new("RGB", (W, H), CREAM)
     g = Image.new("L", (W, H), 0); ImageDraw.Draw(g).ellipse((-400, 900, W + 400, H + 900), fill=255)
     g = g.filter(ImageFilter.GaussianBlur(300)); im = Image.composite(Image.new("RGB", (W, H), BLUSH), im, g)
@@ -133,30 +161,36 @@ def logo(d, cx, cy, s):
 def header(im, c, i, n):
     d = ImageDraw.Draw(im); f = F(FK, 32); t = c.get("series", "INFO PUBLIK")
     tw = d.textlength(t, font=f)
-    d.rounded_rectangle((60, 66, 60 + tw + 48, 122), radius=28, fill=NAVY); d.text((84, 76), t, font=f, fill=YEL)
+    d.rounded_rectangle((60, 66, 60 + tw + 48, 122), radius=28, fill=PILLBG); d.text((84, 76), t, font=f, fill=PILLFG)
     d.text((W - 64, 94), f"{i}/{n}", font=F(PF, 36, 700), fill=GOLD, anchor="rm")
     fb = F(FB, 30); bt = "Rumah Aspirasi · Arridhan Pranoto"; bw = d.textlength(bt, font=fb)
-    x0 = W / 2 - bw / 2 - 60; d.rounded_rectangle((x0 - 20, 1598, W / 2 + bw / 2 + 30, 1660), radius=31, fill=NAVY)
+    x0 = W / 2 - bw / 2 - 60; d.rounded_rectangle((x0 - 20, 1598, W / 2 + bw / 2 + 30, 1660), radius=31, fill=NAVY, outline=(90, 100, 150) if THEME == "tegas" else None, width=2)
     logo(d, x0 + 22, 1629, 0.17); d.text((x0 + 60, 1629), bt, font=fb, fill=WHITE, anchor="lm")
 
-def script(d, x, y, t, size=96, col=ROSE, anchor="la"):
+def script(d, x, y, t, size=96, col=None, anchor="la"):
+    col = col or ROSE
+    if THEME == "tegas":
+        f = F(FK, int(size * 0.44)); t = t.upper(); tw = d.textlength(t, font=f)
+        x0 = x - tw / 2 if anchor[0] == "m" else x
+        d.rectangle((x0 - 16, y + 4, x0 + tw + 16, y + f.size * 1.25), fill=(232, 72, 60)); d.text((x0, y + 8), t, font=f, fill=WHITE); return
     d.text((x, y), t, font=F(SCRIPT, size), fill=col, anchor=anchor)
 
 def source(d, x, y, t, w, center=False):
     if not t: return
     f, li = fit(d, "Sumber: " + t, FM, 27, w, 80, 1.2, 20); block(d, x, y, li, f, GREY, 1.2, center)
 
-def card(im, box, col=WHITE, rad=36, shadow=True, outline=None):
+def card(im, box, col=None, rad=36, shadow=True, outline=None):
+    col = col or CARD
     x0, y0, x1, y1 = box
     if shadow:
-        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((x0 + 6, y0 + 18, x1 + 6, y1 + 18), radius=rad, fill=(120, 70, 70, 70))
+        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((x0 + 6, y0 + 18, x1 + 6, y1 + 18), radius=rad, fill=(0, 0, 0, 150) if THEME == "tegas" else (120, 70, 70, 70))
         im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(20)))
     d = ImageDraw.Draw(im); d.rounded_rectangle(box, radius=rad, fill=col, outline=outline, width=3 if outline else 0); return d
 
 def bubble(im, side, text, y):
     d = ImageDraw.Draw(im); f = F(FM, 44); li = wrap(d, text, f, 600)
     tw = max(d.textlength(l, font=f) for l in li); bh = len(li) * 56 + 44; bw = tw + 64
-    if side == "l": x0, col, tc = 120, WHITE, INK
+    if side == "l": x0, col, tc = 120, BUB, INK
     else: x0, col, tc = W - 120 - bw, (52, 78, 184), WHITE
     dd = card(im, (x0, y, x0 + bw, y + bh), col=col, rad=34)
     tx = x0 + 18 if side == "l" else x0 + bw - 18
@@ -169,16 +203,22 @@ def s_cover(sl, c, rnd, i, n):
     y = 330
     for side, t in sl.get("chat", []): y = bubble(im, side, t, y)
     d = ImageDraw.Draw(im)
-    script(d, W / 2, y + 20, sl.get("script", "Padahal..."), 110, ROSE, "ma"); y += 150
+    script(d, W / 2, y + 20, sl.get("script", "Padahal..."), 110, None, "ma"); y += 150
     ft, lt = fit(d, sl.get("title", ""), PF, 62, W - 220, 160, 1.15, wt=800); y = block(d, W / 2, y, lt, ft, INK, 1.15, True)
-    fbg = F(PF, 330, 900); d.text((W / 2, y - 20), sl.get("big", "Rp0"), font=fbg, fill=ROSE, anchor="ma")
-    y += 400
+    bs = 360 if THEME == "tegas" else 330; fbg = F(PF, bs, 900); bt = sl.get("big", "Rp0")
+    d.text((W / 2, y - 20), bt, font=fbg, fill=ROSE, anchor="ma")
+    if sl.get("tape"):
+        ft2 = F(FK, 46); tt = sl["tape"]; tw2 = d.textlength(tt, font=ft2) + 70
+        tp = Image.new("RGBA", (int(tw2), 84), (232, 72, 60, 255)); ImageDraw.Draw(tp).text((35, 14), tt, font=ft2, fill=WHITE)
+        tp = tp.rotate(-8, expand=True, resample=Image.BICUBIC); bw2 = d.textlength(bt, font=fbg)
+        bb = d.textbbox((W / 2, y - 20), bt, font=fbg, anchor="ma"); im.alpha_composite(tp, (int(bb[2] - tp.width + 60), int(bb[3] - tp.height + 20)))
+    y = d.textbbox((W / 2, y - 20), bt, font=fbg, anchor="ma")[3] + 60
     fs, ls = fit(d, sl.get("sub", ""), FM, 44, W - 380, 170, 1.25); block(d, W / 2, y, ls, fs, INK, 1.25, True)
     header(im, c, i, n); return im
 
 def title_block(d, sl, y=200):
-    if sl.get("script"): script(d, W / 2, y, sl["script"], 92, ROSE, "ma"); y += 120
-    ft, lt = fit(d, sl.get("title", ""), PF, 70, W - 240, 190, 1.12, wt=850); return block(d, W / 2, y, lt, ft, INK, 1.12, True)
+    if sl.get("script"): script(d, W / 2, y, sl["script"], 92, None, "ma"); y += 120
+    ft, lt = fit(d, sl.get("title", ""), PF, 100 if THEME == "tegas" else 70, W - 240, 230, 1.12, wt=850); return block(d, W / 2, y, lt, ft, INK, 1.12, True)
 
 def dots(d, x0, x1, y):
     for x in range(int(x0), int(x1), 16): d.ellipse((x, y, x + 5, y + 5), fill=(200, 180, 150))
@@ -193,14 +233,14 @@ def s_price(sl, c, rnd, i, n):
         d.text((160, yy + 60), r[1], font=F(FM, 32), fill=GREY)
         fv = F(PF, 64, 900); vw = d.textlength(r[2], font=fv)
         d.text((W - 160, yy + 4), r[2], font=fv, fill=col, anchor="ra")
-        if k < len(rows) - 1: d.line((160, yy + 128, W - 160, yy + 128), fill=(232, 218, 200), width=2)
+        if k < len(rows) - 1: d.line((160, yy + 128, W - 160, yy + 128), fill=LINE, width=2)
         yy += 160
     y += ch + 30
     if sl.get("foot"):
         ff, lf = fit(d, sl["foot"], FK, 42, W - 300, 120, 1.2); hh = len(lf) * 52 + 40
         d.rounded_rectangle((130, y, W - 130, y + hh), radius=hh // 2 if hh < 120 else 30, fill=ROSE)
-        block(d, W / 2, y + 20, lf, ff, WHITE, 1.2, True); y += hh + 30
-    fn, ln = fit(d, sl.get("note", ""), FM, 36, W - 260, 1480 - y, 1.3); y = block(d, W / 2, y, ln, fn, INK, 1.3, True)
+        block(d, W / 2, y + 20, lf, ff, ON, 1.2, True); y += hh + 30
+    fn, ln = fit(d, sl.get("note", ""), FM, 36, W - 260, 1440 - y, 1.3); y = block(d, W / 2, y, ln, fn, INK, 1.3, True)
     source(d, W / 2, 1470, sl.get("source"), W - 300, True)
     header(im, c, i, n); return im
 
@@ -223,16 +263,16 @@ def s_calendar(sl, c, rnd, i, n):
             cx, cy = x0 + cw * k + cw / 2, y + 90 + chh * wk + chh / 2
             if wk == 2 and k > 0: continue
             if k < 5 and cnt < target:
-                cnt += 1; d.ellipse((cx - 38, cy - 38, cx + 38, cy + 38), fill=(220, 232, 218))
+                cnt += 1; d.ellipse((cx - 38, cy - 38, cx + 38, cy + 38), fill=CIRC)
                 d.text((cx, cy), str(cnt), font=F(FB, 38), fill=INK, anchor="mm")
             elif k >= 5:
-                d.text((cx, cy), "libur", font=F(FM, 24), fill=(200, 160, 160), anchor="mm")
+                d.text((cx, cy), "libur", font=F(FM, 24), fill=MUTED, anchor="mm")
             else:
                 d.ellipse((cx - 44, cy - 44, cx + 44, cy + 44), fill=ROSE)
-                d.text((cx, cy), "AKAD", font=F(FK, 24), fill=WHITE, anchor="mm")
+                d.text((cx, cy), "AKAD", font=F(FK, 24), fill=ON, anchor="mm")
     # hari akad: Senin minggu ke-3
     cx, cy = x0 + cw / 2, y + 90 + chh * 2 + chh / 2
-    d.ellipse((cx - 44, cy - 44, cx + 44, cy + 44), fill=ROSE); d.text((cx, cy), "AKAD", font=F(FK, 24), fill=WHITE, anchor="mm")
+    d.ellipse((cx - 44, cy - 44, cx + 44, cy + 44), fill=ROSE); d.text((cx, cy), "AKAD", font=F(FK, 24), fill=ON, anchor="mm")
     d.text((x0 + cw * 1.3, cy), "<- akad paling cepat: hari kerja ke-11", font=F(FM, 30), fill=ROSE, anchor="lm")
     y += 90 + chh * 3 + 80
     fbg, lb = fit(d, sl.get("big", ""), PF, 84, W - 240, 200, 1.05, wt=900); y = block(d, W / 2, y, lb, fbg, ROSE, 1.05, True) + 30
@@ -248,7 +288,7 @@ def s_list(sl, c, rnd, i, n):
         block(d, 236, y, lt, ft, INK, 1.2); y += h + 52
     if sl.get("foot"):
         ff, lf = fit(d, sl["foot"], FB, 38, W - 320, 130, 1.25); hh = len(lf) * int(ff.size * 1.25) + 44
-        d = card(im, (130, y + 10, W - 130, y + 10 + hh), col=BLUSH, shadow=False, outline=ROSE); block(d, W / 2, y + 32, lf, ff, INK, 1.25, True)
+        d = card(im, (130, y + 10, W - 130, y + 10 + hh), col=CARD if THEME == "tegas" else BLUSH, shadow=False, outline=ROSE); block(d, W / 2, y + 32, lf, ff, INK, 1.25, True)
     source(d, W / 2, 1470, sl.get("source"), W - 300, True)
     header(im, c, i, n); return im
 
@@ -270,19 +310,19 @@ def s_rsvp(sl, c, rnd, i, n):
     for k, o in enumerate(sl["options"]):
         lab, txt = o.split(" ", 1)
         d = card(im, (130, y, W - 130, y + 140), outline=GOLD)
-        d.ellipse((160, y + 30, 240, y + 110), fill=ROSE if k == 0 else (BLUE if k == 1 else GOLD))
-        d.text((200, y + 70), lab, font=F(PF, 46, 900), fill=WHITE, anchor="mm")
+        d.ellipse((160, y + 30, 240, y + 110), fill=ROSE if (k == 0 or THEME == "tegas") else (BLUE if k == 1 else GOLD))
+        d.text((200, y + 70), lab, font=F(PF, 46, 900), fill=ON, anchor="mm")
         ft, lt = fit(d, txt, FB, 48, W - 440, 100, 1.15); block(d, 270, y + 70 - len(lt) * ft.size * 0.58, lt, ft, INK, 1.15)
         y += 175
     y += 20
     fc, lc = fit(d, sl.get("cta", ""), FK, 42, W - 320, 200, 1.25); hh = len(lc) * int(fc.size * 1.25) + 50
-    d.rounded_rectangle((130, y, W - 130, y + hh), radius=34, fill=NAVY); block(d, W / 2, y + 25, lc, fc, YEL, 1.25, True)
+    d.rounded_rectangle((130, y, W - 130, y + hh), radius=34, fill=YEL if THEME == "tegas" else NAVY); block(d, W / 2, y + 25, lc, fc, NAVY if THEME == "tegas" else YEL, 1.25, True)
     header(im, c, i, n); return im
 
 TYPES = {"cover": s_cover, "price": s_price, "big": s_big, "calendar": s_calendar, "list": s_list, "compare": s_compare, "rsvp": s_rsvp}
 
 def main(cp, out):
-    c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
+    c = json.load(open(cp)); set_theme(c.get("theme", "undangan")); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
     n = len(c["slides"]); ims = []
     for i, s in enumerate(c["slides"], 1):
         im = TYPES[s["type"]](s, c, rnd, i, n).convert("RGB"); im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92); ims.append(im)
