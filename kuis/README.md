@@ -20,7 +20,8 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 3. Batas waktu tercantum di video (umumnya 2×24 jam).
 4. Usia minimal 17 tahun.
 5. WAJIB follow akun, like video kuis, dan share/posting ulang (keputusan pemilik 30 Nov 2026). Risiko: TikTok bisa menahan video yang meminta like/follow dari FYP; pantau views kuis vs posting biasa.
-6. Verifikasi pada calon pemenang saja: follow dicek manual; repost dicek di tab Repost profilnya bila publik. Like & share tidak bisa dicek TikTok, jadi berlaku sistem kejujuran.
+6. Akun peserta TIDAK BOLEH private (diumumkan di slide 3 & caption Kuis #1). Finalis yang akunnya private / tab Repost tidak bisa dilihat dianggap belum memenuhi syarat dan diganti cadangan.
+7. Verifikasi pada calon pemenang saja: follow dicek manual; repost dicek di tab Repost profilnya bila publik. Like & share tidak bisa dicek TikTok, jadi berlaku sistem kejujuran.
 
 ## Anti-contek & bagian B
 - Peserta wajib 2 bagian dalam 1 komentar: A = jawaban + cara; B = USULAN 1 soal asah otak buatan sendiri + jawabannya (bebas tema: logika, hitungan, bahasa, pengetahuan umum, keterampilan; tidak harus mirip soal kuis).
