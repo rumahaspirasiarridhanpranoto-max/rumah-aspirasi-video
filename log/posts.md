@@ -20,6 +20,7 @@
 | 2026-12-02 10:00 | Waspada Penipuan Pekan Ini (Rabu) | tekno + gaya LAYAR HP baru (tools/layar.py: mockup chat ilustrasi, tanda bahaya bernomor, kuis A/B, langkah darurat) | Pesan Tilang Ini Bisa Kuras Rekeningmu (APK tilang ETLE palsu, link pemutihan palsu .xyz/.click, ciri ETLE resmi, terlanjur klik → bank & IASC OJK) | 450307983 |
 | 2026-12-02 18:00 | Membalas @komentar (sisipan; janji ke @ansyari28_rahima09) | tips + gaya BERKAS (tipe baru 'kwitansi' di tools/berkas.py) | Contoh Kuitansi Motor Bekas (Perpol 7/2021 Pasal 29-30 kuitansi bermeterai cukup; UU 10/2020 Pasal 3(2)g & 5 meterai Rp10.000 >Rp5 juta; contoh isian fiktif; cek sebelum tanda tangan) | 450602784 |
 | 2026-12-03 10:00 | Cek fakta berita viral (Kamis; rotasi, dibuat 2 Des atas permintaan pemilik) | viral + gaya BERITA TV (tools/berita.py) | Wapres Baru Dipilih 4 Desember? (klaim KELIRU; jadwal 2→9→11 Des; tahapan 23 Nov-2 Des; UUD 1945 Pasal 8(2); musyawarah dulu, voting opsi terakhir; + slide 8 polling A/B dengan foto kiriman pemilik atas permintaannya) | 451014478 |
+| 2026-12-03 18:00 | Info publik (sisipan; dipilih pemilik dari daftar info anti-pungli) | info + gaya BERKAS (tools/berkas.py) | Tarif Resmi SIM (PNBP PP 76/2020 baru/perpanjang C-A-D; total SIM C baru Rp207.500-300.000; asuransi Rp50rb opsional; masa berlaku 5 thn dari tanggal terbit, telat 1 hari = baru, Perpol 5/2021 Ps 4(3); jalur aman vs calo, lapor.go.id) | 452024554 |
 
 ## Topik yang SUDAH dibahas (jangan diulang)
 - Season 1 video (Nov 2026): syarat usulan/aspirasi gagal, jalur keluhan resmi vs grup WA, jadwal anggaran & Musrenbang, pokir bukan jatah dewan, pengawasan proyek oleh warga, Perda & partisipasi, menulis surat aspirasi yang kuat, menggalang suara warga, hak informasi publik/PPID, pengisian jabatan wapres (edisi khusus), season finale perjalanan aspirasi
@@ -36,7 +37,10 @@
 - Cek fakta wapres (3 Des 2026): jadwal sidang paripurna MPR 11 Des 2026, klaim keliru 'sudah ditetapkan', tahapan verifikasi, musyawarah/voting. Lanjutan wajar: hasil sidang 11 Des (netral, proses saja). PEMILIK: jangan bahas pajak kendaraan terus-menerus dulu (2 Des 2026).
 - Cek isi caption video lama lewat Windsor (video_caption) sebelum memilih topik.
 
+- Tarif resmi SIM (3 Des 2026): PNBP penerbitan, tes kesehatan/psikologi, asuransi opsional, masa berlaku dari tanggal terbit. Lanjutan wajar: SIM online (Digital Korlantas), syarat BPJS aktif.
+
 ## Bahan cadangan (belum dipakai)
+- RENCANA 4 Des 2026 10:00 (JANGAN 18:00, ada Kuis Asah Otak #1): Nikah di KUA Rp0 di jam kerja / Rp600rb di luar (PP 59/2018, PMA 30/2024 Ps 16), disetor ke bank. Antrean berikutnya: Adminduk gratis (UU 24/2013 Ps 79A), PTSL Sumut maks Rp250rb (SKB 3 Menteri 2017).
 - Suara Warga (Senin 7 Des) dari komentar balik nama 1-2 Des: keluhan calo/ordal, mutasi antar daerah harus cabut berkas & data Samsat belum terintegrasi, biaya balik nama di lapangan jauh di atas tarif resmi (4,5-6 jt), balik nama saat masih kredit, STNK vs BPKB beda tarif, showroom mobil bekas. Lanjutan Tips: mutasi antar provinsi langkah demi langkah (riset resmi dulu).
 - Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
