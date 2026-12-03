@@ -40,7 +40,7 @@
 - Tarif resmi SIM (3 Des 2026): PNBP penerbitan, tes kesehatan/psikologi, asuransi opsional, masa berlaku dari tanggal terbit. Lanjutan wajar: SIM online (Digital Korlantas), syarat BPJS aktif.
 
 ## Bahan cadangan (belum dipakai)
-- RENCANA 4 Des 2026 10:00 (JANGAN 18:00, ada Kuis Asah Otak #1): Nikah di KUA Rp0 di jam kerja / Rp600rb di luar (PP 59/2018, PMA 30/2024 Ps 16), disetor ke bank. Antrean berikutnya: Adminduk gratis (UU 24/2013 Ps 79A), PTSL Sumut maks Rp250rb (SKB 3 Menteri 2017).
+- RENCANA 4 Des 2026 12:00 (10:00 = konten rotasi harian, 18:00 = Kuis Asah Otak #1): Nikah di KUA Rp0 di jam kerja / Rp600rb di luar (PP 59/2018, PMA 30/2024 Ps 16), disetor ke bank. Antrean berikutnya: Adminduk gratis (UU 24/2013 Ps 79A), PTSL Sumut maks Rp250rb (SKB 3 Menteri 2017).
 - Suara Warga (Senin 7 Des) dari komentar balik nama 1-2 Des: keluhan calo/ordal, mutasi antar daerah harus cabut berkas & data Samsat belum terintegrasi, biaya balik nama di lapangan jauh di atas tarif resmi (4,5-6 jt), balik nama saat masih kredit, STNK vs BPKB beda tarif, showroom mobil bekas. Lanjutan Tips: mutasi antar provinsi langkah demi langkah (riset resmi dulu).
 - Libur nasional & cuti bersama Desember 2026 + awal 2027 (SKB 3 Menteri) – cek ulang ke setneg.go.id sebelum dipakai.
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
