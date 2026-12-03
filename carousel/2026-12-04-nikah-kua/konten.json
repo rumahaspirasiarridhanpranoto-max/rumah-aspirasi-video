@@ -1,0 +1,105 @@
+{
+ "seed": 412,
+ "series": "INFO PUBLIK",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BUAT YANG UDAH NGEBET NIKAH",
+   "chat": [
+    [
+     "l",
+     "Kapan kamu halalin aku?"
+    ],
+    [
+     "r",
+     "Sabar ya, nabung dulu. Nikah kan mahal..."
+    ]
+   ],
+   "script": "Padahal...",
+   "title": "biaya nikah resmi di KUA cuma",
+   "big": "Rp0",
+   "sub": "Uangnya simpan buat mahar & masa depan. Geser, biar nggak salah bayar."
+  },
+  {
+   "type": "price",
+   "script": "Rincian Biaya",
+   "title": "Tarif resmi cuma ada tiga",
+   "rows": [
+    [
+     "Di kantor KUA",
+     "Senin-Jumat, jam kerja",
+     "Rp0",
+     "rose"
+    ],
+    [
+     "Di rumah / gedung",
+     "atau di luar jam kerja",
+     "Rp600rb",
+     "ink"
+    ],
+    [
+     "Warga tidak mampu*",
+     "akad di luar KUA",
+     "Rp0",
+     "rose"
+    ]
+   ],
+   "foot": "Selain ini, tidak ada pungutan resmi lain",
+   "note": "Rp600 ribu disetor ke bank pakai kode billing, bukan tunai ke petugas. *Termasuk korban bencana, sesuai syarat PMA 14/2024.",
+   "source": "PP 59/2018; Kemenag via Antara (2026)"
+  },
+  {
+   "type": "big",
+   "script": "Mau akad di rumah?",
+   "title": "Bisa tetap Rp0",
+   "big": "Khusus warga tidak mampu & korban bencana",
+   "body": "Ada keringanan tarif Rp0 untuk akad di luar KUA. Syarat dan caranya tanyakan langsung ke KUA kecamatan.",
+   "source": "PMA 14/2024, via Antara"
+  },
+  {
+   "type": "calendar",
+   "title": "Jangan daftar mepet",
+   "days": 10,
+   "big": "Minimal 10 hari kerja",
+   "body": "Daftar di KUA atau online lewat SIMKAH. Kurang dari 10 hari kerja? Perlu dispensasi camat atau surat pernyataan bermaterai.",
+   "source": "PMA 30/2024 Pasal 3 ayat (2), via detikcom"
+  },
+  {
+   "type": "list",
+   "title": "Berkas yang disiapkan",
+   "items": [
+    "Surat pengantar nikah (N1) dari kelurahan/desa",
+    "Fotokopi KTP, KK, akta kelahiran",
+    "Pas foto 2x3 latar biru",
+    "Umur di bawah 21: izin orang tua (N5)",
+    "Beda kecamatan: rekomendasi KUA asal"
+   ],
+   "foot": "Duda/janda, TNI/Polri, atau calon WNA ada berkas tambahan. Cek ke KUA.",
+   "source": "SIMKAH Kemenag; Bisnis.com, detikcom"
+  },
+  {
+   "type": "compare",
+   "title": "Biar tenang sampai akad",
+   "bad": [
+    "Kurang aman",
+    "Bayar tunai ke siapa saja tanpa rincian dan tanpa bukti setor."
+   ],
+   "good": [
+    "Lebih aman",
+    "Setor ke bank pakai kode billing dari SIMKAH/KUA, simpan buktinya. Ada pungutan di luar tarif? Laporkan ke lapor.go.id."
+   ],
+   "source": "Kanal pengaduan: SP4N-LAPOR!"
+  },
+  {
+   "type": "rsvp",
+   "script": "RSVP di komentar",
+   "title": "Kamu tim yang mana?",
+   "options": [
+    "A Udah nikah di KUA, Rp0",
+    "B Nikah di rumah/gedung",
+    "C Belum, lagi nabung mahar"
+   ],
+   "cta": "Tag dia yang lagi nabung buat nikah. Follow untuk info publik berikutnya!"
+  }
+ ]
+}

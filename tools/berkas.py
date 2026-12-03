@@ -157,7 +157,7 @@ def s_cover(sl, c, rnd, i, n):
     sh = Image.new("RGBA", card.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 140), (0, 0), card)
     sh = sh.filter(ImageFilter.GaussianBlur(22))
     cy = max(y + 40, 1010); im.paste(sh, (140, cy + 30), sh); im.paste(card, (110, cy), card)
-    if sl.get("stamp"): stamp(im, sl["stamp"], 800, cy + card.height - 40, ang=-14, col=RED, size=84)
+    if sl.get("stamp"): stamp(im, sl["stamp"], 800 + sl.get("stampdx", 0), cy + card.height - 40 + sl.get("stampdy", 0), ang=-14, col=RED, size=84)
     header(im, c, i, n); return im
 
 def s_doc(sl, c, rnd, i, n):
@@ -172,7 +172,7 @@ def s_doc(sl, c, rnd, i, n):
     y = block(d, 140, y, lb2, fb, INK, 1.32)
     source(d, 140, pg.height - 120, sl.get("source"), pw - 470)
     finish(im, pg, meta)
-    if sl.get("stamp"): stamp(im, sl["stamp"], W - 300, 1400, ang=rnd.choice((-13, 11)), col=RED if sl.get("stampc") != "blue" else BLUE, size=64)
+    if sl.get("stamp"): stamp(im, sl["stamp"], W - 300, 1400 + sl.get("stampdy", 0), ang=rnd.choice((-13, 11)), col=RED if sl.get("stampc") != "blue" else BLUE, size=64)
     header(im, c, i, n); return im
 
 def s_receipt(sl, c, rnd, i, n):
