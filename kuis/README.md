@@ -25,6 +25,7 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 
 ## Anti-contek & bagian B
 - Peserta wajib 2 bagian dalam 1 komentar: A = jawaban + cara; B = USULAN 1 soal asah otak buatan sendiri + jawabannya (bebas tema: logika, hitungan, bahasa, pengetahuan umum, keterampilan; tidak harus mirip soal kuis).
+- Soal B WAJIB berbeda total dari soal kuis (A) dan dari contoh di slide; variasi/angka diganti dari soal kuis = GUGUR (keputusan pemilik 3 Des 2026).
 - Soal B dilarang: politik/pemilu, SARA, konten dewasa, menyinggung orang/kelompok.
 - Soal B kembar dengan peserta lain atau jelas salinan teka-teki terkenal dari internet: GUGUR.
 - DIUBAH 3 Des 2026 (sebelum Kuis #1 tayang, keputusan pemilik): 10 jawaban LOLOS TERCEPAT masuk FINAL; pemilik mengecek follow & repost; dari finalis yang lulus cek, dipilih 5 pemenang dengan CARA HITUNG BERBEDA-BEDA yang benar (keputusan pemilik 3 Des 2026): kelompokkan cara (mis. permisalan x/aljabar, bagi dua selisih, coba-cek, gambar/batang, logika kalimat); tiap jenis cara diwakili finalis tercepatnya; cara unik diutamakan; soal B jadi pertimbangan berikutnya. Bila ada finalis gugur cek, diganti kandidat urutan 11, 12, dst. Waktu komentar dibaca dari comment_id TikTok (32 bit teratas = detik Unix; urutkan comment_id menaik). Asisten mengirim 10 kandidat tercepat berurutan + tautan profil https://www.tiktok.com/@username; asisten memberi peringkat mutu 1-10 sebagai usulan; keputusan akhir pemilik.
