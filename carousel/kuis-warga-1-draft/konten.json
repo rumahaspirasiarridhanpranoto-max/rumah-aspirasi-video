@@ -53,12 +53,13 @@
   },
   {
    "type": "contoh",
-   "title": "Contoh komentar yang LOLOS",
+   "title": "Contoh format yang DIHITUNG",
    "comment": [
-    "A: Pulpen Rp... karena ... (tulis cara hitungmu)",
-    "B: Soal usulanku (bebas tema: logika, hitungan, bahasa, pengetahuan umum): ... Jawabannya: ..."
+    "Contoh SOAL LAIN (bukan soal kuis): umur kakak + adik = 30, kakak 10 tahun lebih tua. Berapa umur adik?",
+    "A: Adik 10 tahun. Cara: adik = x, kakak = x + 10. x + x + 10 = 30, jadi 2x = 20, x = 10.",
+    "B: Soal: Ibu beli 3 bungkus roti, tiap bungkus isi 4. Dimakan 5, sisa berapa? Jawaban: 3 x 4 = 12, 12 - 5 = 7 roti."
    ],
-   "note": "Soal B terbaik jadi kuis berikutnya!"
+   "note": "Tulis A + B dalam SATU komentar!"
   },
   {
    "type": "flow",
@@ -70,6 +71,16 @@
     "Dari 10 finalis, 5 terbaik (cara & soal B paling bagus) MENANG"
    ],
    "jackpot": "Tidak ada pemenang? Hadiah NUMPUK ke kuis berikutnya!"
+  },
+  {
+   "type": "warn",
+   "title": "Komentar yang TIDAK dihitung",
+   "items": [
+    "Cuma jawaban tanpa cara hitung, atau tanpa soal B.",
+    "Komentar kedua dst. dari akun yang sama (yang dihitung hanya yang pertama).",
+    "Masuk setelah Minggu 6 Des 2026 pukul 18.00 WIB (jam tercatat otomatis).",
+    "Akun di-private, belum follow, atau belum repost video kuis."
+   ]
   },
   {
    "type": "warn",
@@ -89,7 +100,7 @@
     "6 DES",
     "18.00 WIB"
    ],
-   "cta": "Follow, like, share, lalu tulis A + B di komentar. Tantang teman paling jago hitung!"
+   "cta": "Follow, like, repost, lalu tulis A + B di SATU komentar. Pemenang diumumkan Senin 7 Des pagi!"
   }
  ]
 }
