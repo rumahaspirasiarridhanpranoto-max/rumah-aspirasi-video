@@ -7,7 +7,7 @@
    "kicker": "TAKUT GAGAL UJIAN SIM?",
    "title": "Angka 8 & Zig-zag Sudah Dihapus",
    "hl": "Sudah|Dihapus",
-   "sub": "Banyak yang masih mengira ujiannya seperti dulu. Ini lintasan barunya, plus tarif resminya.",
+   "sub": "Lewat calo kabarnya SIM C Rp750 ribu. Jalur resmi tak sampai Rp300 ribu, dan ujiannya kini lebih mudah.",
    "cardtitle": "UJIAN PRAKTIK SIM C",
    "card": [
     "MATERI LAMA",
@@ -100,6 +100,36 @@
    ],
    "note": "Psikologi online Rp77.500, di Satpas Rp100.000. *Asuransi tidak wajib. Perpanjang SIM C cuma Rp75.000 (SIM A Rp80.000).",
    "source": "PP 76/2020; detikOto (29/10/2026); tes kesehatan bisa beda per lokasi"
+  },
+  {
+   "type": "receipt",
+   "title": "Resmi vs kabar harga calo",
+   "sub": "resmi = batas maksimal",
+   "head": [
+    "",
+    "SIM C",
+    "SIM A"
+   ],
+   "rows": [
+    [
+     "Resmi",
+     "300.000",
+     "320.000",
+     "green"
+    ],
+    [
+     "Calo*",
+     "750.000",
+     "900.000"
+    ]
+   ],
+   "total": [
+    "SELISIH",
+    "450.000",
+    "580.000"
+   ],
+   "note": "*Angka yang beredar di masyarakat, bukan tarif resmi. Resmi SIM A = kartu Rp120rb + tes kesehatan + psikologi + asuransi opsional.",
+   "source": "Tarif resmi: PP 76/2020 & detikOto (29/10/2026); angka jalur titip: informasi warga"
   },
   {
    "type": "doc",
