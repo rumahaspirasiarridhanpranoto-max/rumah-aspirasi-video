@@ -35,6 +35,14 @@
    "source": "Sumber: Refinitiv via CNBC Indonesia (2/12/2026); Channel News Asia"
   },
   {
+   "type": "story",
+   "num": "02",
+   "title": "Bukan cuma dapur: HP pun naik",
+   "body": "Rupiah lemah juga bikin barang elektronik ikut mahal, karena komponennya banyak yang impor. Harga HP di Indonesia naik 7% sampai 45%, diperparah chip memori yang langka karena diborong pusat data AI dunia. AC dan TV LED pun sudah ada yang naik.",
+   "source": "Sumber: Counterpoint Research via Katadata (6/9/2026); Sharp Indonesia via Kontan (19/4/2026)",
+   "art": "phone"
+  },
+  {
    "type": "list",
    "title": "Apa yang bisa ikut terasa?",
    "items": [
@@ -47,7 +55,7 @@
   },
   {
    "type": "story",
-   "num": "02",
+   "num": "03",
    "title": "Tahu tempe paling sensitif",
    "body": "Sekitar 95% kebutuhan kedelai nasional masih dipenuhi dari impor, sehingga harganya ikut naik-turun bersama kurs. Pemerintah sudah menetapkan harga acuan kedelai impor di tingkat perajin maksimal Rp12.000 per kg.",
    "source": "Sumber: INDEF via Kontan (17/11/2026); Metro TV (10/4/2026)",
@@ -60,18 +68,19 @@
     "Jangan borong berlebihan: panic buying justru bikin harga makin naik",
     "Bandingkan harga di beberapa pasar atau warung",
     "Pantau harga resmi di Panel Harga Badan Pangan Nasional",
+    "Beli HP bekas? Cek IMEI-nya terdaftar di imei.kemenperin.go.id",
     "Ada lonjakan harga tak wajar di pasar Binjai? Tulis di komentar"
    ],
    "body": "Laporan harga dari warga bisa kami teruskan sebagai aspirasi ke pihak terkait sesuai kewenangan.",
-   "source": "Panel Harga: panelharga.badanpangan.go.id"
+   "source": "Panel Harga: panelharga.badanpangan.go.id; Cek IMEI: Kemenperin"
   },
   {
    "type": "closing",
-   "title": "Di dapurmu, apa yang paling terasa naik?",
+   "title": "Apa yang paling terasa naik buatmu?",
    "items": [
     "A. Tahu & tempe",
     "B. Minyak goreng",
-    "C. Beras & telur"
+    "C. HP & elektronik"
    ],
    "cta": "Jawab A/B/C di komentar & follow!",
    "art": "pot"

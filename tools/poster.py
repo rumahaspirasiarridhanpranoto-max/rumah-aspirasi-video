@@ -13,7 +13,7 @@ konten.json:
     {"type": "closing", "title": "...", "items": ["..."], "cta": "..."}
   ]
 }
-art: tree, river, rambutan, pin, map, monument, tanker (kapal tanker terbakar), pot (panci + tahu tempe), none.
+art: tree, river, rambutan, pin, map, monument, tanker (kapal tanker terbakar), pot (panci + tahu tempe), phone (HP + label harga naik), none.
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -168,7 +168,21 @@ def art_pot(d, cx, cy, s, acc, rnd):
     for _ in range(18):
         x = rnd.uniform(cx + s * .58, cx + s * 1.07); y = rnd.uniform(cy + s * .31, cy + s * .52); d.ellipse((x - 5, y - 4, x + 5, y + 4), fill=(170, 140, 90))
 
-ART = {"tanker": art_tanker, "pot": art_pot, "tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
+def art_phone(d, cx, cy, s, acc, rnd):
+    d.rounded_rectangle((cx - s * .42, cy - s * .8, cx + s * .42, cy + s * .8), radius=int(s * .1), fill=INK)
+    d.rounded_rectangle((cx - s * .36, cy - s * .7, cx + s * .36, cy + s * .7), radius=int(s * .06), fill=(226, 214, 190))
+    d.ellipse((cx - s * .04, cy - s * .77, cx + s * .04, cy - s * .73), fill=(90, 90, 96))
+    for k in range(4): d.rounded_rectangle((cx - s * .28, cy - s * .55 + k * s * .22, cx + s * .28, cy - s * .43 + k * s * .22), radius=8, fill=(246, 239, 224))
+    # label harga + panah naik
+    x, y = cx + s * .55, cy - s * .25
+    d.polygon([(x - s * .1, y), (x + s * .1, y - s * .18), (x + s * .75, y - s * .18), (x + s * .75, y + s * .18), (x + s * .1, y + s * .18)], fill=acc)
+    d.ellipse((x - s * .02, y - s * .04, x + s * .06, y + s * .04), fill=PAPER)
+    f = F(ANTON, int(s * .22)); d.text((x + s * .44, y - s * .01), "Rp", font=f, fill=PAPER, anchor="mm")
+    ax = cx - s * .95
+    d.line([(ax, cy + s * .55), (ax, cy - s * .45)], fill=acc, width=int(s * .09))
+    d.polygon([(ax - s * .2, cy - s * .4), (ax + s * .2, cy - s * .4), (ax, cy - s * .7)], fill=acc)
+
+ART = {"phone": art_phone, "tanker": art_tanker, "pot": art_pot, "tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
 
 def text_block(d, x, y, text, f, fill, maxw, gap=1.32):
     for ln in wrap(d, text, f, maxw):
