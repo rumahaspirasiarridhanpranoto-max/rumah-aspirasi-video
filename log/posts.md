@@ -42,3 +42,4 @@
 - Bantuan pangan beras 10 kg/bulan Okt–Des 2026 untuk desil 1–4, ambil di kelurahan dengan undangan (InfoPublik, Katadata, Beritasatu).
 - SUDAH DIPENUHI 2 Des 2026 18:00: contoh isi kuitansi jual-beli kendaraan (identitas penjual/pembeli, data kendaraan, harga, tanggal, meterai Rp10.000).
 - Bahan Suara Warga (komentar postingan balik nama 1 Des): mutasi antar daerah ribet/bolak-balik cabut berkas, minta data Samsat terintegrasi, biaya mutasi, calo/ordal. Pertanyaan belum terjawab (perlu sumber resmi): showroom mokas, STNK atas nama CV, plat mati 6 thn + STNK hilang, progresif saat cabut berkas.
+- Pertanyaan warga 2-3 Des (kuitansi): beli dari pihak ke-3 (rantai pemilik putus), beli via dealer tanpa kuitansi, tidak punya kuitansi sama sekali, tunggakan pajak ikut pembeli. Pelajaran format: gaya BERKAS (checklist berkas + rincian biaya resmi) paling disukai; terapkan ke urusan administrasi LAIN (bukan pajak kendaraan, permintaan pemilik), mis. KK/KTP, akta, BPJS.
