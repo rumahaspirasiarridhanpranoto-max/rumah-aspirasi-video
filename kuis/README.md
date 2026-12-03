@@ -26,7 +26,7 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 - Peserta wajib 2 bagian dalam 1 komentar: A = jawaban + cara; B = USULAN 1 soal asah otak buatan sendiri + jawabannya (bebas tema: logika, hitungan, bahasa, pengetahuan umum, keterampilan; tidak harus mirip soal kuis).
 - Soal B dilarang: politik/pemilu, SARA, konten dewasa, menyinggung orang/kelompok.
 - Soal B kembar dengan peserta lain atau jelas salinan teka-teki terkenal dari internet: GUGUR.
-- DIUBAH 3 Des 2026 (sebelum Kuis #1 tayang, keputusan pemilik): pemenang = 5 jawaban LOLOS TERCEPAT yang lolos cek follow & repost oleh pemilik. Waktu komentar dibaca dari comment_id TikTok (32 bit teratas = detik Unix; urutkan comment_id menaik). Asisten mengirim 10 kandidat tercepat berurutan + tautan profil https://www.tiktok.com/@username; pemilik mengecek dari urutan 1, lima pertama yang memenuhi syarat menang.
+- DIUBAH 3 Des 2026 (sebelum Kuis #1 tayang, keputusan pemilik): 10 jawaban LOLOS TERCEPAT masuk FINAL; pemilik mengecek follow & repost; dari finalis yang lulus cek, dipilih 5 TERBAIK (cara hitung paling runtut + soal B paling bagus: jelas, benar, kreatif). Bila ada finalis gugur cek, diganti kandidat urutan 11, 12, dst. Waktu komentar dibaca dari comment_id TikTok (32 bit teratas = detik Unix; urutkan comment_id menaik). Asisten mengirim 10 kandidat tercepat berurutan + tautan profil https://www.tiktok.com/@username; asisten memberi peringkat mutu 1-10 sebagai usulan; keputusan akhir pemilik.
 - Soal B paling bagus (jelas, benar, kreatif) boleh dipakai jadi soal kuis berikutnya dengan menyebut username pembuatnya.
 
 ## Pemeriksaan
@@ -38,7 +38,7 @@ Kuis berhadiah Rumah Aspirasi Arridhan Pranoto di TikTok @rumahaspirasi_arridhan
 - Dinilai tim Rumah Aspirasi. Tidak diundi.
 
 ## Aturan adil (kalau komentar sepi)
-- Mulai Kuis #1 (aturan tercepat): semua jawaban lolos yang lulus cek follow & repost bisa menang, maksimal 5. Aturan "separuh" dihapus.
+- Mulai Kuis #1 (aturan tercepat): bila finalis yang lulus cek 5 atau kurang, semuanya menang (maks 5). Aturan "separuh" dihapus.
 - Hadiah yang tidak terbagi DIGULIRKAN ke kuis berikutnya sebagai JACKPOT (mis. sisa Rp100rb → kuis berikutnya total Rp200rb). Batas jackpot Rp300rb.
 - Jika 3 kuis berturut-turut tetap sepi: soal dibuat lebih mudah, batas waktu 3–4 hari, kuis dipromosikan di caption/komentar sematan posting lain, dan coba format video. Jackpot tetap dibagikan, tidak hangus.
 - Pemenang tidak bisa menang lagi di 2 kuis berikutnya (jeda), supaya hadiah tidak berputar di orang yang sama.
