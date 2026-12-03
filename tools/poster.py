@@ -13,7 +13,7 @@ konten.json:
     {"type": "closing", "title": "...", "items": ["..."], "cta": "..."}
   ]
 }
-art: tree, river, rambutan, pin, map, monument, none.
+art: tree, river, rambutan, pin, map, monument, tanker (kapal tanker terbakar), pot (panci + tahu tempe), none.
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -133,7 +133,42 @@ def art_monument(d, cx, cy, s, acc, rnd):
     d.polygon([(cx - s * .12, cy + s * .45), (cx + s * .12, cy + s * .45), (cx + s * .05, cy - s * .7), (cx - s * .05, cy - s * .7)], fill=(120, 120, 128))
     d.polygon([(cx - s * .05, cy - s * .7), (cx + s * .05, cy - s * .7), (cx, cy - s * .9)], fill=acc)
 
-ART = {"tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
+def art_tanker(d, cx, cy, s, acc, rnd):
+    # laut
+    for k in range(4):
+        pts = [(cx - s * 1.5 + q * 3 * s / 60, cy + s * .42 + k * s * .1 + math.sin(q / 3 + k) * s * .025) for q in range(61)]
+        d.line(pts, fill=(52, 120, 190) if k % 2 == 0 else (110, 170, 220), width=int(s * .03))
+    # lambung kapal tanker
+    d.polygon([(cx - s * 1.25, cy + s * .05), (cx + s * 1.25, cy + s * .05), (cx + s * 1.05, cy + s * .42), (cx - s * 1.1, cy + s * .42)], fill=INK)
+    d.rectangle((cx - s * 1.25, cy + s * .05, cx + s * 1.25, cy + s * .13), fill=acc)
+    d.rectangle((cx + s * .6, cy - s * .38, cx + s * 1.0, cy + s * .05), fill=(226, 214, 190), outline=INK, width=4)
+    for k in range(3): d.rectangle((cx + s * (.66 + k * .11), cy - s * .3, cx + s * (.72 + k * .11), cy - s * .22), fill=INK)
+    d.rectangle((cx + s * .85, cy - s * .62, cx + s * .95, cy - s * .38), fill=INK)
+    for k in range(4): d.ellipse((cx - s * (1.0 - k * .38), cy - s * .12, cx - s * (.72 - k * .38), cy + s * .06), fill=(90, 90, 96))
+    # api & asap
+    for _ in range(10):
+        x = cx - s * .45 + rnd.uniform(-s * .3, s * .3); y = cy - s * .5 - rnd.uniform(0, s * .32); r = rnd.uniform(.11, .2) * s
+        d.ellipse((x - r, y - r, x + r, y + r), fill=rnd.choice([(120, 116, 112), (150, 146, 140), (96, 92, 90)]))
+    for k, (col, sc) in enumerate([((232, 90, 40), 1.0), ((245, 170, 40), .7), ((250, 225, 90), .42)]):
+        x, y, h = cx - s * .45, cy - s * .05, s * .55 * sc
+        d.polygon([(x - h * .55, y), (x - h * .35, y - h * .7), (x - h * .1, y - h * .45), (x, y - h * 1.1), (x + h * .15, y - h * .5), (x + h * .4, y - h * .8), (x + h * .55, y)], fill=col)
+
+def art_pot(d, cx, cy, s, acc, rnd):
+    d.rectangle((cx - s * .95, cy + s * .55, cx + s * .95, cy + s * .62), fill=INK)
+    for k in range(3):
+        x = cx - s * .35 + k * s * .35
+        pts = [(x + math.sin(q / 3 + k) * s * .06, cy - s * .55 - q * s * .03) for q in range(16)]
+        d.line(pts, fill=(170, 160, 150), width=int(s * .05))
+    d.rounded_rectangle((cx - s * .8, cy - s * .35, cx + s * .8, cy + s * .55), radius=int(s * .18), fill=acc)
+    d.rectangle((cx - s * .9, cy - s * .42, cx + s * .9, cy - s * .3), fill=INK)
+    for x in (cx - s * 1.08, cx + s * .82): d.rounded_rectangle((x, cy - s * .2, x + s * .26, cy - s * .06), radius=int(s * .06), fill=INK)
+    # tahu & tempe di depan panci
+    d.rectangle((cx - s * 1.05, cy + s * .25, cx - s * .6, cy + s * .55), fill=(246, 232, 196), outline=INK, width=4)
+    d.rectangle((cx + s * .55, cy + s * .28, cx + s * 1.1, cy + s * .55), fill=(214, 186, 130), outline=INK, width=4)
+    for _ in range(18):
+        x = rnd.uniform(cx + s * .58, cx + s * 1.07); y = rnd.uniform(cy + s * .31, cy + s * .52); d.ellipse((x - 5, y - 4, x + 5, y + 4), fill=(170, 140, 90))
+
+ART = {"tanker": art_tanker, "pot": art_pot, "tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
 
 def text_block(d, x, y, text, f, fill, maxw, gap=1.32):
     for ln in wrap(d, text, f, maxw):
@@ -144,7 +179,8 @@ def anton_fit(d, text, maxw, start, minsize=80, maxlines=3):
     s = start
     while s > minsize:
         f = F(ANTON, s)
-        if len(wrap(d, text, f, maxw)) <= maxlines: return f
+        li = wrap(d, text, f, maxw)
+        if len(li) <= maxlines and all(d.textlength(l, font=f) <= maxw for l in li): return f
         s -= 8
     return F(ANTON, minsize)
 
@@ -212,7 +248,9 @@ def s_list(sl, rnd, acc, meta):
     y += 20
     for k, it in enumerate(sl.get("items", [])):
         d.text((70, y), f"{k + 1:02d}", font=F(ANTON, 54), fill=acc)
-        d.text((170, y + 6), it, font=F(LORA, 44, "Bold"), fill=INK); y += 70
+        fi = F(LORA, 42, "Bold"); li = wrap(d, it, fi, 830)
+        for ln in li: d.text((170, y + 6), ln, font=fi, fill=INK); y += 56
+        y += 22
     y += 10; y = text_block(d, 70, y, sl.get("body", ""), F(LORA, 40), INK, 940)
     source(d, max(y + 30, H - 300), sl.get("source", ""), acc)
     return im

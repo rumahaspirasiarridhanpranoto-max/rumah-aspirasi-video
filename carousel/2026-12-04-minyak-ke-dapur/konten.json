@@ -1,0 +1,80 @@
+{
+ "style": "poster",
+ "seed": 412,
+ "series": "DUNIA KE DAPUR",
+ "accent": "red",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Kabar dunia pekan ini",
+   "title": "Kapal tanker terbakar di Timur Tengah. Apa urusannya dengan",
+   "big": "DAPUR KITA?",
+   "sub": "Minyak dunia melonjak, rupiah melemah. Ini rantai dampaknya, tanpa bikin panik.",
+   "art": "tanker"
+  },
+  {
+   "type": "story",
+   "num": "01",
+   "title": "Insiden di Selat Hormuz",
+   "body": "Selasa (1/12), Iran melaporkan dua kapal tanker terbakar akibat ranjau laut di Selat Hormuz, jalur penting pengiriman minyak dunia. Pasar langsung khawatir pasokan minyak terganggu.",
+   "source": "Sumber: periskop.id (3/12/2026); Reuters via CNBC Indonesia",
+   "art": "tanker"
+  },
+  {
+   "type": "number",
+   "big": "+4,81%",
+   "title": "Harga minyak Brent dalam sehari",
+   "body": "Minyak Brent ditutup naik 4,81% ke US$94,79 per barel, lalu bertahan di kisaran US$95. Indonesia masih pengimpor bersih minyak, jadi kenaikan ini ikut terasa di sini.",
+   "source": "Sumber: periskop.id (2/12/2026); Reuters via CNBC Indonesia (2/12/2026)"
+  },
+  {
+   "type": "number",
+   "big": "Rp18.390",
+   "title": "Rupiah ikut melemah",
+   "body": "Rabu (2/12), rupiah ditutup di Rp18.390 per dolar AS, sempat menyentuh Rp18.414. Penyebabnya dolar AS yang menguat dan harga minyak yang naik. Rupiah lemah = barang impor jadi lebih mahal.",
+   "source": "Sumber: Refinitiv via CNBC Indonesia (2/12/2026); Channel News Asia"
+  },
+  {
+   "type": "list",
+   "title": "Apa yang bisa ikut terasa?",
+   "items": [
+    "BBM non-subsidi: disesuaikan berkala, mengikuti minyak dunia & kurs",
+    "BBM & LPG subsidi: harganya ditetapkan pemerintah, tidak otomatis naik",
+    "Tahu & tempe: bahan bakunya kedelai yang sebagian besar impor"
+   ],
+   "body": "Dampak biasanya tidak langsung dalam sehari. Kalau minyak dunia turun lagi, tekanannya juga ikut reda.",
+   "source": "Sumber: formula harga BBM non-subsidi (suaragarut.id, 1/12/2026); Kontan (17/11/2026)"
+  },
+  {
+   "type": "story",
+   "num": "02",
+   "title": "Tahu tempe paling sensitif",
+   "body": "Sekitar 95% kebutuhan kedelai nasional masih dipenuhi dari impor, sehingga harganya ikut naik-turun bersama kurs. Pemerintah sudah menetapkan harga acuan kedelai impor di tingkat perajin maksimal Rp12.000 per kg.",
+   "source": "Sumber: INDEF via Kontan (17/11/2026); Metro TV (10/4/2026)",
+   "art": "pot"
+  },
+  {
+   "type": "list",
+   "title": "Yang bisa kita lakukan",
+   "items": [
+    "Jangan borong berlebihan: panic buying justru bikin harga makin naik",
+    "Bandingkan harga di beberapa pasar atau warung",
+    "Pantau harga resmi di Panel Harga Badan Pangan Nasional",
+    "Ada lonjakan harga tak wajar di pasar Binjai? Tulis di komentar"
+   ],
+   "body": "Laporan harga dari warga bisa kami teruskan sebagai aspirasi ke pihak terkait sesuai kewenangan.",
+   "source": "Panel Harga: panelharga.badanpangan.go.id"
+  },
+  {
+   "type": "closing",
+   "title": "Di dapurmu, apa yang paling terasa naik?",
+   "items": [
+    "A. Tahu & tempe",
+    "B. Minyak goreng",
+    "C. Beras & telur"
+   ],
+   "cta": "Jawab A/B/C di komentar & follow!",
+   "art": "pot"
+  }
+ ]
+}
