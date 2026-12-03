@@ -1,0 +1,142 @@
+{
+ "seed": 1203,
+ "series": "INFO PUBLIK",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MAU BIKIN ATAU PERPANJANG SIM?",
+   "title": "SIM Resmi Tak Sampai Rp300 Ribu",
+   "hl": "Rp300|Ribu",
+   "sub": "Kalau kamu bayar jauh lebih mahal, selisihnya lari ke mana?",
+   "cardtitle": "SURAT IZIN MENGEMUDI",
+   "card": [
+    "JALUR \"TITIP\"",
+    "BAYAR LEBIH"
+   ],
+   "cardrows": [
+    [
+     "GOLONGAN",
+     "C"
+    ],
+    [
+     "MASA BERLAKU",
+     "5 TAHUN"
+    ]
+   ],
+   "stamp": "TARIF RESMI"
+  },
+  {
+   "type": "receipt",
+   "title": "Tarif negara untuk penerbitan SIM",
+   "sub": "PNBP Polri, berlaku nasional",
+   "head": [
+    "",
+    "BARU",
+    "PERPANJANG"
+   ],
+   "rows": [
+    [
+     "SIM C",
+     "100.000",
+     "75.000"
+    ],
+    [
+     "SIM A",
+     "120.000",
+     "80.000"
+    ],
+    [
+     "SIM D",
+     "50.000",
+     "30.000"
+    ]
+   ],
+   "note": "Ini biaya penerbitan kartunya saja. Dibayar di loket atau kanal resmi Polri, dan kamu berhak menerima bukti bayarnya.",
+   "source": "PP 76/2020 tentang PNBP Polri, via detikOto (29/10/2026)"
+  },
+  {
+   "type": "receipt",
+   "title": "Hitung total SIM C baru",
+   "sub": "perkiraan, hemat vs maksimal",
+   "head": [
+    "",
+    "HEMAT",
+    "MAKSIMAL"
+   ],
+   "rows": [
+    [
+     "Kartu SIM",
+     "100.000",
+     "100.000"
+    ],
+    [
+     "Kesehatan",
+     "30.000",
+     "50.000"
+    ],
+    [
+     "Psikologi",
+     "77.500",
+     "100.000"
+    ],
+    [
+     "Asuransi*",
+     "0",
+     "50.000",
+     "green"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    "207.500",
+    "300.000"
+   ],
+   "note": "Tes psikologi online Rp77.500, di Satpas Rp100.000. *Asuransi sifatnya tidak wajib.",
+   "source": "detikOto (29/10/2026); tarif tes kesehatan bisa berbeda per lokasi"
+  },
+  {
+   "type": "doc",
+   "no": "01",
+   "title": "Asuransi SIM tidak wajib",
+   "hl": "tidak wajib",
+   "big": "Boleh ditolak",
+   "body": "Asuransi kecelakaan pengemudi Rp50 ribu sering ditawarkan di lokasi. Menurut panduan Korlantas, sifatnya opsional. Ambil kalau memang kamu butuh, bukan karena merasa harus.",
+   "stamp": "OPSIONAL",
+   "stampc": "blue",
+   "source": "Panduan Korlantas Polri via detikOto (29/10/2026)"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Cek tanggal di SIM-mu",
+   "hl": "tanggal",
+   "big": "Telat 1 hari = bikin baru",
+   "body": "Sejak 2019, masa berlaku SIM dihitung 5 tahun dari tanggal terbit, bukan tanggal lahir. Lewat sehari saja harus ujian teori dan praktik lagi. Perpanjangan bisa diurus mulai 90 hari sebelum habis.",
+   "stamp": "CEK SEKARANG",
+   "source": "Perpol 5/2021 Pasal 4 ayat (3); Korlantas via detikOto"
+  },
+  {
+   "type": "compare",
+   "title": "Mau cepat beres: mana yang aman?",
+   "bad": [
+    "KURANG AMAN",
+    "Ambil tawaran \"lulus tanpa ujian\", bayar paket tanpa rincian, tidak pegang bukti bayar resmi."
+   ],
+   "good": [
+    "LEBIH AMAN",
+    "Daftar sendiri di Satpas atau aplikasi resmi Polri, bayar di kanal resmi, simpan bukti. Ada pungutan di luar tarif? Laporkan ke lapor.go.id."
+   ],
+   "source": "Tarif resmi: PP 76/2020; kanal pengaduan: SP4N-LAPOR!"
+  },
+  {
+   "type": "closing",
+   "title": "SIM-mu masuk yang mana?",
+   "options": [
+    "A Masih berlaku, aman",
+    "B Ternyata sudah mati",
+    "C Belum punya SIM"
+   ],
+   "cta": "Jawab A, B, atau C di komentar. Follow untuk info publik berikutnya!"
+  }
+ ]
+}
