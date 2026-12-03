@@ -55,8 +55,8 @@
    "type": "contoh",
    "title": "Contoh format yang DIHITUNG",
    "comment": [
-    "Contoh SOAL LAIN (bukan soal kuis): umur kakak + adik = 30, kakak 10 tahun lebih tua. Berapa umur adik?",
-    "A: Adik 10 tahun. Cara: adik = x, kakak = x + 10. x + x + 10 = 30, jadi 2x = 20, x = 10.",
+    "Contoh SOAL LAIN (bukan soal kuis): 3 pensil harganya Rp6.000. Berapa harga 5 pensil?",
+    "A: Rp10.000. Cara: 6.000 : 3 = 2.000 per pensil, 2.000 x 5 = 10.000.",
     "B: Soal: Ibu beli 3 bungkus roti, tiap bungkus isi 4. Dimakan 5, sisa berapa? Jawaban: 3 x 4 = 12, 12 - 5 = 7 roti."
    ],
    "note": "Tulis A + B dalam SATU komentar!"
