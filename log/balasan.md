@@ -14,3 +14,15 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 
 ## Sebelum 4 Des
 - Banyak balasan terkirim 1–3 Des (STNK, kuitansi, pemutihan) sebelum log ini ada. Untuk komentar sebelum 4 Des, anggap SUDAH dibalas bila TikTok menunjukkan ada balasan; bila ragu, lewati.
+
+## 4 Des 2026 05:20–05:47 WIB (dikirim otomatis oleh tugas pagi)
+- STNK: 7715198354469651220, 7715203701548122886, 7715224615195411221
+
+## 4 Des 2026 12:25 WIB (disetujui pemilik)
+- STNK 7714165753234132231: 7715175802866451221 (BPKB "sekolah"), 7715247834299417350, 7715195312960979730, 7715301838580712193, 7715214543539274517, 7715275801155289877, 7715308008218231572, 7715245305261081350, 7715245438727095058, 7715250434907177749, 7715241181520872212, 7715276058191299346, 7715264394226025223, 7715209627181204231, 7715280768235111174, 7715290141892444949, 7715243892480574216
+- KWT 7714661256958987521: 7715282089088811797
+- SIM 7715032501869202696: 7715213012127482632
+
+## Gaya balasan (arahan pemilik 4 Des)
+- Sesekali boleh receh/lucu ala admin viral, terutama untuk komentar yang memang lucu (mis. "BPKB masih sekolah di bank"). Tetap sopan, tidak mengejek warga.
+- Jangan menjanjikan "kami dorong" untuk urusan di luar kewenangan DPRD Kota Binjai (Samsat/Korlantas); cukup dukung dan "sampaikan sebagai aspirasi warga".
