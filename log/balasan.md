@@ -26,3 +26,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## Gaya balasan (arahan pemilik 4 Des)
 - Sesekali boleh receh/lucu ala admin viral, terutama untuk komentar yang memang lucu (mis. "BPKB masih sekolah di bank"). Tetap sopan, tidak mengejek warga.
 - Jangan menjanjikan "kami dorong" untuk urusan di luar kewenangan DPRD Kota Binjai (Samsat/Korlantas); cukup dukung dan "sampaikan sebagai aspirasi warga".
+
+## 5 Des 2026 ~07:55 WIB (tugas pagi, otomatis, maks 5)
+- STNK 7714165753234132231: 7715329850793509650 (motor ortu dipakai anak), 7715405155881616148 (mati pajak 2 thn + ganti plat), 7715372162735162119 (balik nama 1 kabupaten), 7715435003966784264 (beda provinsi/mutasi), 7715511443479642901 (motor hibah saudara)
+- Dilewati (sindiran/negatif/tak jelas/duplikat): ±60 komentar 4-5 Des di video STNK & kuitansi; pertanyaan tersisa untuk review pemilik: 7715491281422271252 (ortu meninggal/waris), 7715442193620583174 (atas nama ortu), 7715341526411592449 (kota vs kab Bandung), 7715406022350488341 (hanya foto pindah tangan), 7715338530712601362 (tanpa kuitansi), 7715458779508736769 (parkir berlangganan di STNK), 7715577523400164114 (Jabar tanpa KTP)
