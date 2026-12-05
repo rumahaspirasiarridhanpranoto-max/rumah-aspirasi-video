@@ -1,0 +1,135 @@
+{
+ "seed": 1205,
+ "series": "TIPS SABTU",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BARU PINDAH ATAU MAU PINDAH?",
+   "title": "Pindah Rumah, KTP Wajib Ganti Juga?",
+   "hl": "Wajib|Ganti",
+   "sub": "Jawabannya tergantung satu hal: kamu menetap atau cuma sementara.",
+   "cardtitle": "DATA DOMISILI",
+   "stamp": "CEK DULU",
+   "card": [
+    "ALAMAT DI KTP",
+    "ALAMAT LAMA?"
+   ],
+   "cardrows": [
+    [
+     "TINGGAL DI",
+     "Rumah baru"
+    ],
+    [
+     "STATUS",
+     "Menetap?"
+    ]
+   ],
+   "stampdy": -330,
+   "stampdx": 60
+  },
+  {
+   "type": "doc",
+   "no": "01",
+   "title": "Menetap di alamat baru",
+   "hl": "Menetap",
+   "big": "Wajib lapor",
+   "body": "Pindah datang dan perubahan alamat termasuk peristiwa kependudukan yang harus dilaporkan ke Dukcapil, karena mengubah data KK dan KTP-el. Setelah dilapor, KK dan KTP-el alamat baru diterbitkan.",
+   "stamp": "LAPOR DUKCAPIL",
+   "source": "UU 24/2013 Pasal 1 angka 11; ANTARA (28/7/2026)"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Cuma ngontrak atau sementara?",
+   "hl": "sementara?",
+   "big": "Tidak otomatis ganti",
+   "body": "Tinggal di kontrakan atau pindah sementara tidak otomatis mengharuskan ganti KTP dan KK. Bila perlu bukti domisili, tanyakan surat keterangan tempat tinggal ke Dukcapil setempat.",
+   "stamp": "BOLEH TETAP",
+   "source": "ANTARA (28/7/2026); Metro TV (16/10/2025)"
+  },
+  {
+   "type": "receipt",
+   "title": "Biaya urus pindah: berapa?",
+   "head": [
+    "",
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "Surat Keterangan Pindah",
+     "",
+     "Rp0",
+     "green"
+    ],
+    [
+     "KK alamat baru",
+     "",
+     "Rp0",
+     "green"
+    ],
+    [
+     "KTP-el alamat baru",
+     "",
+     "Rp0",
+     "green"
+    ]
+   ],
+   "total": [
+    "TOTAL",
+    "",
+    "Rp0"
+   ],
+   "note": "Pengurusan dan penerbitan dokumen kependudukan tidak dipungut biaya. Kalau diminta bayar, minta rincian dan dasar aturannya.",
+   "stamp": "GRATIS",
+   "source": "UU 24/2013 Pasal 79A; Metro TV (16/10/2025)",
+   "sub": "tarif resmi"
+  },
+  {
+   "type": "checklist",
+   "title": "Masih satu kota/kabupaten",
+   "hl": "satu",
+   "items": [
+    "Isi formulir F-1.03 (ada di Dukcapil)",
+    "Fotokopi KK",
+    "Numpang/kontrak: surat pernyataan pemilik rumah",
+    "Cukup diurus di Dukcapil domisili"
+   ],
+   "foot": "Pindah antardesa/kelurahan atau antarkecamatan dalam satu kota tetap tercatat sebagai pindah, jadi KK diperbarui.",
+   "source": "Perpres 96/2018 Pasal 25; Kontan (5/9/2025); ANTARA (25/3/2025)"
+  },
+  {
+   "type": "doc",
+   "no": "03",
+   "title": "Beda kota atau provinsi",
+   "hl": "Beda",
+   "big": "SKPWNI dulu",
+   "body": "Surat Keterangan Pindah diterbitkan Dukcapil daerah ASAL dengan menunjukkan KK. Surat itu lalu dibawa ke Dukcapil TUJUAN bersama KTP-el lama untuk dibuatkan KK dan KTP-el baru.",
+   "stamp": "ASAL > TUJUAN",
+   "source": "Perpres 96/2018 Pasal 17 & 25 ayat (3); ANTARA (25/3/2025)"
+  },
+  {
+   "type": "compare",
+   "title": "Sudah di kota baru, malas pulang?",
+   "bad": [
+    "KURANG PAS",
+    "Langsung pulang kampung tanpa tanya, atau titip ke orang lain tanpa bukti apa pun."
+   ],
+   "good": [
+    "LEBIH PAS",
+    "Tanya dulu Dukcapil tujuan. Di beberapa daerah, mereka bisa bantu menghubungi Dukcapil asal atau ada layanan online."
+   ],
+   "source": "ANTARA (25/3/2025); Metro TV (16/10/2025). Layanan berbeda tiap daerah"
+  },
+  {
+   "type": "closing",
+   "title": "Kamu termasuk yang mana?",
+   "options": [
+    "A Sudah pindah, KTP sudah alamat baru",
+    "B Sudah pindah, KTP masih alamat lama",
+    "C Ngontrak, belum perlu ganti"
+   ],
+   "cta": "Jawab A, B, atau C di komentar. Follow untuk tips urusan warga berikutnya!"
+  }
+ ]
+}
