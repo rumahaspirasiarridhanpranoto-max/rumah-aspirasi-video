@@ -1,0 +1,21 @@
+{
+ "style": "kuis",
+ "seed": 12,
+ "series": "HASIL KUIS ASAH OTAK #1",
+ "slides": [
+  {"type": "cover", "kicker": "PENGUMUMAN", "title": "HASIL KUIS #1", "sub": "Belum ada jawaban yang masuk, jadi belum ada pemenang. Tapi hadiahnya TIDAK hangus!", "coin": "Rp100RB", "times": "DITABUNG"},
+  {"type": "soal", "lines": ["Pulpen + Buku = Rp11.000", "Buku Rp10.000 lebih mahal"], "ask": "Aku berapa?", "burst": "INI JAWABANNYA"},
+  {"type": "flow", "title": "Pembahasan: pulpen Rp500", "steps": [
+    "Tebakan cepat: pulpen Rp1.000? Cek: buku jadi Rp11.000, totalnya Rp12.000. SALAH!",
+    "Misalkan harga pulpen = x, maka harga buku = x + 10.000",
+    "x + (x + 10.000) = 11.000, jadi 2x = 1.000, maka x = 500",
+    "Pulpen Rp500, buku Rp10.500. Cek: jumlahnya Rp11.000 dan selisihnya Rp10.000. BENAR!"]},
+  {"type": "flow", "title": "Lalu hadiahnya?", "steps": [
+    "Batas Minggu 6 Des 2026 pukul 18.00 WIB: belum ada jawaban yang masuk",
+    "Kuis #1 selesai tanpa pemenang",
+    "Hadiah 5 x Rp20 ribu = Rp100 ribu TIDAK hangus, ditabung untuk Kuis #2",
+    "Jadwal Kuis #2 diumumkan nanti, hanya di akun ini"],
+   "jackpot": "Follow biar nggak ketinggalan!", "jackpot_tag": "NUMPUK!"},
+  {"type": "closing", "title": "Tadi kamu jawab berapa?", "cta": "Jujur di komentar: tebakan pertamamu Rp1.000 atau langsung Rp500? Follow untuk Kuis #2!"}
+ ]
+}

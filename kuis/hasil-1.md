@@ -10,3 +10,7 @@ Dinilai Minggu 6 Des 2026, setelah batas jawaban 18.00 WIB.
 - Usulan pemenang: tidak ada
 - Soal B terbaik: tidak ada
 - JACKPOT: hadiah Rp100.000 (5 x Rp20.000) digulirkan ke Kuis Asah Otak #2 (total hadiah Kuis #2 menjadi Rp200.000)
+
+## Keputusan pemilik (7 Des 2026)
+- Kuis DITUNDA. Kuis #2 baru dibuat bila pemilik meminta lagi (dugaan pemilik: jangkauan rendah karena pengikut masih sedikit).
+- Pengumuman hasil Kuis #1 tayang 7 Des 2026 13.00 WIB (carousel/2026-12-07-hasil-kuis-1).
