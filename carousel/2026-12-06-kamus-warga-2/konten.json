@@ -1,0 +1,128 @@
+{
+ "style": "kamus",
+ "seed": 1206,
+ "series": "KAMUS WARGA 60 DETIK",
+ "part": "PART 2",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Sama-sama bayar, beda nama",
+   "title": "Pajak, retribusi, PNBP: apa bedanya?",
+   "words": [
+    "pajak",
+    "retribusi",
+    "PNBP"
+   ],
+   "sub": "Geser, lalu tebak di slide 6!"
+  },
+  {
+   "type": "trio",
+   "title": "3 pungutan resmi, 3 cara kerja",
+   "rows": [
+    [
+     "1",
+     "Pajak",
+     "wajib, imbalannya tidak langsung"
+    ],
+    [
+     "2",
+     "Retribusi",
+     "bayar ke pemda atas jasa/izin tertentu"
+    ],
+    [
+     "3",
+     "PNBP",
+     "bayar ke pemerintah pusat atas layanan tertentu"
+    ]
+   ],
+   "source": "Sumber: UU 28/2007 (KUP), UU 1/2022 (HKPD), UU 9/2018 (PNBP)"
+  },
+  {
+   "type": "entry",
+   "letter": "P",
+   "word": "pajak",
+   "syll": "pa·jak",
+   "cls": "n. pungutan wajib",
+   "icon": "coin",
+   "defs": [
+    "Kontribusi wajib kepada negara yang bersifat memaksa berdasarkan undang-undang, tanpa imbalan langsung, untuk keperluan negara.",
+    "Contoh pajak Kota Binjai: PBB-P2, BPHTB, pajak reklame."
+   ],
+   "warga": "Uangnya masuk kas bersama, manfaatnya kembali lewat layanan umum.",
+   "source": "Sumber: UU 28/2007 Pasal 1 angka 1; Perda Kota Binjai 1/2024 via DDTCNews"
+  },
+  {
+   "type": "entry",
+   "letter": "R",
+   "word": "retribusi",
+   "syll": "re·tri·bu·si",
+   "cls": "n. pungutan daerah",
+   "icon": "ticket",
+   "defs": [
+    "Pungutan daerah sebagai pembayaran atas jasa atau pemberian izin tertentu yang khusus disediakan pemerintah daerah.",
+    "Contoh: parkir di tepi jalan umum, pelayanan pasar, persetujuan bangunan gedung (PBG)."
+   ],
+   "warga": "Ada jasa atau izinnya, ada bayarnya.",
+   "source": "Sumber: UU 1/2022 Pasal 1 angka 22; DDTCNews (13/5/2024)"
+  },
+  {
+   "type": "entry",
+   "letter": "N",
+   "word": "PNBP",
+   "syll": "Penerimaan Negara Bukan Pajak",
+   "cls": "n.",
+   "icon": "card",
+   "defs": [
+    "Pungutan yang dibayar orang atau badan dengan memperoleh manfaat langsung maupun tidak langsung atas layanan atau pemanfaatan sumber daya, di luar pajak.",
+    "Contoh: biaya penerbitan SIM, STNK, dan BPKB."
+   ],
+   "warga": "Bayar layanan ke instansi pusat, tarifnya ada di Peraturan Pemerintah.",
+   "source": "Sumber: UU 9/2018 Pasal 1 angka 1; PP 76/2020; Hukumonline"
+  },
+  {
+   "type": "quiz",
+   "title": "Bayar parkir di tepi jalan umum itu termasuk...",
+   "options": [
+    [
+     "A",
+     "Pajak"
+    ],
+    [
+     "B",
+     "Retribusi"
+    ],
+    [
+     "C",
+     "PNBP"
+    ]
+   ],
+   "hint": "Tulis jawabanmu di komentar dulu, baru geser!"
+  },
+  {
+   "type": "compare",
+   "title": "Jawabannya: B, retribusi",
+   "wrong": "Semua bayar parkir itu pajak parkir.",
+   "right": "Parkir di tepi jalan umum = retribusi daerah. Yang masuk pajak (PBJT jasa parkir) adalah tempat parkir yang disediakan usaha, misalnya di gedung.",
+   "body": "Apa pun jenisnya, wajar meminta karcis atau bukti bayar resmi.",
+   "source": "Sumber: UU 1/2022 (HKPD); DDTCNews; CNN Indonesia (Bapenda DKI)"
+  },
+  {
+   "type": "compare",
+   "title": "Cara cek pungutan itu resmi",
+   "wrong": "Tanpa dasar aturan, tanpa tarif tertulis, tanpa bukti bayar.",
+   "right": "Ada dasar aturannya (UU, PP, atau Perda), tarifnya tertulis, dan ada bukti bayar resmi.",
+   "body": "Ragu? Tanyakan dengan sopan rincian dan dasar aturannya. Keberatan bisa disampaikan lewat kanal resmi SP4N-LAPOR! (lapor.go.id).",
+   "source": "Tarif retribusi & pajak Kota Binjai: Perda Kota Binjai 1/2024 tentang Pajak Daerah dan Retribusi Daerah"
+  },
+  {
+   "type": "closing",
+   "title": "Kamu paling sering bayar yang mana?",
+   "items": [
+    "A  Pajak (PBB, pajak kendaraan)",
+    "B  Retribusi (parkir, pasar)",
+    "C  PNBP (SIM, STNK)"
+   ],
+   "cta": "Jawab A/B/C + tulis 1 istilah yang bikin bingung. Follow untuk Part 3!"
+  }
+ ]
+}

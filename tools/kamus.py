@@ -11,11 +11,14 @@ konten.json:
     {"type": "cover", "kicker": "...", "title": "Judul hook (maks 8 kata)", "words": ["interpelasi","angket","..."], "sub": "..."},
     {"type": "trio", "title": "...", "rows": [["1","kata","penjelasan singkat"], ...], "body": "...", "source": "..."},
     {"type": "entry", "letter": "I", "word": "interpelasi", "syll": "in·ter·pe·la·si", "cls": "n. hak DPRD",
-       "defs": ["definisi resmi singkat"], "warga": "kalimat bahasa warga", "icon": "ask|search|mega|scale", "source": "..."},
+       "defs": ["definisi resmi singkat"], "warga": "kalimat bahasa warga", "icon": "ask|search|mega|scale|coin|ticket|card", "source": "..."},
+    {"type": "quiz", "title": "pertanyaan tebakan", "options": [["A","pilihan"],["B","..."],["C","..."]], "hint": "jawaban di slide berikutnya"},
     {"type": "compare", "title": "...", "wrong": "...", "right": "...", "body": "...", "source": "..."},
     {"type": "closing", "title": "pertanyaan", "items": ["..."], "cta": "..."}
   ]
 }
+Tambahan 6 Des 2026 (Part 2): ikon coin (tumpukan koin), ticket (karcis berlubang), card (kartu identitas/SIM),
+dan tipe slide "quiz" (kartu pilihan A/B/C besar + petunjuk; jawabannya taruh di slide compare berikutnya).
 Teks otomatis mengecil bila terlalu panjang. Area aman TikTok: konten di y 150-1560, x 80-960.
 """
 import json, math, os, random, sys
@@ -129,6 +132,22 @@ def icon(d, kind, cx, cy, s):
             d.line([(x, cy - s * .6), (x + s * .3, cy + s * .05)], fill=MUTED, width=3)
             d.chord((x - s * .35, cy - s * .2, x + s * .35, cy + s * .3), 0, 180, fill=YEL)
 
+    elif kind == "coin":  # tumpukan koin
+        for k in range(4):
+            y = cy + s * .6 - k * s * .32
+            d.ellipse((cx - s * .8, y - s * .22, cx + s * .8, y + s * .22), fill=YEL if k % 2 == 0 else (220, 210, 20), outline=NAVY, width=3)
+        f = F(FIRA_K, int(s * .5)); t = "Rp"; d.text((cx - d.textlength(t, font=f) / 2, cy - s * .55 - s * .3), t, font=f, fill=NAVY)
+    elif kind == "ticket":  # karcis berlubang
+        d.rounded_rectangle((cx - s, cy - s * .55, cx + s, cy + s * .55), radius=int(s * .12), fill=YEL)
+        for sx in (-1, 1): d.ellipse((cx + sx * s - s * .18, cy - s * .18, cx + sx * s + s * .18, cy + s * .18), fill=NAVY)
+        for k in range(6): d.ellipse((cx + s * .35 - 5, cy - s * .45 + k * s * .18 - 5, cx + s * .35 + 5, cy - s * .45 + k * s * .18 + 5), fill=NAVY)
+        f = F(MONO, int(s * .3)); d.text((cx - s * .75, cy - s * .2), "KARCIS", font=f, fill=NAVY)
+    elif kind == "card":  # kartu identitas/SIM
+        d.rounded_rectangle((cx - s, cy - s * .62, cx + s, cy + s * .62), radius=int(s * .14), fill=(22, 36, 86), outline=c, width=w)
+        d.rounded_rectangle((cx - s * .8, cy - s * .35, cx - s * .25, cy + s * .35), radius=10, fill=MUTED)
+        d.ellipse((cx - s * .65, cy - s * .28, cx - s * .4, cy - s * .03), fill=NAVY)
+        for k in range(3): d.line([(cx - s * .1, cy - s * .25 + k * s * .25), (cx + s * .8, cy - s * .25 + k * s * .25)], fill=YEL if k == 0 else INKL, width=w)
+
 def stopwatch(d, cx, cy, r):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=YEL, width=14)
     d.rectangle((cx - r * .14, cy - r * 1.32, cx + r * .14, cy - r * 1.08), fill=YEL)
@@ -150,7 +169,7 @@ def s_cover(sl, cfg, rnd, i, n):
     f = F(MONO, 34); d.text((160, 200), f"{cfg['series']}  ·  {cfg['part']}", font=f, fill=YEL)
     stopwatch(d, 820, 420, 120)
     f = F(FIRA_B, 40); block(d, 160, 290, wrap(d, sl.get("kicker", ""), f, 520), f, LB, 1.2)
-    ft, ls = fit(d, sl["title"], SERIF, 132, 820, 560, 1.08, "Bold")
+    ft, ls = fit(d, sl["title"], SERIF, 132, 820, 460 if len(sl.get("words", [])) > 2 else 560, 1.08, "Bold")
     y = block(d, 160, 600, ls, ft, WHITE, 1.08) + 30
     # kartu kata bertumpuk
     for k, wd in enumerate(sl.get("words", [])):
@@ -216,7 +235,7 @@ def s_compare(sl, cfg, rnd, i, n):
         else:
             d.line([(158, y + 30), (176, y + 48), (204, y + 6)], fill=col, width=9)
         y += 64
-        fx, lx = fit(d, txt, FIRA_B if mark == "v" else FIRA, 46, 760, 300, 1.28)
+        fx, lx = fit(d, txt, FIRA_B if mark == "v" else FIRA, 50, 760, 340, 1.28)
         h = len(lx) * int(fx.size * 1.28)
         d.rounded_rectangle((150, y - 14, 960, y + h + 18), radius=20, outline=col, width=4, fill=(18, 30, 74))
         yy = block(d, 180, y, lx, fx, INKL, 1.28)
@@ -233,7 +252,7 @@ def s_compare(sl, cfg, rnd, i, n):
 def s_closing(sl, cfg, rnd, i, n):
     im = page(rnd); d = ImageDraw.Draw(im); badge(d); head(d, cfg["series"], cfg["part"], i, n)
     icon(d, "ask", 820, 360, 90)
-    ft, ls = fit(d, sl["title"], SERIF, 96, 620, 420, 1.1, "Bold")
+    ft, ls = fit(d, sl["title"], SERIF, 96, 560, 420, 1.1, "Bold")
     y = block(d, 160, 270, ls, ft, WHITE, 1.1) + 60
     y = max(y, 560)
     for it in sl.get("items", []):
@@ -246,7 +265,26 @@ def s_closing(sl, cfg, rnd, i, n):
         stabilo(d, 150, y - 8, 950, y + h + 18, rnd); block(d, 176, y + 2, lc, fc, NAVY, 1.2)
     foot(d, i, n); return im
 
-TYPES = {"cover": s_cover, "trio": s_trio, "entry": s_entry, "compare": s_compare, "closing": s_closing}
+def s_quiz(sl, cfg, rnd, i, n):
+    im = page(rnd); d = ImageDraw.Draw(im); badge(d); head(d, cfg["series"], cfg["part"], i, n)
+    fl = F(MONO, 40); d.text((160, 270), "TEBAK DULU!", font=fl, fill=YEL)
+    ft, ls = fit(d, sl["title"], SERIF, 100, 800, 420, 1.1, "Bold")
+    y = block(d, 160, 340, ls, ft, WHITE, 1.1) + 60
+    for lab, txt in sl["options"]:
+        d.rounded_rectangle((150, y, 960, y + 190), radius=26, fill=(22, 36, 86), outline=LB, width=3)
+        d.ellipse((185, y + 40, 295, y + 150), fill=YEL)
+        fn = F(FIRA_K, 66); d.text((240 - d.textlength(lab, font=fn) / 2, y + 50), lab, font=fn, fill=NAVY)
+        fx, lx = fit(d, txt, SERIF, 64, 610, 160, 1.15, "Bold")
+        hh = len(lx) * int(fx.size * 1.15)
+        block(d, 330, y + 95 - hh // 2, lx, fx, WHITE, 1.15)
+        y += 225
+    if sl.get("hint"):
+        fh, lh = fit(d, sl["hint"], FIRA_B, 44, 760, 200, 1.25)
+        h = len(lh) * int(fh.size * 1.25)
+        stabilo(d, 150, y + 10, 950, y + h + 36, rnd); block(d, 176, y + 20, lh, fh, NAVY, 1.25)
+    foot(d, i, n); return im
+
+TYPES = {"quiz": s_quiz, "cover": s_cover, "trio": s_trio, "entry": s_entry, "compare": s_compare, "closing": s_closing}
 
 def main(cfgp, out):
     cfg = json.load(open(cfgp)); rnd = random.Random(cfg.get("seed", 1)); os.makedirs(out, exist_ok=True)
