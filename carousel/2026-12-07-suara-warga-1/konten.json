@@ -1,0 +1,33 @@
+{
+  "seed": 1207, "series": "SUARA WARGA MINGGU INI", "date": "7 DES 2026",
+  "slides": [
+    {"type": "cover", "kicker": "KAMI BACA ± 460 KOMENTAR", "title": "Mau Bayar Kok Malah Dipersulit?", "hl": ["DIPERSULIT?"],
+     "notes": ["Mau bayar pajak aja dipersulit", "Rincian biaya di sini sama di lapangan beda jauh", "BPKB masih di finance, gimana?"],
+     "sub": "Minggu ini kolom komentar postingan balik nama & kuitansi penuh keluhan. Kami rangkum 4 suara terbanyak, apa yang perlu diketahui, dan ke mana menyampaikannya supaya didengar."},
+    {"type": "voice", "rank": "1", "count": "± 120 komentar", "title": "Mau bayar, tapi diminta KTP pemilik lama", "hl": ["KTP", "PEMILIK", "LAMA"],
+     "notes": ["Taat bayar aja kok dipersulit", "Motor atas nama bapak, beda kabupaten, masa harus bawa KTP bapak?"],
+     "fact": "Korlantas menyatakan sepanjang 2026 pajak tahunan masih bisa dibayar tanpa KTP pemilik lama, dengan mengisi formulir pernyataan kesediaan balik nama. Penerapan di tiap Samsat bisa berbeda, jadi tanyakan dulu ke Samsat setempat sebelum berangkat.",
+     "source": "Dirregident Korlantas Polri via detikOto (17/5/2026)"},
+    {"type": "voice", "rank": "2", "count": "± 75 komentar", "title": "Biaya di lapangan jauh beda dari tarif resmi", "hl": ["JAUH", "BEDA"],
+     "notes": ["Kemarin mau balik nama kena 2,5 juta, gak jadi", "Rincian biaya di sini sama di lapangan beda jauh"],
+     "fact": "Tarif resmi balik nama motor: STNK Rp100rb + plat Rp60rb + BPKB Rp225rb (mobil: Rp200rb + Rp100rb + Rp375rb). Ditambah pajak tahunan & opsen sesuai notis; bea balik nama kendaraan bekas Rp0. Minta rincian tertulis dan bukti bayar resmi.",
+     "source": "PP 76/2020 (tarif PNBP Polri); UU 1/2022 (BBNKB hanya penyerahan pertama)"},
+    {"type": "voice", "rank": "3", "count": "± 55 komentar", "title": "Mutasi antar daerah: bolak-balik dan mahal", "hl": ["BOLAK-BALIK"],
+     "notes": ["Pajak 500, cabut berkas 900, belum lagi di Samsat satunya", "Kalau mutasi, biayanya berapa ya?"],
+     "fact": "Tarif resmi surat mutasi ke luar daerah: motor Rp150.000, mobil Rp250.000. Di daerah tujuan ditambah STNK, plat, dan BPKB baru sesuai tarif resmi. Banyak dari kalian minta data Samsat antardaerah terintegrasi supaya tidak bolak-balik: usulan ini kami catat sebagai aspirasi.",
+     "source": "PP 76/2020; Otomotifnet/Gridoto (2/2/2026)"},
+    {"type": "voice", "rank": "4", "count": "± 50 komentar", "title": "BPKB di leasing, kuitansi hilang, pemilik meninggal", "hl": ["LEASING,", "HILANG,", "MENINGGAL"],
+     "notes": ["BPKB masih di finance, tolong jawab", "Gak ada kuitansi, pemilik lama sudah meninggal"],
+     "fact": "Kasus begini tidak bisa dijawab satu aturan umum. Balik nama butuh BPKB asli, jadi yang masih kredit perlu tanya prosedurnya ke perusahaan pembiayaan. Untuk kuitansi hilang atau pemilik meninggal, tanyakan syarat penggantinya di loket informasi Samsat. Jangan lewat calo.",
+     "source": "Perpol 7/2021 Pasal 29-30 (syarat registrasi kendaraan)"},
+    {"type": "channels", "title": "Ke mana menyampaikannya supaya didengar?", "hl": ["DIDENGAR?"],
+     "items": [["Loket informasi Samsat", "Tanya syarat & biaya resmi dulu, minta rincian tertulis dan bukti bayar"],
+               ["SP4N-LAPOR! (lapor.go.id)", "Aduan layanan publik ke instansi mana pun, statusnya bisa dipantau"],
+               ["Ombudsman RI: 137 / WA 0821-3737-3737", "Untuk dugaan maladministrasi: dipersulit tanpa dasar, pungutan di luar tarif"],
+               ["Rumah Aspirasi (kolom komentar)", "Kami catat dan sampaikan sebagai aspirasi warga ke pihak terkait sesuai kewenangan"]],
+     "note": "Samsat = Polri, Bapenda Provinsi & Jasa Raharja. Laporan kuat: tanggal, lokasi, rincian biaya, bukti."},
+    {"type": "closing", "title": "Suara mana yang paling kamu rasakan?", "hl": ["KAMU"],
+     "options": ["1 Diminta KTP pemilik lama", "2 Biaya beda dari tarif resmi", "3 Mutasi bolak-balik", "4 BPKB / kuitansi bermasalah"],
+     "cta": "Jawab 1-4 di komentar + sebut kotamu. Follow: Suara Warga hadir tiap Senin, minggu depan bisa suaramu yang masuk papan ini."}
+  ]
+}
