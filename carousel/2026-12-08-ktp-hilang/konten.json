@@ -1,0 +1,89 @@
+{
+ "seed": 1208,
+ "series": "TIPS SELASA",
+ "accent": "red",
+ "slides": [
+  {
+   "type": "cover",
+   "stamp": "HILANG!",
+   "title": "KTP Hilang Jelang Libur Akhir Tahun?",
+   "sub": "Tenang, cetak ulangnya Rp0. Ini langkahnya.",
+   "art": "ktp"
+  },
+  {
+   "type": "quiz",
+   "label": "TEBAK DULU",
+   "title": "KTP patah atau buram, perlu surat polisi juga?",
+   "options": [
+    "A. Perlu, sama seperti KTP hilang",
+    "B. Tidak perlu, cukup bawa KTP yang rusak",
+    "C. Harus beli blangko sendiri"
+   ],
+   "body": "Tulis jawabanmu di komentar dulu. Jawabannya di slide terakhir."
+  },
+  {
+   "type": "step",
+   "label": "LANGKAH 1 · KALAU HILANG",
+   "num": "01",
+   "title": "Minta surat kehilangan dari polisi",
+   "body": "Datang ke kantor polisi terdekat dan minta Surat Keterangan Kehilangan. Surat ini syarat cetak ulang KTP-el yang hilang.",
+   "source": "Sumber: Syarat & Prosedur Layanan Pendaftaran Penduduk, Ditjen Dukcapil Kemendagri; Standar Pelayanan Disdukcapil Ngawi",
+   "art": "surat"
+  },
+  {
+   "type": "step",
+   "label": "LANGKAH 2 · KE DUKCAPIL",
+   "num": "02",
+   "title": "Bawa ke Dukcapil, isi formulir F-1.02",
+   "body": "Serahkan surat kehilangan ke Disdukcapil dan isi formulir F-1.02. Data KTP-el sudah tersimpan secara nasional, petugas mencetak ulang dari data itu.",
+   "source": "Sumber: Ditjen Dukcapil Kemendagri; JPNN (keterangan Dirjen Dukcapil)",
+   "art": "ktp"
+  },
+  {
+   "type": "step",
+   "label": "KALAU RUSAK",
+   "title": "Patah atau buram? Cukup bawa kartunya",
+   "body": "Tidak perlu surat polisi. KTP-el yang rusak jadi bukti fisik untuk dicetak baru, lalu kartu lama dimusnahkan petugas.",
+   "source": "Sumber: Ditjen Dukcapil Kemendagri; Disdukcapil Bantul via Detik (Des 2025)",
+   "art": "ktp_rusak"
+  },
+  {
+   "type": "step",
+   "label": "BIAYA",
+   "title": "Tidak ada tarif biar cepat",
+   "body": "UU 24/2013 Pasal 79A: pengurusan dan penerbitan dokumen kependudukan tidak dipungut biaya. Kalau diminta bayar, tanyakan dasar aturannya atau laporkan lewat SP4N-LAPOR (lapor.go.id).",
+   "source": "Sumber: UU 24/2013 Pasal 79A; Standar Pelayanan Disdukcapil (biaya: gratis)",
+   "art": "rp0"
+  },
+  {
+   "type": "step",
+   "label": "LAGI DI LUAR KOTA?",
+   "num": "03",
+   "title": "Tanyakan layanan cetak luar domisili",
+   "body": "Ditjen Dukcapil meminta daerah tidak menolak permohonan rekam-cetak KTP-el luar domisili. Syarat dan antrean tiap daerah bisa beda, jadi hubungi Disdukcapil setempat dulu.",
+   "source": "Sumber: Dirjen Dukcapil via Suara.com; JPNN",
+   "art": "peta"
+  },
+  {
+   "type": "versus",
+   "label": "JAGA DATAMU",
+   "title": "Setelah KTP hilang, data juga perlu dijaga",
+   "bad": [
+    "Kirim foto KTP ke nomor atau akun yang tidak jelas",
+    "Menyerahkan fotokopi KTP tanpa tujuan yang jelas"
+   ],
+   "good": [
+    "Beri fotokopi hanya untuk keperluan layanan yang jelas",
+    "Ada tagihan pinjaman yang bukan milikmu? Laporkan ke OJK (157)"
+   ],
+   "source": "Sumber: Dirjen Dukcapil Teguh Setyabudi via Kontan/Kompas (Mei 2026); UU 27/2022 Pelindungan Data Pribadi"
+  },
+  {
+   "type": "closing",
+   "label": "JAWABAN",
+   "answer": "Jawaban tebakan: B. KTP rusak cukup bawa kartunya. Surat polisi hanya untuk KTP yang HILANG.",
+   "title": "Pernah urus KTP hilang? Berapa hari jadinya di daerahmu?",
+   "cta": "Tulis di komentar + sebut kotamu. Follow untuk Tips Selasa berikutnya!"
+  }
+ ]
+}
