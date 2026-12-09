@@ -1,0 +1,58 @@
+{
+  "seed": 1209,
+  "series": "WASPADA PENIPUAN #2",
+  "accent": "red",
+  "slides": [
+    {"type": "cover", "label": "WASPADA PENIPUAN #2", "route": ["KNO", "CGK"],
+     "fields": [["PENUMPANG", "KAMU"], ["BERANGKAT", "NATARU"], ["KURSI", "??"]],
+     "price": "Rp299 RB", "price_note": "katanya \"promo akhir tahun\"",
+     "stamp": "PALSU?",
+     "title": "Tiket Semurah Ini, Asli atau Jebakan?",
+     "sub": "Jelang libur Nataru & promo 12.12, cek 5 tanda bahayanya sebelum transfer."},
+
+    {"type": "fact", "label": "KATA OJK", "title": "Modus Ini Sudah Diingatkan OJK",
+     "quote": "Orang tergoda untuk membeli... hilang, enggak bisa dihubungi lagi.",
+     "who": "Friderica Widyasari Dewi, Ketua Dewan Komisioner OJK (Nov 2026)",
+     "points": ["Tiket pesawat ditawarkan di media sosial dengan harga jauh di bawah normal.",
+                "Setelah uang ditransfer, penjual menghilang.",
+                "Harbolnas 10-16 Des 2026: Wamen Komdigi minta warga belanja di platform yang aman dan lindungi data diri."],
+     "source": "Liputan6 & Suara.com (19-20 Nov 2026); Kontan & Metro TV/Antara (4-5 Des 2026)"},
+
+    {"type": "quiz", "label": "TEBAK DULU", "title": "Mana Cara Beli yang Paling Aman?",
+     "options": ["A. Beli dari akun medsos yang kasih harga 70% lebih murah",
+                 "B. Pesan dan bayar di aplikasi/situs resmi maskapai atau agen resmi",
+                 "C. Transfer ke rekening pribadi admin biar dapat \"harga khusus\""],
+     "body": "Jawab A, B, atau C di komentar dulu, jawabannya di slide terakhir!"},
+
+    {"type": "list", "label": "TANDA BAHAYA", "title": "5 Tanda Tiket Jebakan", "tone": "bad",
+     "items": [["Harga tak masuk akal", "Jauh di bawah harga di aplikasi resmi, apalagi saat musim libur."],
+               ["Hanya lewat DM atau WA", "Tidak ada sistem pemesanan, semua \"diurus admin\"."],
+               ["Transfer ke rekening pribadi", "Bukan lewat sistem pembayaran resmi."],
+               ["Didesak cepat", "\"Sisa 2 kursi, bayar 10 menit lagi!\""],
+               ["Minta OTP atau klik link", "Kode OTP itu kunci akunmu, jangan pernah dibagi."]],
+     "source": "OJK via Liputan6; Tabalong-CSIRT (Nov 2026)"},
+
+    {"type": "list", "label": "PROMO 12.12", "title": "Belanja Promo, Jangan Keluar Aplikasi", "tone": "bad", "accent": "orange",
+     "items": [["Link voucher dari WA/SMS", "Promo asli ada di dalam aplikasi, bukan di link kiriman orang tak dikenal."],
+               ["Penjual ajak pindah ke WA", "\"Transfer langsung saja, lebih murah.\" Begitu keluar sistem, uangmu tidak terlindungi."],
+               ["Diskon palsu di iklan", "Cek nama toko dan alamat situsnya sebelum bayar."]],
+     "source": "Komdigi via Kontan (4 Des 2026); Tabalong-CSIRT (Nov 2026)"},
+
+    {"type": "versus", "label": "KURANG VS LEBIH AMAN", "title": "Sebelum Transfer, Bandingkan",
+     "bad": ["Langsung transfer karena takut kehabisan", "Percaya tangkapan layar e-tiket yang dikirim admin", "Bayar ke rekening atas nama pribadi"],
+     "good": ["Cek harga yang sama di aplikasi resmi", "Cek kode booking di situs resmi maskapai", "Cek nomor rekening penjual di cekrekening.id"],
+     "source": "cekrekening.id (Komdigi) via RRI"},
+
+    {"type": "list", "label": "TERLANJUR TRANSFER?", "title": "Lakukan Ini Secepatnya", "tone": "good", "accent": "green",
+     "items": [["Hubungi bank / e-wallet", "Minta rekening tujuan diblokir, makin cepat makin baik."],
+               ["Lapor IASC OJK", "iasc.ojk.go.id atau Kontak OJK 157."],
+               ["Siapkan bukti", "Bukti transfer, kronologi, nomor rekening tujuan, screenshot chat."],
+               ["Jangan bayar \"biaya pemulihan\"", "Penipu sering muncul lagi pura-pura bisa menarik uangmu kembali."]],
+     "source": "Tabalong-CSIRT (Nov 2026); OJK. Dana tidak dijamin kembali."},
+
+    {"type": "closing", "label": "JAWABAN", "answer": "Jawaban: B. Pesan dan bayar hanya lewat aplikasi/situs resmi. A dan C adalah pola penipuan.",
+     "title": "Kamu Pernah Lihat Tiket Semurah Ini?",
+     "options": ["A. Pernah, tapi tidak tergoda", "B. Hampir saja transfer", "C. Belum pernah lihat"],
+     "cta": "Tulis A/B/C di komentar & follow untuk Waspada Penipuan tiap Rabu."}
+  ]
+}
