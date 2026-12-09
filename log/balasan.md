@@ -48,3 +48,8 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 8 Des 2026 ~08:00 WIB (tugas pagi, otomatis, maks 5)
 - STNK 7714165753234132231: 7716490306971992840 (motor a.n. ortu dipakai anak), 7716717027863905076 ("katanya gratis kok ada rincian" → BBNKB Rp0 vs PNBP), 7716312874822910728 (balik nama 2 jt-an → tarif PNBP motor)
 - Dilewati (sindiran/ajakan tidak bayar/negatif/tak jelas): ±25 komentar 7-8 Des. Pertanyaan tersisa untuk review pemilik: 7716593028169286407 (balik nama + ganti plat habis berapa), 7716574519397434120 (plat luar kota harus ke Samsat asal?), 7716506556854387464 (plat L pindah Jember 2027), 7716403809162314548 (baru bayar Agustus, tempo 2027), 7716617800983053108 (pemilik meninggal + KTP hilang), 7716507988542456628 (a.n. mantan istri di Malaysia), 7716717167086011137 (sudah bayar tahunan, mau atas nama sendiri ternyata bayar)
+
+## 9 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- STNK 7714165753234132231: 7716779061427045172 (BPKB baru padahal cetak ulang → pos PNBP ganti kepemilikan), 7716823063972021010 (BPKB masih di leasing), 7716882269000303361 (mobil bekas via finance)
+- SIM 7715032501869202696: 7716904080903291700 (info biaya tes Madiun)
+- Dilewati (sindiran/negatif/tak jelas): ±6 komentar 8 Des. Pertanyaan tersisa untuk review pemilik (bergantung kebijakan Samsat): 7716788353287553813 (hibah ortu, saudara di Jepang), 7716796346950632213 (pemilik lama hilang kontak, kuitansi), 7716880971396383509 (motor dealer seken, pemilik tak dikenal, cabut berkas), 7716933756079522581 (kuitansi hilang)
