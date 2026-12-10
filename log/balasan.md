@@ -53,3 +53,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 - STNK 7714165753234132231: 7716779061427045172 (BPKB baru padahal cetak ulang → pos PNBP ganti kepemilikan), 7716823063972021010 (BPKB masih di leasing), 7716882269000303361 (mobil bekas via finance)
 - SIM 7715032501869202696: 7716904080903291700 (info biaya tes Madiun)
 - Dilewati (sindiran/negatif/tak jelas): ±6 komentar 8 Des. Pertanyaan tersisa untuk review pemilik (bergantung kebijakan Samsat): 7716788353287553813 (hibah ortu, saudara di Jepang), 7716796346950632213 (pemilik lama hilang kontak, kuitansi), 7716880971396383509 (motor dealer seken, pemilik tak dikenal, cabut berkas), 7716933756079522581 (kuitansi hilang)
+
+## 10 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- SIM 7715032501869202696: 7717155433086436104 (rincian biaya perpanjang SIM C Bandung → PNBP vs tes kesehatan/psikologi)
+- Dilewati (sindiran/ajakan tidak bayar/A-B-C): 6 komentar 9-10 Des. Untuk review pemilik: 7717217971223216917 (mobil beli di kota lain, bayar di domisili; bergantung Samsat)
