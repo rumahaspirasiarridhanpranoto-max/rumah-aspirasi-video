@@ -73,3 +73,5 @@
 - Bahan Suara Warga (komentar postingan balik nama 1 Des): mutasi antar daerah ribet/bolak-balik cabut berkas, minta data Samsat terintegrasi, biaya mutasi, calo/ordal. Pertanyaan belum terjawab (perlu sumber resmi): showroom mokas, STNK atas nama CV, plat mati 6 thn + STNK hilang, progresif saat cabut berkas.
 - Pertanyaan warga 2-3 Des (kuitansi): beli dari pihak ke-3 (rantai pemilik putus), beli via dealer tanpa kuitansi, tidak punya kuitansi sama sekali, tunggakan pajak ikut pembeli. Pelajaran format: gaya BERKAS (checklist berkas + rincian biaya resmi) paling disukai; terapkan ke urusan administrasi LAIN (bukan pajak kendaraan, permintaan pemilik), mis. KK/KTP, akta, BPJS.
 - Bahan Suara Warga tambahan (komentar 4 Des): balik nama saat BPKB masih di bank/leasing (banyak ditanya), biaya biro jasa mutasi luar daerah sampai 7 jt, warga luar Sumut (Jabar) ikut bertanya → konten nasional lebih luas jangkauannya.
+
+- 2026-12-11 20:20 | SISIPAN ucapan | Selamat Wapres Andi Amran Sulaiman | kartu video (nasional) | Metricool 463894631
