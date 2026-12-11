@@ -1,3 +1,5 @@
 Kartu ucapan selamat atas pelantikan Andi Amran Sulaiman sebagai Wakil Presiden RI (11 Des 2026, MPR, Ketetapan MPR 5/MPR/2026). Dibuat 11 Des 2026 malam atas permintaan pemilik. Video kartu_wapres.mp4 (12 dtk, musik nasional buatan sendiri). Foto formal_jas.jpg (pin NasDem utuh). Tidak memakai foto tokoh dari internet.
 
 UPDATE 20:15: versi MEWAH (hitam-emas, font Cinzel/Cormorant/Pinyon, kilau emas + partikel, musik orkestra elegan buatan sendiri) = kartu_mewah.jpg + kartu_wapres_mewah.mp4, menggantikan versi pertama. Alat: tools/ucapan_mewah_kartu.py, tools/musik_elegan.py, tools/video_kilau_emas.py (font dari paket npm @fontsource, dikonversi ke TTF di /tmp/fnt).
+
+FINAL (disetujui pemilik 20:22): kartu_wapres_smooth.mp4 — gaya anak muda: kinetic typography, panel kaca, coretan tangan, 60 fps, transisi zoom menyatu, foto bergerak dengan halo, beat modern buatan sendiri. Alat: tools/kinetic2.py + tools/beat.py. Pelajaran: pemilik menolak gaya gelap (kesan duka), krem-emas (terlalu standar); suka gaya modern anak muda yang halus/smooth.
