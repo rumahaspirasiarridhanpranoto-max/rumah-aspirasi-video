@@ -1,0 +1,19 @@
+{
+  "seed": 1211, "series": "DUNIA KE DAPUR",
+  "slides": [
+    {"type": "cover", "kicker": "Jumat, 11 Desember 2026", "title": "Bunga Amerika Naik, Dompet Kita Kena?", "sub": "Keputusan bank sentral AS minggu ini bisa merambat ke rupiah, cicilan, dan belanja dapur. Tenang, ini penjelasannya.", "art": "timbangan"},
+    {"type": "point", "tag": "APA YANG TERJADI", "title": "The Fed naikkan bunga 0,25%", "body": "Bank sentral Amerika Serikat (The Fed) menaikkan suku bunga acuan menjadi 4,00–4,25% pada 9 Desember 2026 waktu AS.", "note": "artinya: simpan uang dalam dolar jadi lebih menarik", "source": "Sumber: federalreserve.gov (9/12/2026); Koran Jakarta (10/12/2026)", "art": "dolar"},
+    {"type": "point", "tag": "JALUR 1 · RUPIAH", "title": "Rupiah ikut tertekan", "body": "Saat bunga dolar naik, sebagian dana investor pindah ke aset dolar. Jelang keputusan, rupiah sekitar Rp18.400 per dolar AS. Bank Indonesia menyatakan melakukan intervensi untuk menjaga stabilitas rupiah.", "source": "Sumber: Kontan (9/12/2026); Koran Jakarta (10/12/2026)", "art": "timbangan"},
+    {"type": "point", "tag": "JALUR 2 · BAHAN IMPOR", "title": "Gandum & kedelai dibeli pakai dolar", "body": "Terigu, mi, roti, tahu-tempe, sampai komponen HP banyak bergantung pada impor. Kalau rupiah melemah, biaya impornya naik dan bisa merambat ke harga eceran.", "note": "biasanya bertahap, tidak langsung besok pagi", "source": "Catatan: ini mekanisme umum kurs, bukan ramalan harga.", "art": "mi"},
+    {"type": "point", "tag": "JALUR 3 · CICILAN", "title": "Cek cicilan bunga mengambang", "body": "BI Rate sudah naik ke 6,00% (RDG 17–18 Nov 2026). Kredit berbunga floating, misalnya KPR setelah masa bunga tetap habis, bisa ikut disesuaikan bank. Yang masih dalam masa bunga tetap tidak berubah.", "source": "Sumber: bi.go.id (18/11/2026); Bisnis.com (19/11/2026)", "art": "rumah"},
+    {"type": "board", "tag": "HARGA DI DAPUR", "title": "Yang lagi pedas: cabai, bukan dolar", "unit": "rata-rata nasional per kg · 3 Des 2026", "rows": [
+      ["Cabai rawit merah", "Rp82.208", "acuan Rp40–57 rb", "WASPADA"],
+      ["Cabai merah keriting", "Rp73.545", "acuan Rp37–55 rb", "WASPADA"],
+      ["Bawang merah", "Rp36.214", "acuan Rp36,5–41,5 rb", "AMAN"],
+      ["Telur ayam ras", "Rp28.149", "acuan Rp30 rb", "AMAN"]],
+      "note": "pedagang pasar (IKAPPI, 6 Des): cabai rawit Rp80–90 rb/kg karena pasokan terbatas jelang Nataru",
+      "source": "Sumber: Panel Harga Bapanas via Industry.co.id (3/12/2026); Kontan (6/12/2026)"},
+    {"type": "versus", "tag": "BIAR TETAP TENANG", "title": "Belanja pintar akhir tahun", "bad": ["Panik borong cabai & sembako sekarang juga", "Ambil cicilan baru tanpa tahu bunganya tetap atau mengambang", "Buru-buru beli HP/elektronik pakai paylater"], "good": ["Beli secukupnya; cabai bisa dibekukan atau diganti cabai kering", "Tanya bank: bunga saya fixed atau floating, sampai kapan?", "Bandingkan harga dulu di panelharga.badanpangan.go.id"]},
+    {"type": "closing", "tag": "GILIRANMU", "title": "Harga apa yang paling terasa naik di pasarmu minggu ini?", "cta": "Tulis: nama barang + harganya + nama pasar/kotamu. Follow untuk Dunia ke Dapur Jumat depan!", "art": "cabai"}
+  ]
+}
