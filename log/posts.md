@@ -75,3 +75,4 @@
 - Bahan Suara Warga tambahan (komentar 4 Des): balik nama saat BPKB masih di bank/leasing (banyak ditanya), biaya biro jasa mutasi luar daerah sampai 7 jt, warga luar Sumut (Jabar) ikut bertanya → konten nasional lebih luas jangkauannya.
 
 - 2026-12-11 20:20 | SISIPAN ucapan | Selamat Wapres Andi Amran Sulaiman | kinetik anak muda 60fps (disetujui) | Metricool uuid -2269943032267979990
+- SKCK aturan baru (12 Des 2026, Tips Sabtu): Perpol 1/2026 berlaku 20 Mei 2026 menggantikan Perpol 6/2023, aplikasi digital Polri (loket manual bila aplikasi tidak berfungsi), 1 SKCK = 1 keperluan & 1 negara, berlaku 6 bulan, tidak ada perpanjangan (Hukumonline), wajib BPJS Kesehatan aktif + pengecualian, berkas, pasfoto latar merah, Rp30.000 PNBP PP 76/2020. Kantor penerbit per keperluan (Polsek/Polres/Polda) SENGAJA tidak diklaim (sumber lama vs baru). Lanjutan wajar: kartu kuning/AK1 pencari kerja, legalisir ijazah, cek BPJS nonaktif (PBI) — riset resmi dulu.

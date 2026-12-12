@@ -1,0 +1,125 @@
+{
+ "seed": 1212,
+ "rubrik": "TIPS SABTU",
+ "edisi": "Sabtu, 12 Desember 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Bekal cari kerja awal tahun",
+   "title": "Mau Lamar Kerja? Cek Dulu SKCK-mu",
+   "sub": "Aturan SKCK sudah berganti sejak Mei 2026. Ada satu syarat yang sering bikin pengajuan tertahan.",
+   "ads": [
+    [
+     "DICARI",
+     "Staf gudang. Kirim CV, fotokopi ijazah, SKCK masih berlaku."
+    ],
+    [
+     "DIBUTUHKAN",
+     "Kasir toko. Lampirkan KTP, pasfoto, dan SKCK terbaru."
+    ]
+   ],
+   "circle": 0,
+   "circle_note": "punyamu masih berlaku?"
+  },
+  {
+   "type": "quiz",
+   "tag": "TEBAK DULU",
+   "title": "SKCK untuk melamar kerja, boleh dipakai juga untuk urus visa?",
+   "options": [
+    "A. Boleh, isinya kan sama saja",
+    "B. Tidak, satu SKCK untuk satu keperluan",
+    "C. Boleh, asal belum lewat 6 bulan"
+   ],
+   "note": "jawabannya di halaman 4"
+  },
+  {
+   "type": "point",
+   "tag": "YANG BERUBAH",
+   "num": "1",
+   "title": "Aturan baru berlaku sejak 20 Mei 2026",
+   "body": "Penerbitan SKCK kini diatur Peraturan Polri Nomor 1 Tahun 2026, menggantikan Perpol 6/2023. Pengajuan utamanya lewat aplikasi layanan digital Polri, lengkap dengan informasi biaya, syarat, serta lokasi dan waktu pengambilan.",
+   "hl": "Loket manual dipakai bila aplikasi sedang tidak berfungsi.",
+   "source": "Sumber: peraturan.bpk.go.id (Perpol 1/2026); Hukumonline (Juni 2026)",
+   "box_title": "SEBELUM MULAI",
+   "box": "Siapkan HP dengan nomor aktif. Data diri, pasfoto, dan keperluan diisi di aplikasi, lalu pilih lokasi dan tanggal pengambilan."
+  },
+  {
+   "type": "point",
+   "tag": "JAWABAN TEBAKAN: B",
+   "num": "2",
+   "title": "Satu SKCK, satu keperluan",
+   "body": "SKCK diterbitkan untuk 1 jenis keperluan dan 1 negara tujuan, dan berlaku 6 bulan. Keperluannya antara lain melamar kerja, melanjutkan pendidikan, daftar TNI/Polri/ASN, sampai penerbitan visa.",
+   "hl": "Tulis keperluan yang benar saat mengisi formulir.",
+   "box_title": "SUDAH LEWAT 6 BULAN?",
+   "box": "Aturan baru tidak lagi memuat mekanisme perpanjangan seperti aturan lama, jadi siapkan pengajuan baru.",
+   "source": "Sumber: peraturan.bpk.go.id (abstrak Perpol 1/2026); Hukumonline (Juni 2026)"
+  },
+  {
+   "type": "point",
+   "tag": "SERING BIKIN TERTAHAN",
+   "num": "3",
+   "title": "BPJS Kesehatan harus aktif",
+   "body": "Pemohon SKCK disyaratkan terdaftar sebagai peserta aktif jaminan kesehatan (BPJS Kesehatan). Statusnya dicek lewat sistem, jadi kartu yang nonaktif bisa membuat pengajuan tidak bisa lanjut.",
+   "hl": "Cek status kepesertaanmu dulu sebelum mengajukan.",
+   "box_title": "PENGECUALIAN",
+   "box": "WNI yang tinggal di luar negeri, serta WNA tertentu yang tidak bekerja atau bekerja kurang dari 6 bulan.",
+   "source": "Sumber: Hukumonline (Juni 2026); Metro TV News (28/1/2026)"
+  },
+  {
+   "type": "checklist",
+   "tag": "SIAPKAN DARI RUMAH",
+   "title": "Berkas yang perlu ada",
+   "items": [
+    "KTP yang masih berlaku",
+    "Kartu Keluarga",
+    "Akta kelahiran",
+    "Ijazah terakhir",
+    "Pasfoto latar MERAH",
+    "Bukti BPJS Kesehatan aktif",
+    "Paspor (khusus keperluan ke luar negeri, berlaku min. 6 bulan)"
+   ],
+   "note": "foto latar biru? siapkan ulang yang merah",
+   "source": "Sumber: Hukumonline (Juni 2026); Metro TV News (28/1/2026)"
+  },
+  {
+   "type": "price",
+   "tag": "BIAYA RESMI",
+   "title": "Tarifnya cuma segini",
+   "price": "Rp30.000",
+   "label": "PNBP SKCK sesuai PP 76/2020",
+   "lines": [
+    "Nominal tagihan tampil di aplikasi, bayar lewat metode yang disediakan.",
+    "Simpan bukti bayar dan bukti pendaftaran.",
+    "Ada yang minta lebih dengan alasan \"biar cepat\"? Tanyakan rinciannya, laporkan lewat kanal resmi."
+   ],
+   "source": "Sumber: Hukumonline (Juni 2026); Metro TV News (24/2/2026); Akurat (5/11/2026)"
+  },
+  {
+   "type": "versus",
+   "tag": "BIAR SEKALI JALAN",
+   "title": "Urus SKCK yang aman",
+   "bad": [
+    "Bikin jauh-jauh hari padahal belum ada rencana melamar",
+    "Pakai SKCK keperluan lain untuk melamar kerja",
+    "Titip ke orang yang minta biaya tambahan"
+   ],
+   "good": [
+    "Ajukan saat sudah jelas mau melamar, karena berlaku 6 bulan",
+    "Isi keperluan sesuai tujuan",
+    "Bayar sesuai tagihan di aplikasi dan simpan buktinya"
+   ],
+   "source": "Ringkasan dari Perpol 1/2026 (peraturan.bpk.go.id) dan Hukumonline (Juni 2026)"
+  },
+  {
+   "type": "closing",
+   "tag": "SURAT PEMBACA",
+   "title": "Kamu lagi butuh SKCK untuk apa?",
+   "options": [
+    "A. Melamar kerja",
+    "B. Sekolah atau beasiswa",
+    "C. Daftar CPNS / TNI / Polri"
+   ],
+   "cta": "Jawab A, B, atau C dan sebut kotamu. Follow untuk Tips Sabtu berikutnya!"
+  }
+ ]
+}
