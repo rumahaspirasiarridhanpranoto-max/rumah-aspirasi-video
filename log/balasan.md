@@ -64,3 +64,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 
 ## 12 Des 2026 pagi (tugas harian, otomatis)
 - Tidak ada balasan: komentar baru 11-12 Des hanya 1 ("AMRAN", jawaban polling video wapres) — dibiarkan untuk pemilik. Pertanyaan lama untuk review pemilik tetap: 7717703383894049544 (plat mepet tahun, balik nama sekarang?).
+
+## 14 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- STNK 7714165753234132231: 7718536833635189525 (berlaku di Samsat Jakarta? → PNBP & BBN bekas Rp0 nasional, cek teknis Samsat setempat), 7718714119947551494 (kredit, BPKB di leasing → balik nama setelah lunas, pajak tahunan tetap bisa)
+- Untuk review pemilik (bergantung kebijakan Samsat): 7718944797519545106 (mutasi keluar belum jadi sampai Januari, perlu KTP pemilik lama?). Keluhan: 7718490444749357825 (biaya mutasi mahal). Dilewati: 7718278618723484423 (bahasa daerah, ekspresi kesal), 7718080330405675828 ("AMRAN", jawaban polling).

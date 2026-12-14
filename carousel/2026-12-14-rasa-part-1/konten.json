@@ -1,0 +1,126 @@
+{
+ "seed": 2101,
+ "part": 1,
+ "assets": "carousel/2026-12-14-rasa-part-1/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Lapor, lalu tidak ada kabar?",
+   "hl": [
+    "TIDAK",
+    "ADA",
+    "KABAR?"
+   ],
+   "sub": "Kenalan dengan RASA, aplikasi aduan & layanan khusus untuk warga Kota Binjai.",
+   "phone": "home.png"
+  },
+  {
+   "type": "text",
+   "tag": "KENAPA RASA DIBUAT?",
+   "icon": "chat",
+   "title": "Aduan warga sering tercecer",
+   "hl": [
+    "TERCECER"
+   ],
+   "body": "Disampaikan di banyak tempat, sulit dipantau sudah sampai mana:",
+   "bullets": [
+    "Titip pesan lewat grup WA atau kolom komentar",
+    "Cerita langsung, lalu lupa dicatat",
+    "Tidak tahu harus ke dinas mana"
+   ],
+   "after": "Akibatnya: warga menunggu tanpa kepastian."
+  },
+  {
+   "type": "phone",
+   "tag": "KENALAN DENGAN RASA",
+   "side": "right",
+   "phone": "home.png",
+   "title": "Satu tempat untuk menyampaikan & memantau",
+   "hl": [
+    "MENYAMPAIKAN",
+    "MEMANTAU"
+   ],
+   "points": [
+    [
+     "RASA",
+     "Rumah ASpirasi Arridhan"
+    ],
+    [
+     "Untuk siapa?",
+     "Khusus warga Kota Binjai"
+    ],
+    [
+     "Gratis",
+     "Laporkan bila ada yang meminta uang"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "phone",
+   "tag": "YANG SEDANG DISIAPKAN",
+   "side": "left",
+   "phone": "lapor.png",
+   "title": "Lapor masalah & bantu urus dokumen",
+   "hl": [
+    "LAPOR",
+    "DOKUMEN"
+   ],
+   "points": [
+    [
+     "Lapor masalah",
+     "Lampu jalan, jalan & lingkungan, bansos & BPJS, pelayanan publik"
+    ],
+    [
+     "Urus dokumen",
+     "Bantuan pengurusan dokumen Dukcapil"
+    ],
+    [
+     "Detailnya?",
+     "Dibahas satu per satu di part berikutnya"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "area",
+   "tag": "SIAPA YANG BISA PAKAI?",
+   "title": "Khusus warga Kota Binjai",
+   "hl": [
+    "KOTA",
+    "BINJAI"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Warga Kota Binjai: inilah rumahnya"
+    ],
+    [
+     "✓",
+     "Sedang uji coba, dibuka bertahap"
+    ],
+    [
+     "✗",
+     "Bukan untuk warga di luar Kota Binjai"
+    ]
+   ],
+   "note": "Inisiatif Rumah Aspirasi, bukan layanan resmi pemerintah. Setiap laporan diteruskan ke pihak berwenang; tidak semua masalah bisa langsung selesai."
+  },
+  {
+   "type": "closing",
+   "title": "Fitur mana yang paling kamu tunggu?",
+   "hl": [
+    "PALING",
+    "KAMU",
+    "TUNGGU?"
+   ],
+   "options": [
+    "A Lapor lampu jalan mati",
+    "B Bantu urus dokumen",
+    "C Ambulans gratis",
+    "D Janji temu"
+   ],
+   "cta": "Tulis A, B, C, atau D di komentar. Follow akun ini supaya tidak ketinggalan saat RASA diluncurkan!"
+  }
+ ]
+}

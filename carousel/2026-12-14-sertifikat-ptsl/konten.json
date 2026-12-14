@@ -1,0 +1,130 @@
+{
+ "seed": 1214,
+ "rubrik": "SENIN · EDUKASI WARGA",
+ "proyek": "SERTIFIKAT TANAH",
+ "tanggal": "14 DES 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TANAH MASIH SURAT CAMAT / GIRIK?",
+   "title": "Sertifikat Tanah Cuma Rp250 Ribu? Ini Faktanya",
+   "hl": [
+    "RP250",
+    "RIBU?"
+   ],
+   "sub": "Lewat program PTSL, sebagian besar biayanya ditanggung pemerintah. Tapi ada batas, dan ada biaya di luar itu."
+  },
+  {
+   "type": "point",
+   "tag": "APA ITU PTSL?",
+   "num": "01",
+   "title": "Tanah satu kelurahan didaftarkan sekaligus",
+   "hl": [
+    "SEKALIGUS"
+   ],
+   "body": "PTSL (Pendaftaran Tanah Sistematis Lengkap) adalah program Kementerian ATR/BPN. Petugas datang ke lokasi yang ditetapkan, lalu bagian ini DIBIAYAI PEMERINTAH:",
+   "chips": [
+    "Pengukuran & pemetaan bidang tanah",
+    "Pemeriksaan riwayat tanah (ajudikasi)",
+    "Penerbitan sertifikat"
+   ],
+   "box": "Catatan: PTSL berjalan per lokasi & kuota. Tidak semua kelurahan masuk tiap tahun.",
+   "source": "Sumber: Dirjen SPPR Kementerian ATR/BPN via detikFinance (1/10/2022); detikProperti (19/4/2026)"
+  },
+  {
+   "type": "cost",
+   "tag": "LALU RP250 RIBU UNTUK APA?",
+   "title": "Biaya persiapan, dibayar warga",
+   "hl": [
+    "PERSIAPAN,"
+   ],
+   "price": "Rp250.000",
+   "label": "SUMATERA UTARA · KATEGORI III",
+   "lines": [
+    "Penyiapan dokumen",
+    "Patok batas & meterai",
+    "Operasional petugas kelurahan/desa"
+   ],
+   "note": "Besarnya beda per wilayah: Rp150 ribu (Jawa-Bali) sampai Rp450 ribu (Papua).",
+   "source": "Sumber: SKB 3 Menteri No. 25/SKB/V/2017, No. 590-3167A/2017, No. 34/2017; detikProperti (19/4/2026); detikFinance (22/2/2019)"
+  },
+  {
+   "type": "split",
+   "tag": "SUPAYA TIDAK KAGET",
+   "title": "Mana yang gratis, mana yang belum termasuk?",
+   "hl": [
+    "GRATIS,",
+    "BELUM"
+   ],
+   "left": [
+    "DITANGGUNG PEMERINTAH",
+    [
+     "Ukur, petakan, periksa riwayat tanah",
+     "Sertifikat diterbitkan BPN"
+    ]
+   ],
+   "right": [
+    "BELUM TERMASUK RP250 RIBU",
+    [
+     "Pembuatan akta (bila perlu)",
+     "BPHTB, bila terutang (pajak daerah)",
+     "PPh, bila ada peralihan yang kena pajak"
+    ]
+   ],
+   "source": "Sumber: detikProperti (19/4/2026), merujuk SKB 3 Menteri 2017. Besar BPHTB tanyakan ke Bapenda/Pemkot setempat."
+  },
+  {
+   "type": "checklist",
+   "tag": "SIAPKAN DARI SEKARANG",
+   "title": "Berkas yang biasanya diminta",
+   "hl": [
+    "BERKAS"
+   ],
+   "items": [
+    "Fotokopi KTP & Kartu Keluarga",
+    "Alas hak: surat waris, hibah, jual beli, girik/surat keterangan tanah",
+    "Fotokopi SPPT PBB",
+    "Formulir pendaftaran + meterai Rp10.000",
+    "Patok batas tanah sudah terpasang & disepakati tetangga"
+   ],
+   "note": "Tanah belum punya surat? Tanyakan ke kelurahan soal surat keterangan penguasaan tanah.",
+   "source": "Sumber: detikProperti (19/4/2026); detikFinance (1/10/2022)"
+  },
+  {
+   "type": "quiz",
+   "tag": "TEBAK DULU",
+   "title": "Ada yang minta Rp2 juta 'biar cepat'. Itu?",
+   "hl": [
+    "RP2",
+    "JUTA"
+   ],
+   "options": [
+    "A. Wajar, memang ongkosnya segitu",
+    "B. Di atas standar tanpa dasar aturan = bisa masuk pungli",
+    "C. Bayar saja, daripada tidak dapat"
+   ],
+   "answer": "B",
+   "explain": "Pungutan di atas standar SKB 3 Menteri tanpa dasar aturan yang sah dapat dikategorikan pungutan liar. Yang aman:",
+   "steps": [
+    "Minta rincian tertulis & kuitansi",
+    "Tanyakan ke Kantor Pertanahan (BPN) setempat",
+    "Laporkan lewat lapor.go.id atau Ombudsman 137"
+   ],
+   "source": "Sumber: detikProperti (19/4/2026); Kementerian ATR/BPN via detikFinance (2022)"
+  },
+  {
+   "type": "closing",
+   "tag": "GILIRAN KAMU",
+   "title": "Tanah di rumahmu sudah bersertifikat?",
+   "hl": [
+    "BERSERTIFIKAT?"
+   ],
+   "options": [
+    "A Sudah sertifikat",
+    "B Masih surat camat / girik",
+    "C Belum tahu, mau tanya"
+   ],
+   "cta": "Jawab A, B, atau C + kelurahanmu. Pertanyaan terbanyak kami jawab di edisi berikutnya. Follow supaya tidak ketinggalan!"
+  }
+ ]
+}
