@@ -25,3 +25,9 @@ variables.input = {
 - Carousel foto TERBUKTI terbit otomatis (tes 14 Des 2026, status sent ±2 menit).
 - Buffer API tidak punya opsi autoAddMusic; carousel terbit tanpa pilihan musik otomatis dari kita.
 - Metricool tetap dipakai untuk analitik bila perlu; posting di Metricool yang sudah dipindah ke Buffer dijadikan DRAFT agar tidak dobel.
+
+## Musik (keputusan pemilik 14 Des 2026)
+Carousel foto lewat Buffer terbit TANPA musik (tidak ada autoAddMusic). Pemilik minta setiap posting ada musik, jadi
+SEMUA carousel diposting sebagai VIDEO SLIDESHOW: `python3 -I tools/slideshow.py <folder> <folder>/video.mp4 <chill|semangat|tenang>`,
+commit & push, lalu createPost dengan asset video (URL raw berbasis commit). Untuk slide rasa_mockup set "video": true di konten.json.
+Hapus posting antre di Buffer: `mutation { deletePost(input: {id: "<id>"}) { __typename } }`.
