@@ -21,6 +21,7 @@ konten.json:
     {"type": "closing", "title": "...", "hl": [...], "options": ["A ...", ...], "cta": "..."}
   ]
 }
+Tambahkan "video": true di konten.json bila slide akan dijadikan video (tools/slideshow.py) agar tulisan "geser »" tidak muncul.
 Setiap slide wajib memuat "SEGERA HADIR" & badge (otomatis). Cek preview.jpg dengan Read.
 """
 import json, math, os, random, sys
@@ -238,7 +239,7 @@ def main(cfg_path, out):
         d = ImageDraw.Draw(base); top(base, d, cfg.get("part", 1))
         rb = ribbon(d); base.alpha_composite(rb.rotate(1.6, resample=Image.BICUBIC), (0, H - 150))
         d = ImageDraw.Draw(base)
-        f = F(POPM, 26); s = f"{i}/{n}" + ("   geser »" if i < n else "")
+        f = F(POPM, 26); s = f"{i}/{n}" + ("   geser »" if i < n and not cfg.get("video") else "")
         d.text((W - M - d.textlength(s, font=f), 180), s, font=f, fill=SOFT)
         im = base.convert("RGB"); im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92); thumbs.append(im)
     cols = min(3, n); rows = math.ceil(n / cols); tw, th = 324, 576
