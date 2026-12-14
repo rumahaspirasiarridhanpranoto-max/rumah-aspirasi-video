@@ -5,6 +5,6 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | Part | Tanggal tayang | Judul | Fitur | Metricool ID |
 |---|---|---|---|---|
-| 1 | 2026-12-14 19:00 | Lapor, Lalu Tidak Ada Kabar? | Kenalan dengan RASA: kenapa dibuat, satu tempat menyampaikan & memantau, khusus warga Kota Binjai | 466920762 (uuid 7520034983445547433) |
+| 1 | 2026-12-14 19:00 | Lapor, Lalu Tidak Ada Kabar? | Kenalan dengan RASA: kenapa dibuat, satu tempat menyampaikan & memantau, khusus warga Kota Binjai | BUFFER 6b1f83c5cc218f1d97ec6497 (Metricool uuid 7520034983445547433 = draft) |
 
 Berikutnya: Part 2 — Lampu jalan mati (1 foto lampu + tiang dari agak jauh, alamat, titik lokasi → Dinas Perkim Kota Binjai, status bisa dipantau).
