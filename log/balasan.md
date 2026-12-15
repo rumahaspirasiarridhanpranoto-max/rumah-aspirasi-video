@@ -68,3 +68,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 14 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - STNK 7714165753234132231: 7718536833635189525 (berlaku di Samsat Jakarta? → PNBP & BBN bekas Rp0 nasional, cek teknis Samsat setempat), 7718714119947551494 (kredit, BPKB di leasing → balik nama setelah lunas, pajak tahunan tetap bisa)
 - Untuk review pemilik (bergantung kebijakan Samsat): 7718944797519545106 (mutasi keluar belum jadi sampai Januari, perlu KTP pemilik lama?). Keluhan: 7718490444749357825 (biaya mutasi mahal). Dilewati: 7718278618723484423 (bahasa daerah, ekspresi kesal), 7718080330405675828 ("AMRAN", jawaban polling).
+
+## 15 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- STNK 7714165753234132231: 7719037868706710324 (tambah biaya cabut berkas? → PNBP mutasi keluar Rp150rb motor/Rp250rb mobil PP 76/2020; balasan 7719297507368633106), 7719053628388016917 (ditawari 'nitip' saat urus → tolak, lapor SP4N-LAPOR/Ombudsman 137; balasan 7719295439496954642)
+- Untuk review pemilik: 7718962501866898197 (tidak punya kuitansi apa bisa; bergantung Samsat). Dilewati: 7719108467209880327 (jawaban 'B'), 7719216006291800852 (kata kasar).

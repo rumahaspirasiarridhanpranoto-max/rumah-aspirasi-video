@@ -1,0 +1,123 @@
+{
+ "seed": 2215,
+ "part": 2,
+ "video": true,
+ "assets": "carousel/2026-12-15-rasa-part-2/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Lampu jalan di gangmu mati?",
+   "hl": [
+    "MATI?"
+   ],
+   "sub": "RASA Part 2: lapor cukup dari HP. Khusus untuk warga Kota Binjai.",
+   "phone": "lampu1.png",
+   "crop": 28
+  },
+  {
+   "type": "steps",
+   "tag": "CUKUP SIAPKAN 3 HAL",
+   "title": "Sebelum lapor, siapkan ini",
+   "hl": [
+    "3",
+    "INI"
+   ],
+   "steps": [
+    [
+     "1 foto dari agak jauh",
+     "Lampu dan tiangnya terlihat dalam satu foto"
+    ],
+    [
+     "Alamat lengkap",
+     "Nama jalan, gang, dan patokan terdekat"
+    ],
+    [
+     "Titik lokasi",
+     "Bagikan lokasi dari HP saat berada di tempat"
+    ]
+   ],
+   "note": "Tidak sempat mengetik? Ada tombol rekam suara."
+  },
+  {
+   "type": "phone",
+   "tag": "CARA LAPOR",
+   "side": "right",
+   "phone": "lampu3.png",
+   "crop": 0,
+   "title": "Isi singkat, lalu kirim",
+   "hl": [
+    "KIRIM"
+   ],
+   "points": [
+    [
+     "Pilih jenisnya",
+     "Lampu mati, berkedip, tiang rusak/miring, atau belum ada lampu"
+    ],
+    [
+     "Ceritakan",
+     "Apa yang terjadi & sejak kapan"
+    ],
+    [
+     "Kirim laporan",
+     "Tersimpan di menu Laporan saya"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "text",
+   "tag": "LALU KE MANA?",
+   "icon": "pin",
+   "title": "Diteruskan ke Dinas Perkim Kota Binjai",
+   "hl": [
+    "PERKIM"
+   ],
+   "body": "Laporan lampu jalan diteruskan ke Dinas Perumahan dan Kawasan Permukiman (Perkim) Kota Binjai.",
+   "bullets": [
+    "Status laporan bisa kamu pantau dari HP",
+    "Perbaikan mengikuti jadwal & kewenangan dinas, jadi tidak selalu langsung selesai"
+   ],
+   "after": "Gratis. Laporkan bila ada yang meminta uang."
+  },
+  {
+   "type": "area",
+   "tag": "FOTO YANG MEMBANTU",
+   "title": "Foto yang bikin petugas cepat ketemu",
+   "hl": [
+    "CEPAT",
+    "KETEMU"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Diambil agak jauh: lampu + tiang terlihat"
+    ],
+    [
+     "✓",
+     "Ada patokan: rumah, toko, atau masjid terdekat"
+    ],
+    [
+     "✗",
+     "Close-up lampu saja, lokasinya tidak jelas"
+    ],
+    [
+     "✗",
+     "Foto gelap tanpa alamat"
+    ]
+   ]
+  },
+  {
+   "type": "closing",
+   "title": "Ada lampu jalan mati di dekatmu?",
+   "hl": [
+    "MATI"
+   ],
+   "options": [
+    "A Ada, sudah lama",
+    "B Ada, baru-baru ini",
+    "C Aman, semua menyala"
+   ],
+   "cta": "Tulis A/B/C + kelurahanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"
+  }
+ ]
+}

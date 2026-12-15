@@ -18,8 +18,11 @@ konten.json:
     {"type": "phone", "tag": "...", "title": "...", "hl": [...], "phone": "lapor.png", "side": "right|left",
        "points": [["judul", "isi"], ...], "caption": "..."},
     {"type": "area", "tag": "...", "title": "...", "hl": [...], "rows": [["✓", "teks"], ["✗", "teks"]], "note": "..."},
-    {"type": "closing", "title": "...", "hl": [...], "options": ["A ...", ...], "cta": "..."}
+    {"type": "closing", "title": "...", "hl": [...], "options": ["A ...", ...], "cta": "..."},
+    {"type": "steps", "tag": "...", "title": "...", "hl": [...], "steps": [["judul", "keterangan"], ...], "note": "..."}
   ]
+  hook/phone boleh "crop": N (px skala 390) untuk memotong atas tangkapan layar (default 70 = pita MODE DEMO + status bar;
+  pakai 28 untuk layar yang judulnya tepat di bawah pita, 0 untuk layar hasil scroll tanpa pita).
 }
 Tambahkan "video": true di konten.json bila slide akan dijadikan video (tools/slideshow.py) agar tulisan "geser »" tidak muncul.
 Setiap slide wajib memuat "SEGERA HADIR" & badge (otomatis). Cek preview.jpg dengan Read.
@@ -164,7 +167,7 @@ def icon(d, kind, cx, cy, r=90):
 def s_hook(base, d, sl, a, rnd):
     y = headline(d, M, 320, sl["title"], sl.get("hl"), W - 2 * M, 150, 90, 3)
     para(d, M, y + 30, sl.get("sub", ""), 40, SOFT, 430, 500)
-    phone(base, os.path.join(a, sl["phone"]), W - 300, y + 560, 1000, -7)
+    phone(base, os.path.join(a, sl["phone"]), W - 300, y + 560, 1000, -7, sl.get("crop", 70))
 
 
 def s_text(base, d, sl, a, rnd):
@@ -186,7 +189,7 @@ def s_phone(base, d, sl, a, rnd):
     y = tag(d, M, 300, sl.get("tag", ""))
     y = headline(d, M, y + 40, sl["title"], sl.get("hl"), W - 2 * M, 104, 66, 3)
     px = W - 250 if right else 250
-    phone(base, os.path.join(a, sl["phone"]), px, y + 500, 900, 4 if right else -4)
+    phone(base, os.path.join(a, sl["phone"]), px, y + 500, 900, 4 if right else -4, sl.get("crop", 70))
     d = ImageDraw.Draw(base)
     tx = M if right else 520; tw = 470
     yy = y + 60
@@ -226,7 +229,28 @@ def s_closing(base, d, sl, a, rnd):
     para(d, M, y + 40, sl.get("cta", ""), 48, YEL, wght=700)
 
 
-KIND = {"hook": s_hook, "text": s_text, "phone": s_phone, "area": s_area, "closing": s_closing}
+def s_steps(base, d, sl, a, rnd):
+    """Kartu langkah bernomor besar (Part 2, 15 Des 2026): nomor Anton kuning di kiri, judul + keterangan."""
+    y = tag(d, M, 300, sl.get("tag", ""))
+    y = headline(d, M, y + 50, sl["title"], sl.get("hl"), W - 2 * M, 120, 70, 3) + 40
+    for k, (t, b) in enumerate(sl.get("steps", []), 1):
+        ft = F(DM, 48, 800); fb = F(DM, 38, 500)
+        lt = wrap(d, t, ft, W - 2 * M - 230); lb = wrap(d, b, fb, W - 2 * M - 230)
+        h = max(200, len(lt) * 60 + len(lb) * 50 + 70)
+        d.rounded_rectangle((M, y, W - M, y + h), 34, fill=(30, 46, 104), outline=LB, width=3)
+        d.rounded_rectangle((M, y, M + 170, y + h), 34, fill=YEL)
+        d.rectangle((M + 120, y, M + 170, y + h), fill=YEL)
+        fn = F(ANTON, 130); n = str(k)
+        d.text((M + 85 - d.textlength(n, font=fn) / 2, y + h / 2 - 92), n, font=fn, fill=NAVY)
+        yy = y + 34
+        for l in lt: d.text((M + 205, yy), l, font=ft, fill=WHITE); yy += 60
+        yy += 6
+        for l in lb: d.text((M + 205, yy), l, font=fb, fill=SOFT); yy += 50
+        y += h + 30
+    if sl.get("note"): para(d, M, y + 20, sl["note"], 40, YEL, wght=700)
+
+
+KIND = {"hook": s_hook, "text": s_text, "phone": s_phone, "area": s_area, "closing": s_closing, "steps": s_steps}
 
 
 def main(cfg_path, out):
