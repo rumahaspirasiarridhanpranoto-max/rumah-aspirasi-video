@@ -72,3 +72,6 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 15 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - STNK 7714165753234132231: 7719037868706710324 (tambah biaya cabut berkas? → PNBP mutasi keluar Rp150rb motor/Rp250rb mobil PP 76/2020; balasan 7719297507368633106), 7719053628388016917 (ditawari 'nitip' saat urus → tolak, lapor SP4N-LAPOR/Ombudsman 137; balasan 7719295439496954642)
 - Untuk review pemilik: 7718962501866898197 (tidak punya kuitansi apa bisa; bergantung Samsat). Dilewati: 7719108467209880327 (jawaban 'B'), 7719216006291800852 (kata kasar).
+
+## 16 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- Tidak ada balasan: komentar baru hanya 2 di video STNK 7714165753234132231 — 7719372792361812744 (keluhan mutasi harus cabut berkas di Samsat asal, menunggu ±2 minggu; bahan Suara Warga, di luar kewenangan DPRD Kota Binjai) dibiarkan untuk review pemilik; 7719216006291800852 dilewati (kata kasar).
