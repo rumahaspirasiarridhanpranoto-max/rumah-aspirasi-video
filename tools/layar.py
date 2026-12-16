@@ -22,6 +22,8 @@ konten.json:
 }
 Jenis pesan chat: text (txt), file (name, size), link (url, txt). "ok": true pada chat = pengirim
 terverifikasi (centang) untuk contoh pesan resmi. Area aman TikTok: konten utama y 150-1560.
+Opsional: "glow": [r, g, b] mengganti warna cahaya latar utama (default merah tua) agar tiap edisi tidak monoton.
+Untuk VIDEO slideshow: jangan menulis "geser" di teks (mis. foot kuis: "jawabannya muncul sebentar lagi").
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -72,7 +74,9 @@ def hl_block(d, x, y, li, f, hl, col=WHITE, hc=RED, lh=1.08, center=True):
         y += int(f.size * lh)
     return y
 
-def bg(rnd, glow=RED2):
+GLOW = RED2  # bisa diganti lewat konten.json "glow": [r, g, b] (variasi warna antar-edisi)
+def bg(rnd, glow=None):
+    glow = tuple(glow or GLOW)
     im = Image.new("RGB", (W, H), BG)
     g = Image.new("RGB", (W, H), BG); gd = ImageDraw.Draw(g)
     cx = rnd.randint(200, 880)
@@ -282,7 +286,9 @@ def s_closing(sl, c, rnd, i, n):
 TYPES = {"cover": s_cover, "scam": s_scam, "quiz": s_quiz, "checklist": s_checklist, "steps": s_steps, "closing": s_closing}
 
 def main(cp, out):
+    global GLOW
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
+    if c.get("glow"): GLOW = tuple(c["glow"])
     n = len(c["slides"]); ims = []
     for i, s in enumerate(c["slides"], 1):
         im = TYPES[s["type"]](s, c, rnd, i, n).convert("RGB"); im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92); ims.append(im)

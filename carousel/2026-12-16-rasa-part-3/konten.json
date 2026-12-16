@@ -1,0 +1,125 @@
+{
+ "seed": 3316,
+ "part": 3,
+ "video": true,
+ "assets": "carousel/2026-12-16-rasa-part-3/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Urus KTP & KK, bingung mulai dari mana?",
+   "hl": [
+    "BINGUNG"
+   ],
+   "sub": "RASA Part 3: bantuan urus dokumen Dukcapil. Khusus untuk warga Kota Binjai.",
+   "phone": "home_duk.png",
+   "crop": 0
+  },
+  {
+   "type": "steps",
+   "tag": "YANG BISA DIBANTU",
+   "title": "6 urusan dokumen, satu tempat",
+   "hl": [
+    "6"
+   ],
+   "steps": [
+    [
+     "KTP-el & Kartu Keluarga",
+     "Baru, hilang, rusak, tambah anggota, pisah KK"
+    ],
+    [
+     "Akta kelahiran & kematian",
+     "Pencatatan kelahiran dan kematian"
+    ],
+    [
+     "Pindah & domisili",
+     "Surat pindah dan keterangan domisili"
+    ]
+   ],
+   "note": "Tiap jenis menampilkan daftar berkas yang perlu difoto."
+  },
+  {
+   "type": "phone",
+   "tag": "CARA KERJANYA",
+   "side": "right",
+   "phone": "ktp.png",
+   "crop": 28,
+   "title": "Ajukan dari HP, tim membantu",
+   "hl": [
+    "HP"
+   ],
+   "points": [
+    [
+     "Pilih jenisnya",
+     "Mis. KTP-el hilang atau KK tambah anggota"
+    ],
+    [
+     "Ceritakan alasanmu",
+     "Lansia, sakit, bekerja, atau jauh dari kantor"
+    ],
+    [
+     "Foto berkas asli",
+     "Jelas dan tidak terpotong"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "phone",
+   "tag": "PENTING DIKETAHUI",
+   "side": "left",
+   "phone": "kk_ubah.png",
+   "crop": 28,
+   "title": "Ubah data? Tetap datang langsung",
+   "hl": [
+    "LANGSUNG"
+   ],
+   "points": [
+    [
+     "Wajib ke Disdukcapil",
+     "Ubah nama, tanggal lahir, alamat, atau status"
+    ],
+    [
+     "RASA hanya membantu",
+     "Menyiapkan berkas dan mendampingi"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "area",
+   "tag": "JUJUR SAJA",
+   "title": "Membantu, bukan menggantikan",
+   "hl": [
+    "MEMBANTU,"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Membantu mengurus lewat jalur resmi"
+    ],
+    [
+     "✗",
+     "Tidak mengubah nama, data, atau foto"
+    ],
+    [
+     "✗",
+     "Bukan pengganti kantor Disdukcapil"
+    ]
+   ],
+   "note": "Bisa datang sendiri ke Disdukcapil? Itu tetap pilihan terbaik."
+  },
+  {
+   "type": "closing",
+   "title": "Dokumen apa yang paling bikin pusing?",
+   "hl": [
+    "PUSING?"
+   ],
+   "options": [
+    "A KTP-el",
+    "B Kartu Keluarga",
+    "C Akta lahir / kematian"
+   ],
+   "cta": "Tulis A/B/C + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"
+  }
+ ]
+}

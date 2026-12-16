@@ -1,2 +1,3 @@
 - 2026-11-25-rapbd-perkim → carousel 2026-11-26-rapbd-2027 (tayang 2026-11-26 18:00)
 - 2026-11-27-reses-dapil1 → carousel 2026-11-28-reses-dapil1 (tayang 2026-11-28 10:00; 09.jpg tidak dipakai karena ada anak)
+- 2026-12-15-dialog-kebangsaan → reel giat narasumber (tayang 2026-12-15 21:21 via Buffer, dicatat 16 Des)
