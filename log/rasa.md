@@ -11,4 +11,6 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 3 | 2026-12-16 19:00 | Urus KTP & KK, Bingung Mulai dari Mana? | Bantuan dokumen Dukcapil (KTP-el, KK, akta lahir/kematian, pindah, domisili): pilih jenis, alasan, foto berkas asli; ubah data wajib datang langsung; RASA tidak mengubah data | BUFFER 6b21e054356d5179d41eb906 (VIDEO 'semangat', 23 dtk) |
 
-Berikutnya: Part 4 — Ambulans gratis (dipesan lewat aplikasi; dibiayai Rumah Aspirasi, bukan dana pemerintah; batas jarak setara RSUD Djoelham Binjai ke RSUP H. Adam Malik Medan; bukan untuk jenazah).
+| 4 | 2026-12-17 19:00 | Keluarga Sakit, Tak Ada Kendaraan? | Ambulans gratis: dipesan dari HP (untuk siapa, kondisi, titik jemput, RS tujuan), dibiayai Rumah Aspirasi bukan dana pemerintah, batas jarak setara RSUD Djoelham–RSUP H. Adam Malik, bukan untuk jenazah, darurat tetap 119/112 | BUFFER 6b233397b6be098f5945ca00 (VIDEO 'semangat', 25 dtk; layar demo: fitur ambulans diaktifkan sementara di mode demo untuk screenshot) |
+
+Berikutnya: Part 5 — Lapor masalah pelayanan publik di Kota Binjai (tidak dilayani/dimintai biaya; ditampung lalu diteruskan ke pihak berwenang; bahasa netral).

@@ -75,3 +75,6 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 
 ## 16 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - Tidak ada balasan: komentar baru hanya 2 di video STNK 7714165753234132231 — 7719372792361812744 (keluhan mutasi harus cabut berkas di Samsat asal, menunggu ±2 minggu; bahan Suara Warga, di luar kewenangan DPRD Kota Binjai) dibiarkan untuk review pemilik; 7719216006291800852 dilewati (kata kasar).
+
+## 17 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- Tidak ada balasan: tidak ada komentar baru sejak 16 Des (Windsor). Pertanyaan lama untuk review pemilik tetap.
