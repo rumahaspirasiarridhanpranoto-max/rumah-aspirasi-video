@@ -1,0 +1,114 @@
+{
+ "seed": 1217,
+ "label": "CEK FAKTA",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Cek fakta · viral pekan ini",
+   "title": "Video Pejabat Bagi-bagi Bantuan? Cek Dulu",
+   "sub": "Wajahnya dikenal, suaranya mirip, janjinya uang. Kita periksa dua video yang sedang beredar.",
+   "verdict": "ASLI",
+   "pill": "Tonton sampai akhir: cara ceknya"
+  },
+  {
+   "type": "case",
+   "kicker": "Klaim #1",
+   "claim": "Ada bantuan Natal dari Kemenag untuk umat Kristen & Katolik. Ayo daftar sekarang sebelum penuh!",
+   "meta": "Beredar di Facebook, 2 Desember 2026",
+   "verdict": "HOAKS",
+   "facts": [
+    "Bimas Kristen Kemenag menyatakan suratnya palsu dan merupakan modus penipuan.",
+    "Kemenag tidak pernah memungut biaya pendaftaran untuk program bantuan.",
+    "Video 'pendeta' yang dipakai terdeteksi buatan AI."
+   ],
+   "source": "Liputan6 Cek Fakta 10/12/2026; Instagram resmi @kemenagbimaskristen"
+  },
+  {
+   "type": "case",
+   "kicker": "Klaim #2",
+   "claim": "Menteri umumkan dana hibah untuk warga usia 50 tahun ke atas. Daftar hari ini, cair hari ini!",
+   "meta": "Beredar di Facebook, 9 Desember 2026",
+   "verdict": "HOAKS",
+   "facts": [
+    "Pola lama yang muncul lagi: video asli seorang menteri diubah suaranya dengan AI, lalu diberi nomor WA pendaftaran.",
+    "Kemenkeu sudah menegaskan video dana hibah semacam ini bohong dan meminta warga waspada."
+   ],
+   "source": "Liputan6 Cek Fakta 14/12/2026; Tirto 26/6/2026 & PPID Kemenkeu"
+  },
+  {
+   "type": "list",
+   "kicker": "Pola yang sama",
+   "title": "4 tanda video bantuan palsu",
+   "items": [
+    [
+     "Wajah tokoh terkenal",
+     "Dipakai supaya langsung dipercaya."
+    ],
+    [
+     "Janji uang atau hadiah",
+     "Nominal besar, syarat sangat mudah."
+    ],
+    [
+     "Dibuat terburu-buru",
+     "'Kuota terbatas', 'cair hari ini', 'daftar sebelum penuh'."
+    ],
+    [
+     "Minta nomor WA, data, atau biaya",
+     "Biaya admin, foto KTP, kode OTP. Di sinilah jebakannya."
+    ]
+   ],
+   "source": "Rangkuman pola dari Liputan6 & Tirto Cek Fakta"
+  },
+  {
+   "type": "list",
+   "kicker": "Kenapa sulit dibedakan",
+   "title": "AI bisa tiru wajah & suara",
+   "items": [
+    [
+     "Kata Komdigi",
+     "Video buatan AI makin sulit dibedakan dari yang asli."
+    ],
+    [
+     "Perhatikan ini",
+     "Gerak bibir tidak pas, suara datar, akun pengunggah bukan akun resmi."
+    ],
+    [
+     "Tapi jangan andalkan mata",
+     "Yang paling aman: cek ke sumber resmi."
+    ]
+   ],
+   "source": "Katadata 30/7/2026 (Wamenkomdigi); Antara 14/4/2025"
+  },
+  {
+   "type": "list",
+   "kicker": "Sebelum percaya",
+   "title": "Cek 3 langkah ini",
+   "items": [
+    [
+     "Buka akun/situs resmi instansinya",
+     "Bantuan resmi diumumkan di kanal resmi, bukan lewat DM atau nomor WA pribadi."
+    ],
+    [
+     "Ketik: nama program + 'hoaks'",
+     "Biasanya sudah ada artikel cek fakta."
+    ],
+    [
+     "Jangan kirim uang, KTP, atau kode OTP",
+     "Kalau sudah terlanjur transfer: hubungi bank & lapor ke iasc.ojk.go.id."
+    ]
+   ],
+   "source": "Bimas Kristen Kemenag via Liputan6; PPID Kemenkeu via Tirto; OJK"
+  },
+  {
+   "type": "closing",
+   "title": "Pernah dapat video begini di grup keluarga?",
+   "question": "Komentar: video bantuan apa yang pernah kamu terima?",
+   "options": [
+    "A · Bantuan / dana hibah",
+    "B · Hadiah / undian",
+    "C · Belum pernah"
+   ],
+   "cta": "Kirim ke grup keluarga & follow untuk cek fakta setiap pekan."
+  }
+ ]
+}

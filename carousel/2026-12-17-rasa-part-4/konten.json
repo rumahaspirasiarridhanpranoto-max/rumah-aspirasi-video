@@ -1,0 +1,21 @@
+{
+ "seed": 4417, "part": 4, "video": true, "assets": "carousel/2026-12-17-rasa-part-4/assets",
+ "slides": [
+  {"type": "hook", "title": "Keluarga sakit, tak ada kendaraan?", "hl": ["SAKIT,"], "sub": "RASA Part 4: ambulans gratis untuk warga Kota Binjai, dipesan dari HP.", "phone": "home.png"},
+  {"type": "phone", "tag": "CARA KERJANYA", "side": "right", "phone": "form2.png", "crop": 0, "title": "Pesan dari HP, tim menghubungi", "hl": ["HP,"],
+   "points": [["Untuk siapa & kondisinya", "Diri sendiri, keluarga, atau tetangga"], ["Alamat & titik jemput", "Supaya sopir cepat menemukan rumah"], ["Pilih rumah sakit tujuan", "Lalu kirim permintaan"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "steps", "tag": "SIAPA YANG MEMBIAYAI?", "title": "Gratis, dari Rumah Aspirasi", "hl": ["GRATIS,"],
+   "steps": [["Dibiayai Rumah Aspirasi", "Bukan dari dana pemerintah"], ["Gratis untuk warga Kota Binjai", "Tanpa biaya antar-jemput pasien"], ["Darurat yang mengancam nyawa?", "Tetap hubungi juga 119 atau 112"]],
+   "note": "Layanan ini sedang diuji coba, dibuka bertahap."},
+  {"type": "phone", "tag": "SEBERAPA JAUH?", "side": "left", "phone": "amb.png", "crop": 28, "title": "Ada batas jarak", "hl": ["BATAS"],
+   "points": [["Terjauh setara", "RSUD Djoelham Binjai ke RSUP H. Adam Malik Medan"], ["Lebih jauh dari itu", "Ditinjau dulu oleh tim"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "JUJUR SAJA", "title": "Yang perlu kamu tahu", "hl": ["TAHU"],
+   "rows": [["✓", "Antar pasien ke rumah sakit"], ["✗", "Bukan untuk mengantar jenazah"], ["✓", "Hanya untuk warga Kota Binjai"]],
+   "note": "Untuk jenazah, hubungi kelurahan atau kecamatan."},
+  {"type": "closing", "title": "Fitur mana yang paling kamu tunggu?", "hl": ["TUNGGU?"],
+   "options": ["A Ambulans gratis", "B Lapor lampu jalan", "C Bantuan urus KTP & KK"],
+   "cta": "Tulis A/B/C + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"}
+ ]
+}
