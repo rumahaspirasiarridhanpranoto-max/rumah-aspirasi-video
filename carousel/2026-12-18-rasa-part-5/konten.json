@@ -1,0 +1,21 @@
+{
+ "seed": 5518, "part": 5, "video": true, "assets": "carousel/2026-12-18-rasa-part-5/assets",
+ "slides": [
+  {"type": "hook", "title": "Dipersulit saat urus layanan?", "hl": ["DIPERSULIT"], "sub": "RASA Part 5: lapor masalah pelayanan publik yang kamu alami sendiri di Kota Binjai.", "phone": "form1.png", "crop": 28},
+  {"type": "phone", "tag": "YANG BISA DILAPORKAN", "side": "right", "phone": "form1.png", "crop": 28, "title": "Pilih jenis masalahnya", "hl": ["JENIS"],
+   "points": [["Diminta biaya / pungli", "Padahal layanannya gratis"], ["Dipersulit", "Bolak-balik tanpa kejelasan"], ["Tidak dilayani", "Datang, tapi ditolak"], ["Sangat lambat", "Menunggu tanpa kabar"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "CERITAKAN SAJA", "side": "left", "phone": "form2.png", "crop": 0, "title": "Tulis atau rekam suara", "hl": ["SUARA"],
+   "points": [["Instansi / kantor & ceritanya", "Apa yang terjadi, sejak kapan"], ["Malas mengetik?", "Rekam suara, maksimal 2 menit"], ["Foto bukti", "Boleh, tapi tidak wajib"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "steps", "tag": "SETELAH DIKIRIM", "title": "Identitasmu bisa dirahasiakan", "hl": ["DIRAHASIAKAN"],
+   "steps": [["Centang 'rahasiakan identitas'", "Namamu tidak dibuka ke instansi yang dilaporkan"], ["Ditampung tim Rumah Aspirasi", "Lalu diteruskan ke pihak yang berwenang"], ["Status bisa dipantau", "Lewat menu Laporan saya"]],
+   "note": "Ceritakan apa adanya: apa yang terjadi, kapan, dan di kantor mana."},
+  {"type": "area", "tag": "JUJUR SAJA", "title": "Yang perlu kamu tahu", "hl": ["TAHU"],
+   "rows": [["✓", "Masalah yang kamu alami sendiri"], ["✓", "Layanan publik di Kota Binjai"], ["✗", "Bukan tempat menuduh tanpa cerita jelas"]],
+   "note": "Tidak semua masalah langsung selesai. Laporan diteruskan sesuai kewenangan."},
+  {"type": "closing", "title": "Pernah mengalami yang mana?", "hl": ["MANA?"],
+   "options": ["A Dipersulit", "B Tidak dilayani", "C Menunggu sangat lama"],
+   "cta": "Tulis A/B/C + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"}
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "style": "berita",
+ "seed": 1218,
+ "video": true,
+ "label": "DUNIA KE DAPUR #3",
+ "ticker": "BI-Rate naik jadi 6,25% (RDG 15–16 Des 2026) · cek jenis bunga di perjanjian kreditmu sebelum panik",
+ "slides": [
+  {"type": "cover", "tag": "DOMPET WARGA", "big": "6,25%",
+   "biglabel": "BI-Rate baru, naik lagi 16 Desember 2026",
+   "title": "Bunga naik lagi. Cicilanmu ikut naik?",
+   "sub": "Tenang dulu. Ini yang berubah, dan yang tidak, untuk dompet keluarga."},
+  {"type": "number", "tag": "YANG TERJADI", "big": "+0,25%",
+   "label": "Kenaikan kedua berturut-turut",
+   "body": "Rapat Dewan Gubernur BI 15–16 Desember menaikkan BI-Rate dari 6% menjadi 6,25%, setelah naik juga di November. Alasannya: menjaga rupiah tetap stabil dan inflasi 2027 tetap di sasaran 2,5 ± 1%.",
+   "source": "Sumber: Antara, Media Indonesia, Bisnis.com (16/12/2026)"},
+  {"type": "steps", "tag": "PAHAMI DULU", "title": "BI-Rate bukan tagihanmu",
+   "steps": [
+    ["Suku bunga acuan", "Patokan BI untuk perbankan, bukan angka yang langsung ditagih ke warga."],
+    ["Bank yang menghitung", "Tiap bank menetapkan bunga kreditnya sendiri, dan tidak selalu berubah seketika."],
+    ["Kontrak jadi pegangan", "Cicilanmu ditentukan jenis bunga di perjanjian kredit yang kamu tanda tangani."]
+   ]},
+  {"type": "versus", "tag": "CEK PERJANJIANMU", "title": "Bunga tetap atau mengambang?",
+   "cards": [
+    ["BUNGA TETAP (FIXED)", "Cicilan tidak berubah selama masa bunga tetap yang tertulis di kontrak, walau BI-Rate naik.", "good"],
+    ["BUNGA MENGAMBANG", "Bisa disesuaikan bank mengikuti kondisi pasar. Baca pemberitahuan bank dan tanyakan rinciannya.", "bad"]
+   ]},
+  {"type": "steps", "tag": "MAU AMBIL KREDIT BARU?", "title": "Sebelum tanda tangan, tanyakan 3 hal",
+   "steps": [
+    ["Jenis bunganya apa?", "Tetap berapa tahun, lalu mengambang mulai kapan."],
+    ["Total yang dibayar?", "Minta simulasi cicilan sampai lunas, bukan cuma cicilan bulan pertama."],
+    ["Masih ada sisa untuk dapur?", "Hitung cicilan bersama belanja rutin keluarga, bukan sisa gaji saja."]
+   ],
+   "source": "Ekonom: bank bisa lebih selektif menyalurkan kredit (Liputan6, 17/12/2026)"},
+  {"type": "versus", "tag": "SISI LAIN", "title": "Untuk yang menabung & yang butuh dana",
+   "cards": [
+    ["PENABUNG", "Bunga deposito bisa ikut naik bila bank bersaing menarik dana. Pilih bank yang dijamin LPS.", "good"],
+    ["WASPADA", "Jelang Nataru, tawaran pinjaman cepat lewat WA/SMS marak. Cek izinnya di OJK (Kontak 157) sebelum klik.", "bad"]
+   ],
+   "source": "Sumber: Liputan6 (17/12/2026), LPS, OJK"},
+  {"type": "closing", "label": "SUARA WARGA",
+   "title": "Cicilan di rumahmu jenis apa?",
+   "items": ["A  Bunga tetap", "B  Bunga mengambang", "C  Belum tahu, mau cek dulu"],
+   "cta": "Tulis A/B/C di komentar · Follow untuk Dunia ke Dapur Jumat depan"}
+ ]
+}

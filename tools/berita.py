@@ -18,6 +18,9 @@ konten.json:
   ]
 }
 Area aman TikTok: konten utama y 150-1560.
+Tambahan 18 Des 2026: "video": true di konten.json (pita bawah TONTON, bukan GESER) dan tipe slide
+  {"type": "versus", "tag": "...", "title": "...", "cards": [["BUNGA TETAP", "isi", "good"], ["BUNGA MENGAMBANG", "isi", "bad"]], "source": "..."}
+  (2-3 kartu bertumpuk; tone good=hijau, bad=merah, info=biru).
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -32,6 +35,8 @@ ANTON = _find("Anton-Regular.ttf"); FB = _find("FiraSans-Bold.ttf"); FR = _find(
 FK = _find("FiraSans-Black.ttf"); FM = _find("FiraSans-Medium.ttf"); POP = GF + "Poppins-Bold.ttf"
 NAVY, DEEP, BLUE, LB, YEL, WHITE = (10, 20, 56), (5, 10, 30), (52, 78, 184), (83, 166, 245), (245, 238, 27), (255, 255, 255)
 RED, RED2, GREEN, MUTED = (214, 30, 48), (150, 14, 30), (46, 190, 120), (160, 178, 220)
+
+VIDEO = False  # konten.json "video": true -> pita bawah "TONTON ›" (bukan "GESER"), untuk video slideshow
 
 def F(p, s): return ImageFont.truetype(p, s)
 def wrap(d, t, f, mw):
@@ -90,7 +95,7 @@ def tagchip(d, tag, y):
 def ticker(d, text, i, n):
     y = 1585
     d.rectangle((0, y, W, y + 64), fill=RED2); d.rectangle((0, y, 230, y + 64), fill=YEL)
-    f = F(FK, 32); d.text((22, y + 13), "GESER  ›" if i < n else "SELESAI", font=f, fill=DEEP)
+    f = F(FK, 32); d.text((22, y + 13), ("TONTON ›" if VIDEO else "GESER  ›") if i < n else "SELESAI", font=f, fill=DEEP)
     f = F(FM, 30); s = text
     while d.textlength(s, font=f) > W - 270: s = s[:-2]
     d.text((250, y + 15), s, font=f, fill=WHITE)
@@ -177,6 +182,22 @@ def s_rule(sl, c, rnd, i, n):
         fx, lx = fit(d, txt, FM, 48, 920, 240, 1.26); y = block(d, 70, y, lx, fx, WHITE, 1.26) + 30
     src(d, sl.get("source")); ticker(d, c["ticker"], i, n); return im
 
+def s_versus(sl, c, rnd, i, n):
+    """Dua kartu berdampingan (atas-bawah): sl["cards"] = [[judul, isi, "good|bad|info"], ...] (2-3 kartu)."""
+    im = studio(rnd); d = ImageDraw.Draw(im); badge(d); label_bar(d, c["label"], i, n)
+    y = tagchip(d, sl.get("tag", ""), 290)
+    ft, lt = fit(d, sl["title"], FK, 70, 940, 200, 1.12); y = block(d, 70, y, lt, ft, WHITE, 1.12) + 40
+    k = len(sl["cards"]); room = (1460 - y) // k - 30
+    cols = {"good": GREEN, "bad": RED, "info": BLUE}
+    for t, b, tone in sl["cards"]:
+        col = cols.get(tone, BLUE)
+        d.rounded_rectangle((60, y, W - 60, y + room), radius=22, fill=(16, 28, 74), outline=col, width=5)
+        fl = F(FK, 46); w = d.textlength(t, font=fl)
+        d.rounded_rectangle((60, y, 60 + w + 60, y + 78), radius=22, fill=col); d.text((90, y + 12), t, font=fl, fill=WHITE)
+        fb, lb = fit(d, b, FM, 48, 880, room - 120, 1.28); block(d, 100, y + 104, lb, fb, WHITE, 1.28)
+        y += room + 30
+    src(d, sl.get("source")); ticker(d, c["ticker"], i, n); return im
+
 def s_closing(sl, c, rnd, i, n):
     im = studio(rnd); d = ImageDraw.Draw(im); badge(d); label_bar(d, sl.get("label", "SUARA WARGA"), i, n)
     y = lower_third(d, 300, sl["title"], 420) + 60
@@ -210,10 +231,12 @@ def s_poll(sl, c, rnd, i, n):
     fd, ld = fit(d, sl.get("note", ""), FM, 30, 940, 1570 - y, 1.25); block(d, 70, y, ld, fd, WHITE, 1.25)
     ticker(d, c["ticker"], i, n); return im
 
-TYPES = {"cover": s_cover, "number": s_number, "bars": s_bars, "steps": s_steps, "rule": s_rule, "closing": s_closing, "poll": s_poll}
+TYPES = {"versus": s_versus, "cover": s_cover, "number": s_number, "bars": s_bars, "steps": s_steps, "rule": s_rule, "closing": s_closing, "poll": s_poll}
 
 def main(cp, out):
+    global VIDEO
     c = json.load(open(cp)); rnd = random.Random(c.get("seed", 1)); os.makedirs(out, exist_ok=True)
+    VIDEO = bool(c.get("video"))
     n = len(c["slides"]); ims = []
     for i, s in enumerate(c["slides"], 1):
         im = TYPES[s["type"]](s, c, rnd, i, n); im.save(os.path.join(out, f"slide_{i}.jpg"), quality=92); ims.append(im)
