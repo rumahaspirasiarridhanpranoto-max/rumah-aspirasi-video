@@ -1,0 +1,141 @@
+{
+ "seed": 6191,
+ "part": 6,
+ "video": true,
+ "assets": "carousel/2026-12-19-rasa-part-6/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Parit mampet, sampah menumpuk?",
+   "hl": [
+    "MAMPET,",
+    "MENUMPUK?"
+   ],
+   "sub": "RASA Part 6: lapor masalah lingkungan, bansos & BPJS untuk warga Kota Binjai.",
+   "phone": "lingkungan1.png",
+   "crop": 28
+  },
+  {
+   "type": "phone",
+   "tag": "JALAN & LINGKUNGAN",
+   "side": "left",
+   "phone": "lingkungan1.png",
+   "crop": 28,
+   "title": "Pilih masalahnya",
+   "hl": [
+    "MASALAHNYA"
+   ],
+   "points": [
+    [
+     "Jalan gang rusak",
+     "Atau lingkungan rusak"
+    ],
+    [
+     "Drainase / parit",
+     "Mampet, meluap"
+    ],
+    [
+     "Sampah & TPS liar",
+     "Tidak diangkut, mencemari"
+    ],
+    [
+     "Foto kondisi wajib",
+     "Maksimal 3 foto"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "steps",
+   "tag": "KE MANA LAPORANMU?",
+   "title": "Diteruskan ke dinas yang tepat",
+   "hl": [
+    "DINAS"
+   ],
+   "steps": [
+    [
+     "Sampah & TPS liar",
+     "Dinas Lingkungan Hidup (DLH)"
+    ],
+    [
+     "Drainase & jalan gang",
+     "Dinas Perkim Kota Binjai"
+    ],
+    [
+     "Jalan besar & saluran utama",
+     "Dinas PUPR"
+    ],
+    [
+     "Bansos & BPJS",
+     "Dinas Sosial"
+    ]
+   ]
+  },
+  {
+   "type": "phone",
+   "tag": "BANSOS & BPJS",
+   "side": "right",
+   "phone": "bansos1.png",
+   "crop": 28,
+   "title": "Bantuan berhenti?",
+   "hl": [
+    "BERHENTI?"
+   ],
+   "points": [
+    [
+     "Bantuan berhenti",
+     "Dulu dapat, sekarang tidak"
+    ],
+    [
+     "Belum terdaftar",
+     "Padahal merasa layak"
+    ],
+    [
+     "BPJS PBI nonaktif",
+     "Kartu tiba-tiba tidak aktif"
+    ],
+    [
+     "Foto kartu/surat",
+     "Opsional"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "area",
+   "tag": "JUJUR SAJA",
+   "title": "Yang perlu kamu tahu",
+   "hl": [
+    "TAHU"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Masalah di lingkungan Kota Binjai"
+    ],
+    [
+     "✓",
+     "Status laporan bisa dipantau"
+    ],
+    [
+     "✗",
+     "RASA tidak menentukan penerima bansos"
+    ]
+   ],
+   "note": "Keputusan tetap di dinas berwenang. Tidak semua masalah langsung selesai."
+  },
+  {
+   "type": "closing",
+   "title": "Di lingkunganmu, masalah apa?",
+   "hl": [
+    "APA?"
+   ],
+   "options": [
+    "A Sampah tak diangkut",
+    "B Parit mampet",
+    "C Bansos / BPJS"
+   ],
+   "cta": "Tulis A/B/C + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"
+  }
+ ]
+}
