@@ -85,3 +85,6 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 19 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - 7720156946049073921 (@marjukiaris, video balik nama 7714165753234132231): kuitansi beli dari showroom & meterai → isi nota, meterai bukan syarat sah tapi bea meterai >Rp5 jt (UU 10/2020), minta kuitansi pemilik lama. Balasan 7720803289855607553.
 - 7720113797784732437 (@welly.davin, video yang sama): biaya balik nama + ganti plat Tangerang Kota → BBNKB bekas Rp0 (UU 1/2022), PNBP PP 76/2020 motor/mobil, plus PKB & SWDKLLJ, cek Samsat Kota Tangerang. Balasan 7720799284434092820.
+
+## 20 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- Tidak ada balasan: Windsor tidak mencatat komentar baru sejak 19 Des (semua komentar 17 Des sudah dibalas). Pertanyaan lama untuk review pemilik tetap.

@@ -16,5 +16,8 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 6 | 2026-12-19 19:00 | Parit Mampet, Sampah Menumpuk? | Lapor jalan & lingkungan (gang rusak, drainase, sampah/TPS liar; foto kondisi wajib maks 3) + bansos & BPJS (bantuan berhenti, belum terdaftar, PBI nonaktif); tujuan DLH/Perkim/PUPR/Dinsos; RASA tidak menentukan penerima bansos | BUFFER 6b25d4fd0f5247b3d5a1cc38 (VIDEO 'semangat', 24 dtk) |
 
-Berikutnya: Part 7 — Pantau status laporanmu (kode & riwayat laporan; jujur: tidak semua langsung selesai, diteruskan ke dinas berwenang).
+| 7 | 2026-12-20 19:00 | Laporanmu Sudah Sampai Mana? | Pantau status: nomor tiket, tab Aktif/Selesai, riwayat 4 tahap bertanggal (diterima, diperiksa tim, diteruskan ke dinas, selesai), catatan dari tim, menu notifikasi; jujur tidak semua langsung selesai | BUFFER 6b2727438853afb10bf98891 (VIDEO 'semangat', 27 dtk; layar demo: laporan contoh dibuat di mode demo lokal, kartu nomor WA disembunyikan sebelum screenshot) |
+
+Berikutnya: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
+SELESAI: Part 7 — Pantau status laporanmu.
 SELESAI: Part 6 — Lapor masalah lingkungan & bansos/BPJS (sampah ke DLH, drainase/jalan gang ke Perkim, yang besar ke PU, bansos & BPJS ke Dinsos).
