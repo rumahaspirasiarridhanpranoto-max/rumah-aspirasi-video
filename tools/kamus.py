@@ -19,6 +19,8 @@ konten.json:
 }
 Tambahan 6 Des 2026 (Part 2): ikon coin (tumpukan koin), ticket (karcis berlubang), card (kartu identitas/SIM),
 dan tipe slide "quiz" (kartu pilihan A/B/C besar + petunjuk; jawabannya taruh di slide compare berikutnya).
+Tambahan 20 Des 2026 (Part 3): "video": true di konten.json menghilangkan tulisan "geser" (untuk tools/slideshow.py);
+ikon wallet (dompet + koin) & hourglass (jam pasir); tipe slide "equation" (persamaan visual MASUK − KELUAR = SISA).
 Teks otomatis mengecil bila terlalu panjang. Area aman TikTok: konten di y 150-1560, x 80-960.
 """
 import json, math, os, random, sys
@@ -36,6 +38,7 @@ FIRA = _find("FiraSans-Regular.ttf"); FIRA_B = _find("FiraSans-Bold.ttf"); FIRA_
 MONO = _find("AnonymousPro-Bold.ttf"); POP = GF + "Poppins-Bold.ttf"
 NAVY, NAVY2, INKL = (10, 18, 48), (16, 28, 70), (226, 232, 248)
 BLUE, LB, YEL, WHITE = (52, 78, 184), (83, 166, 245), (245, 238, 27), (255, 255, 255)
+VIDEO = False  # True bila "video": true di konten.json (tanpa tulisan "geser")
 RED, GREEN, MUTED = (236, 84, 84), (64, 200, 130), (150, 166, 210)
 
 def F(p, s, var=None):
@@ -92,7 +95,7 @@ def head(d, series, part, i, n):
 
 def foot(d, i, n):
     f = F(FIRA_B, 30)
-    if i < n: d.text((160, 1590), "geser  →", font=f, fill=LB)
+    if i < n and not VIDEO: d.text((160, 1590), "geser  →", font=f, fill=LB)
     s = "DARI WARGA KE KEBIJAKAN"; d.text((W - 70 - d.textlength(s, font=f), 1590), s, font=f, fill=MUTED)
 
 def tab(d, letter, yc):
@@ -147,6 +150,20 @@ def icon(d, kind, cx, cy, s):
         d.rounded_rectangle((cx - s * .8, cy - s * .35, cx - s * .25, cy + s * .35), radius=10, fill=MUTED)
         d.ellipse((cx - s * .65, cy - s * .28, cx - s * .4, cy - s * .03), fill=NAVY)
         for k in range(3): d.line([(cx - s * .1, cy - s * .25 + k * s * .25), (cx + s * .8, cy - s * .25 + k * s * .25)], fill=YEL if k == 0 else INKL, width=w)
+
+    elif kind == "wallet":  # dompet terbuka + koin keluar (20 Des 2026)
+        d.rounded_rectangle((cx - s, cy - s * .55, cx + s * .9, cy + s * .75), radius=int(s * .18), fill=(22, 36, 86), outline=c, width=w)
+        d.rounded_rectangle((cx + s * .35, cy - s * .05, cx + s * 1.05, cy + s * .35), radius=int(s * .1), fill=c)
+        d.ellipse((cx + s * .55, cy + s * .05, cx + s * .75, cy + s * .25), fill=NAVY)
+        for k, (dx, dy) in enumerate([(-.45, -1.0), (.05, -1.25), (-.05, -.8)]):
+            x, y = cx + dx * s, cy + dy * s; r = s * .26
+            d.ellipse((x - r, y - r, x + r, y + r), fill=YEL, outline=NAVY, width=3)
+    elif kind == "hourglass":  # jam pasir (anggaran tertunda)
+        d.rectangle((cx - s * .7, cy - s, cx + s * .7, cy - s * .85), fill=c); d.rectangle((cx - s * .7, cy + s * .85, cx + s * .7, cy + s), fill=c)
+        d.polygon([(cx - s * .55, cy - s * .85), (cx + s * .55, cy - s * .85), (cx, cy)], outline=INKL, width=w // 2)
+        d.polygon([(cx - s * .55, cy + s * .85), (cx + s * .55, cy + s * .85), (cx, cy)], outline=INKL, width=w // 2)
+        d.polygon([(cx - s * .3, cy - s * .55), (cx + s * .3, cy - s * .55), (cx, cy - s * .1)], fill=YEL)
+        d.polygon([(cx - s * .5, cy + s * .82), (cx + s * .5, cy + s * .82), (cx, cy + s * .45)], fill=YEL)
 
 def stopwatch(d, cx, cy, r):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=YEL, width=14)
@@ -284,10 +301,35 @@ def s_quiz(sl, cfg, rnd, i, n):
         stabilo(d, 150, y + 10, 950, y + h + 36, rnd); block(d, 176, y + 20, lh, fh, NAVY, 1.25)
     foot(d, i, n); return im
 
-TYPES = {"quiz": s_quiz, "cover": s_cover, "trio": s_trio, "entry": s_entry, "compare": s_compare, "closing": s_closing}
+def s_equation(sl, cfg, rnd, i, n):
+    """Tipe baru 20 Des 2026: persamaan visual bertumpuk, mis. MASUK − KELUAR = SISA.
+    {"type": "equation", "title": "...", "terms": [["+", "Uang masuk", "Rp10 juta"], ["−", "Uang keluar", "Rp9 juta"], ["=", "SISA", "Rp1 juta"]],
+     "body": "...", "source": "..."}  (baris terakhir disorot kuning)"""
+    im = page(rnd); d = ImageDraw.Draw(im); badge(d); head(d, cfg["series"], cfg["part"], i, n)
+    ft, ls = fit(d, sl["title"], SERIF, 92, 800, 300, 1.1, "Bold")
+    y = block(d, 160, 270, ls, ft, WHITE, 1.1) + 60
+    terms = sl["terms"]
+    for k, (op, lab, val) in enumerate(terms):
+        last = k == len(terms) - 1
+        if last:
+            d.line([(160, y - 22), (960, y - 22)], fill=YEL, width=6)
+        fo = F(FIRA_K, 90); d.text((160, y + 8), op, font=fo, fill=YEL if last else LB)
+        box = (250, y, 960, y + 180)
+        d.rounded_rectangle(box, radius=24, fill=YEL if last else (22, 36, 86), outline=None if last else LB, width=3)
+        fl = F(MONO, 36); d.text((290, y + 26), lab.upper(), font=fl, fill=NAVY if last else MUTED)
+        fv, lv = fit(d, val, SERIF, 76, 620, 90, 1.0, "Bold")
+        d.text((290, y + 78), lv[0], font=fv, fill=NAVY if last else WHITE)
+        y += 180 + (60 if k == len(terms) - 2 else 36)
+    if sl.get("body"):
+        y += 10; fb, lb = fit(d, sl["body"], FIRA, 44, 800, 1480 - y, 1.28)
+        block(d, 160, y, lb, fb, INKL, 1.28)
+    src(d, sl.get("source")); foot(d, i, n); return im
+
+TYPES = {"equation": s_equation, "quiz": s_quiz, "cover": s_cover, "trio": s_trio, "entry": s_entry, "compare": s_compare, "closing": s_closing}
 
 def main(cfgp, out):
-    cfg = json.load(open(cfgp)); rnd = random.Random(cfg.get("seed", 1)); os.makedirs(out, exist_ok=True)
+    global VIDEO
+    cfg = json.load(open(cfgp)); VIDEO = bool(cfg.get("video")); rnd = random.Random(cfg.get("seed", 1)); os.makedirs(out, exist_ok=True)
     sl = cfg["slides"]; n = len(sl); ims = []
     for i, s in enumerate(sl, 1):
         im = TYPES[s["type"]](s, cfg, rnd, i, n); p = os.path.join(out, f"slide_{i}.jpg")

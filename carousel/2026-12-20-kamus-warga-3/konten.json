@@ -1,0 +1,150 @@
+{
+ "style": "kamus",
+ "seed": 1220,
+ "video": true,
+ "series": "KAMUS WARGA 60 DETIK",
+ "part": "PART 3",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Uang daerah bersisa di akhir tahun",
+   "title": "SiLPA: tanda hemat atau lambat?",
+   "words": [
+    "SiLPA",
+    "sisa anggaran"
+   ],
+   "sub": "Ada tebakan di tengah video. Tonton sampai akhir!"
+  },
+  {
+   "type": "entry",
+   "letter": "S",
+   "word": "SiLPA",
+   "syll": "Sisa Lebih Perhitungan Anggaran",
+   "cls": "",
+   "icon": "wallet",
+   "defs": [
+    "Selisih lebih realisasi penerimaan dan pengeluaran anggaran selama 1 periode anggaran.",
+    "Sisa ini dibawa dan dipakai lagi di tahun anggaran berikutnya."
+   ],
+   "warga": "Uang belanja setahun yang tidak habis terpakai.",
+   "source": "Sumber: PP 12/2019 Pasal 1 angka 48 & Pasal 165"
+  },
+  {
+   "type": "equation",
+   "title": "Logikanya mirip dompet rumah tangga",
+   "terms": [
+    [
+     "+",
+     "Uang masuk setahun",
+     "Rp10 juta"
+    ],
+    [
+     "−",
+     "Uang terpakai",
+     "Rp9 juta"
+    ],
+    [
+     "=",
+     "Sisa (SiLPA)",
+     "Rp1 juta"
+    ]
+   ],
+   "body": "Angka di atas hanya contoh. Di APBD, skalanya miliaran rupiah."
+  },
+  {
+   "type": "quiz",
+   "title": "SiLPA besar artinya...",
+   "options": [
+    [
+     "A",
+     "Pasti pemda hemat"
+    ],
+    [
+     "B",
+     "Pasti uangnya hilang"
+    ],
+    [
+     "C",
+     "Belum tentu, cek penyebabnya"
+    ]
+   ],
+   "hint": "Pause, tebak dulu! Jawabannya sebentar lagi."
+  },
+  {
+   "type": "compare",
+   "title": "Jawaban: C, belum tentu",
+   "wrong": "SiLPA besar = pasti hemat, atau pasti ada yang salah.",
+   "right": "Bisa karena belanja lebih efisien, bisa juga karena anggaran belum terserap atau kegiatan tertunda.",
+   "body": "Jadi yang perlu ditanyakan: sisanya dari mana?",
+   "source": "Sumber: DJPb Kemenkeu, 'Memahami Definisi SILPA' (2021) & kajian SiLPA APBD (2023)"
+  },
+  {
+   "type": "trio",
+   "title": "Sisa itu tidak hangus",
+   "rows": [
+    [
+     "1",
+     "Dibawa ke tahun depan",
+     "menjadi penerimaan pembiayaan APBD tahun berjalan"
+    ],
+    [
+     "2",
+     "Diatur di APBD Perubahan",
+     "rencana pemakaiannya dirumuskan lewat Perubahan APBD"
+    ],
+    [
+     "3",
+     "Kegiatan tertunda",
+     "kegiatan tahun lalu yang belum selesai bisa dianggarkan kembali"
+    ]
+   ],
+   "source": "Sumber: PP 12/2019 Pasal 165 & 175; DJPb Kemenkeu (2023)"
+  },
+  {
+   "type": "entry",
+   "letter": "R",
+   "word": "Rp108 triliun",
+   "syll": "perkiraan SiLPA seluruh pemda",
+   "cls": "",
+   "icon": "hourglass",
+   "defs": [
+    "Perkiraan hingga akhir 2025, disampaikan Wamenkeu Suahasil Nazara, 9 Januari 2026.",
+    "Pemda diminta mempercepat belanja di awal 2026 agar uang tidak menganggur."
+   ],
+   "warga": "Uang yang belum sempat jadi jalan, parit, atau layanan.",
+   "source": "Sumber: Kontan & Bisnis.com, 9 Januari 2026"
+  },
+  {
+   "type": "trio",
+   "title": "Warga bisa apa?",
+   "rows": [
+    [
+     "1",
+     "Bertanya",
+     "kenapa ada sisa dan program apa yang tertunda, lewat reses atau kanal resmi"
+    ],
+    [
+     "2",
+     "Mengusulkan",
+     "sampaikan kebutuhan lingkunganmu lewat Musrenbang kelurahan"
+    ],
+    [
+     "3",
+     "Mengawal",
+     "pantau apakah usulan itu masuk anggaran tahun depan"
+    ]
+   ],
+   "body": "Bertanya soal anggaran itu hak warga, bukan menuduh."
+  },
+  {
+   "type": "closing",
+   "title": "Kalau ada sisa, sebaiknya untuk apa?",
+   "items": [
+    "A  Jalan & drainase lingkungan",
+    "B  Layanan kesehatan",
+    "C  Pendidikan & beasiswa"
+   ],
+   "cta": "Tulis A/B/C + kelurahanmu. Follow untuk Kamus Warga Part 4!"
+  }
+ ]
+}

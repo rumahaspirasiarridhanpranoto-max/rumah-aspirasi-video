@@ -1,0 +1,22 @@
+{
+ "seed": 7207, "part": 7, "video": true,
+ "assets": "carousel/2026-12-20-rasa-part-7/assets",
+ "slides": [
+  {"type": "hook", "title": "Laporanmu sudah sampai mana?", "hl": ["SAMPAI MANA?"], "sub": "RASA Part 7: pantau status laporan, khusus untuk warga Kota Binjai.", "phone": "detail_lj.png", "crop": 28},
+  {"type": "phone", "tag": "LAPORAN SAYA", "side": "left", "phone": "laporan.png", "crop": 28, "title": "Setiap laporan punya kode", "hl": ["KODE"],
+   "points": [["Nomor tiket", "Contoh: LJ-0001"], ["Aktif & Selesai", "Dipisah, mudah dicek"], ["Label status", "Baru, di dinas, selesai"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "steps", "tag": "RIWAYAT STATUS", "title": "Tiap tahap tercatat", "hl": ["TERCATAT"],
+   "steps": [["Laporan diterima", "Laporan masuk ke tim"], ["Diperiksa tim", "Tim Rumah Aspirasi mengecek"], ["Diteruskan ke dinas", "Ke dinas yang berwenang"], ["Selesai", "Ditandai bila sudah tuntas"]],
+   "note": "Setiap tahap tercatat tanggal & jamnya."},
+  {"type": "phone", "tag": "CATATAN TIM", "side": "right", "phone": "detail_sel.png", "crop": 28, "title": "Ada kabar dari tim", "hl": ["KABAR"],
+   "points": [["Catatan dari tim", "Kabar terbaru tertulis"], ["Waktu tiap tahap", "Tanggal & jam tercatat"], ["Menu notifikasi", "Kabar masuk di aplikasi"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "JUJUR SAJA", "title": "Yang perlu kamu tahu", "hl": ["TAHU"],
+   "rows": [["✓", "Kamu tahu laporanmu sampai mana"], ["✓", "Diteruskan ke dinas yang berwenang"], ["✗", "Tidak semua masalah langsung selesai"]],
+   "note": "Pengerjaan tetap di dinas berwenang. Yang kami jaga: laporanmu tidak hilang tanpa kabar."},
+  {"type": "closing", "title": "Pernah lapor, lalu tak ada kabar?", "hl": ["KABAR?"],
+   "options": ["A Pernah, tanpa kabar", "B Pernah, ada kabar", "C Belum pernah lapor"],
+   "cta": "Tulis A/B/C + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"}
+ ]
+}
