@@ -1,0 +1,159 @@
+{
+ "seed": 8218,
+ "part": 8,
+ "video": true,
+ "assets": "carousel/2026-12-21-rasa-part-8/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Mau bertemu langsung, tak tahu kapan?",
+   "hl": [
+    "KAPAN?"
+   ],
+   "sub": "RASA Part 8: janji temu dengan Bapak Arridhan Pranoto, khusus untuk warga Kota Binjai.",
+   "phone": "form_hari.png",
+   "crop": 28
+  },
+  {
+   "type": "phone",
+   "tag": "PILIH JAM KOSONG",
+   "side": "left",
+   "phone": "form_jam.png",
+   "crop": 28,
+   "title": "Lihat jam yang masih kosong",
+   "hl": [
+    "KOSONG"
+   ],
+   "points": [
+    [
+     "Senin–Jumat",
+     "Pilih harinya di HP"
+    ],
+    [
+     "1 jam per pertemuan",
+     "Pilih jam yang tersedia"
+    ],
+    [
+     "Agenda Bapak",
+     "Isinya tidak ditampilkan"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "phone",
+   "tag": "KEPERLUAN",
+   "side": "right",
+   "phone": "form_keperluan.png",
+   "crop": 0,
+   "title": "Ceritakan keperluanmu",
+   "hl": [
+    "KEPERLUANMU"
+   ],
+   "points": [
+    [
+     "Pilih keperluan",
+     "Aspirasi, konsultasi, bantuan, silaturahmi"
+    ],
+    [
+     "Cerita singkat",
+     "Agar Bapak bisa bersiap"
+    ],
+    [
+     "Jumlah orang",
+     "Yang ikut datang"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "steps",
+   "tag": "ALURNYA",
+   "title": "Ajukan, lalu tunggu persetujuan",
+   "hl": [
+    "PERSETUJUAN"
+   ],
+   "steps": [
+    [
+     "Kirim permintaan",
+     "Masuk ke Tim Rumah Aspirasi"
+    ],
+    [
+     "Dikonfirmasi tim",
+     "Status berubah jadi disetujui"
+    ],
+    [
+     "Konfirmasi kehadiran",
+     "Diminta menjelang hari pertemuan"
+    ],
+    [
+     "Bertemu Bapak",
+     "Di Rumah Aspirasi, sesuai jadwal"
+    ]
+   ]
+  },
+  {
+   "type": "phone",
+   "tag": "JANJI SAYA",
+   "side": "left",
+   "phone": "janji_saya.png",
+   "crop": 28,
+   "title": "Jadwalmu tercatat jelas",
+   "hl": [
+    "JELAS"
+   ],
+   "points": [
+    [
+     "Kode janji",
+     "Contoh: JT-0001"
+    ],
+    [
+     "Status terlihat",
+     "Menunggu atau disetujui"
+    ],
+    [
+     "Bisa dibatalkan",
+     "Bila kamu berhalangan"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "area",
+   "tag": "JUJUR SAJA",
+   "title": "Yang perlu kamu tahu",
+   "hl": [
+    "TAHU"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Kamu pilih sendiri jam yang kosong"
+    ],
+    [
+     "✓",
+     "Dikonfirmasi dulu oleh tim"
+    ],
+    [
+     "✗",
+     "Bila Bapak mendadak ada tugas, waktu bisa diubah (kamu diberi tahu)"
+    ]
+   ],
+   "note": "Khusus warga Kota Binjai. RASA masih tahap uji coba."
+  },
+  {
+   "type": "closing",
+   "title": "Kalau bertemu Bapak, mau bahas apa?",
+   "hl": [
+    "BAHAS APA?"
+   ],
+   "options": [
+    "A Jalan & parit di gang",
+    "B Dokumen & bansos",
+    "C Usul kegiatan warga",
+    "D Lainnya, tulis ya"
+   ],
+   "cta": "Tulis A/B/C/D + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"
+  }
+ ]
+}
