@@ -1,0 +1,82 @@
+{
+ "seed": 1221,
+ "series": "SUARA WARGA · EDISI LIBUR",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "MAU MUDIK ATAU LIBURAN NATARU?",
+   "title": "Rumah Kosong, Siapa yang Jaga?",
+   "hl": [
+    "KOSONG,",
+    "JAGA?"
+   ],
+   "sub": "6 hal yang perlu dicek sebelum berangkat. Satu kebiasaan di HP justru paling sering dilupakan.",
+   "door": "KOSONG!"
+  },
+  {
+   "type": "tip",
+   "num": "01",
+   "title": "Kabari tetangga & Pak RT",
+   "color": "yellow",
+   "body": "Beri tahu tetangga terdekat dan RT/RW: berapa lama rumah kosong dan nomor HP yang bisa dihubungi. Keamanan lingkungan itu kerja bersama.",
+   "note": "minta tolong angkat paket juga",
+   "source": "Sumber: PLN UID Kalselteng via Republika/Antara; Satpol PP Pulogadung via Liputan6"
+  },
+  {
+   "type": "tip",
+   "num": "02",
+   "title": "Tanya layanan titip rumah ke Polsek",
+   "color": "blue",
+   "body": "Desember ini Polda Metro Jaya membuka layanan titip kendaraan dan pemantauan rumah selama Nataru lewat Polsek terdekat. Di Binjai? Tanyakan langsung ke Polsek di wilayahmu apakah layanan serupa tersedia.",
+   "source": "Sumber: Okezone, Bisnis.com, Jawa Pos (17/12/2026)"
+  },
+  {
+   "type": "tip",
+   "num": "03",
+   "title": "Cabut steker, lepas regulator gas",
+   "color": "white",
+   "body": "Cabut perangkat yang menempel di stop kontak (TV, dispenser, charger) dan lepas regulator dari tabung gas. Rumah kosong berhari-hari, korsleting atau gas bocor tidak ada yang tahu.",
+   "source": "Sumber: Satpol PP Pulogadung via Liputan6; detik (mengutip situs Polri)"
+  },
+  {
+   "type": "tip",
+   "num": "04",
+   "title": "Kunci semua, nyalakan lampu depan",
+   "color": "yellow",
+   "body": "Cek pintu belakang, pagar, dan jendela yang jarang dibuka. Tutup gorden dan nyalakan lampu depan. Perhiasan, uang, dan dokumen penting simpan di tempat aman.",
+   "source": "Sumber: Metro TV (26/12/2025); detik (14/12/2024)"
+  },
+  {
+   "type": "versus",
+   "title": "Kebiasaan di HP yang paling sering lupa",
+   "hl": [
+    "HP"
+   ],
+   "bad_label": "KURANG AMAN",
+   "bad": "\"Otw kampung seminggu, rumah sepi deh\" + foto tiket, diunggah saat itu juga",
+   "good_label": "LEBIH AMAN",
+   "good": "Simpan dulu fotonya, unggah setelah pulang. Unggahan real-time bisa jadi tanda bahwa rumah sedang kosong.",
+   "source": "Sumber: Metro TV (26/12/2025)"
+  },
+  {
+   "type": "tip",
+   "num": "06",
+   "title": "Simpan nomor penting sebelum pergi",
+   "color": "blue",
+   "body": "Catat nomor Polsek terdekat, nomor Pak RT, dan satu tetangga. Ada kejadian? Hubungi Polisi di 110.",
+   "note": "kirim ke grup keluarga juga",
+   "source": "Sumber: Polda Metro Jaya via Jawa Pos & Bisnis.com (17/12/2026)"
+  },
+  {
+   "type": "closing",
+   "title": "Biasanya kamu titip rumah ke siapa?",
+   "options": [
+    "A  Tetangga sebelah",
+    "B  Pak RT / ronda",
+    "C  Keluarga dekat",
+    "D  Belum pernah titip"
+   ],
+   "cta": "Jawab A/B/C/D di komentar. Ada masalah lingkungan di gangmu? Tulis juga, bisa jadi bahan Suara Warga pekan depan. Follow ya!"
+  }
+ ]
+}
