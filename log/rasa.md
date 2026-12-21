@@ -18,6 +18,9 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 7 | 2026-12-20 19:00 | Laporanmu Sudah Sampai Mana? | Pantau status: nomor tiket, tab Aktif/Selesai, riwayat 4 tahap bertanggal (diterima, diperiksa tim, diteruskan ke dinas, selesai), catatan dari tim, menu notifikasi; jujur tidak semua langsung selesai | BUFFER 6b2727438853afb10bf98891 (VIDEO 'semangat', 27 dtk; layar demo: laporan contoh dibuat di mode demo lokal, kartu nomor WA disembunyikan sebelum screenshot) |
 
-Berikutnya: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
+| 8 | 2026-12-21 19:00 | Mau Bertemu Langsung, Tak Tahu Kapan? | Janji temu dengan Bapak: Senin–Jumat, 1 jam per pertemuan, pilih hari & jam kosong (isi agenda tidak ditampilkan), keperluan + cerita singkat + jumlah orang, dikonfirmasi tim, konfirmasi kehadiran menjelang hari H, kode janji (JT-0001), bisa dibatalkan, waktu bisa diubah bila ada tugas mendadak | BUFFER 6b2878b80a2e7b2b42ac0c54 (VIDEO 'semangat', 30 dtk) |
+
+Berikutnya: Part 9 — Relawan RASA (ujung tombak di lapangan, membantu warga Kota Binjai yang belum bisa memakai HP mendaftar & melapor).
+SELESAI: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
 SELESAI: Part 7 — Pantau status laporanmu.
 SELESAI: Part 6 — Lapor masalah lingkungan & bansos/BPJS (sampah ke DLH, drainase/jalan gang ke Perkim, yang besar ke PU, bansos & BPJS ke Dinsos).
