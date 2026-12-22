@@ -20,7 +20,10 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 8 | 2026-12-21 19:00 | Mau Bertemu Langsung, Tak Tahu Kapan? | Janji temu dengan Bapak: Senin–Jumat, 1 jam per pertemuan, pilih hari & jam kosong (isi agenda tidak ditampilkan), keperluan + cerita singkat + jumlah orang, dikonfirmasi tim, konfirmasi kehadiran menjelang hari H, kode janji (JT-0001), bisa dibatalkan, waktu bisa diubah bila ada tugas mendadak | BUFFER 6b2878b80a2e7b2b42ac0c54 (VIDEO 'semangat', 30 dtk) |
 
-Berikutnya: Part 9 — Relawan RASA (ujung tombak di lapangan, membantu warga Kota Binjai yang belum bisa memakai HP mendaftar & melapor).
+| 9 | 2026-12-22 19:00 | Tak Punya HP, Tetap Bisa Melapor? | Relawan RASA: bantu warga tanpa akun/HP (isi bersama, warga hadir & setuju, tercatat atas nama warga), bantu warga yang sudah punya akun (laporan muncul di akun warga), saat daftar bisa tulis nomor relawan pembantu atau centang bersedia jadi relawan/sopir | BUFFER 6b29c9ae8ce2727aa10c58e2 (VIDEO 'semangat', 27 dtk; layar demo akun relawan latihan, layar beranda relawan TIDAK dipakai karena memuat menu internal) |
+
+Berikutnya: Part 10 — Data warga dijaga (data pribadi disamarkan, akses tim dibatasi, perubahan dicatat).
+SELESAI: Part 9 — Relawan RASA.
 SELESAI: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
 SELESAI: Part 7 — Pantau status laporanmu.
 SELESAI: Part 6 — Lapor masalah lingkungan & bansos/BPJS (sampah ke DLH, drainase/jalan gang ke Perkim, yang besar ke PU, bansos & BPJS ke Dinsos).

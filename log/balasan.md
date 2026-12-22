@@ -88,3 +88,6 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 
 ## 20 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - Tidak ada balasan: Windsor tidak mencatat komentar baru sejak 19 Des (semua komentar 17 Des sudah dibalas). Pertanyaan lama untuk review pemilik tetap.
+
+## 22 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- Tidak ada balasan: komentar baru 21 Des hanya curhat/pernyataan, bukan pertanyaan: 7721718552440341268 (@_ach.fdhl, video 7714165753234132231, kesal urus balik nama) dan 7721755126607938311/7721755378702271250/7721755617485308690 (@2srikandi6, video 7714661256958987521, kuitansi & meterai bisa dibeli di Samsat). Dibiarkan untuk review pemilik.
