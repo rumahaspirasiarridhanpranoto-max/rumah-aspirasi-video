@@ -9,7 +9,8 @@ konten.json:
 {
   "seed": 5, "series": "SUARA WARGA MINGGU INI",
   "slides": [
-    {"type": "cover", "kicker": "...", "title": "Judul hook", "hl": "kata distabilo", "sub": "...", "chips": ["A","B"], "art": "phone|quiz", "coin": "Rp20RB"},
+    {"type": "cover", "kicker": "...", "title": "Judul hook", "hl": "kata distabilo", "sub": "...", "chips": ["A","B"], "art": "phone|quiz", "coin": "Rp20RB",
+     "phone": ["isi kolom", "tombol", "hasil baris 1", "hasil baris 2", "red|green"]},  (phone = isi HP kecil di sampul, opsional)
     {"type": "roadmap", "title": "...", "nodes": [["LABEL","ket"], ...], "warn2": "label merah di node 2"},
     {"type": "quiz", "q": "pertanyaan", "tag": "TEBAK DULU!", "hint": "...", "buttons": true},
     {"type": "checklist", "title": "...", "items": ["..."], "foot": "..."},
@@ -209,10 +210,12 @@ def s_cover(sl, c, rnd, i, n):
     # HP kecil miring + tanda tanya
     ph = Image.new("RGBA", (400, 640), (0, 0, 0, 0)); p = ImageDraw.Draw(ph)
     p.rounded_rectangle((0, 0, 400, 640), radius=50, fill=NAVY); p.rounded_rectangle((18, 18, 382, 622), radius=36, fill=WHITE)
-    p.rounded_rectangle((44, 90, 356, 150), radius=14, outline=BLUE, width=5); p.text((60, 100), "NIK ••••••••", font=F(FB, 30), fill=INK)
-    p.rounded_rectangle((44, 180, 356, 240), radius=30, fill=BLUE); p.text((112, 190), "Cari Data", font=F(FB, 30), fill=WHITE)
-    p.rounded_rectangle((44, 280, 356, 420), radius=16, fill=(255, 236, 236), outline=RED, width=4)
-    p.text((66, 300), "Data tidak", font=F(FB, 32), fill=RED); p.text((66, 344), "ditemukan", font=F(FB, 32), fill=RED)
+    pl = sl.get("phone", ["NIK ••••••••", "Cari Data", "Data tidak", "ditemukan", "red"])
+    okc = GREEN if pl[4] == "green" else RED; okbg = (226, 246, 234) if pl[4] == "green" else (255, 236, 236)
+    p.rounded_rectangle((44, 90, 356, 150), radius=14, outline=BLUE, width=5); p.text((60, 100), pl[0], font=F(FB, 30), fill=INK)
+    p.rounded_rectangle((44, 180, 356, 240), radius=30, fill=BLUE); p.text((200, 210), pl[1], font=F(FB, 30), fill=WHITE, anchor="mm")
+    p.rounded_rectangle((44, 280, 356, 420), radius=16, fill=okbg, outline=okc, width=4)
+    p.text((66, 300), pl[2], font=F(FB, 32), fill=okc); p.text((66, 344), pl[3], font=F(FB, 32), fill=okc)
     ph = ph.rotate(-9, expand=True, resample=Image.BICUBIC)
     x = 62; yc = y + 40; fc = F(FB, 36)
     for ch in sl.get("chips", []):

@@ -1,0 +1,151 @@
+{
+ "seed": 1222,
+ "series": "TIPS SELASA · CARI KERJA",
+ "slides": [
+  {
+   "type": "cover",
+   "bg": "yellow",
+   "kicker": "LOWONGAN AWAL TAHUN MULAI BUKA",
+   "title": "Kartu Kuning Bisa Diurus dari HP?",
+   "hl": "HP",
+   "sub": "Banyak yang masih antre dari pagi, padahal langkah awalnya bisa dari rumah.",
+   "chips": [
+    "Gratis",
+    "Akun SIAPkerja",
+    "Bisa dari rumah"
+   ],
+   "art": "phone",
+   "phone": [
+    "NIK ••••••••",
+    "Ajukan AK/I",
+    "Menunggu",
+    "verifikasi",
+    "green"
+   ]
+  },
+  {
+   "type": "quiz",
+   "bg": "navy",
+   "tag": "TEBAK DULU!",
+   "q": "Bikin kartu kuning (AK/I) bayar berapa?",
+   "hint": "A. Rp0 · B. Rp25 ribu · C. Rp50 ribu. Jawabannya muncul sebentar lagi.",
+   "buttons": false
+  },
+  {
+   "type": "warn",
+   "bg": "paper",
+   "title": "Jawabannya: Rp0, GRATIS",
+   "hl": "GRATIS",
+   "items": [
+    "Kemnaker menegaskan pengurusan dan pencetakan kartu kuning tidak dipungut biaya",
+    "Kalau ada yang minta uang, minta rincian dan dasar aturannya, lalu laporkan lewat kanal resmi",
+    "Yang mungkin keluar uang hanya ongkos cetak/fotokopi sendiri"
+   ],
+   "source": "Setkab.go.id (Kemnaker); Disnaker Lamongan; Harian Jogja 30/10/2026"
+  },
+  {
+   "type": "checklist",
+   "bg": "paper",
+   "title": "Siapkan dulu file ini di HP",
+   "hl": "file ini",
+   "items": [
+    "KTP-el yang masih berlaku",
+    "Ijazah pendidikan terakhir (+ transkrip bila diminta)",
+    "Pas foto berwarna terbaru",
+    "Sertifikat kompetensi / surat pengalaman kerja (bila ada)",
+    "Email dan nomor HP milik sendiri"
+   ],
+   "foot": "Foto berkas harus jelas dan tidak terpotong supaya verifikasi lancar.",
+   "source": "CNN Indonesia (21/10/2026); Harian Jogja (30/10/2026)"
+  },
+  {
+   "type": "step",
+   "bg": "paper",
+   "no": 1,
+   "title": "Buat akun SIAPkerja",
+   "body": "Buka kemnaker.go.id, pilih Daftar, isi NIK, email, dan nomor HP, lalu verifikasi.",
+   "screen": [
+    [
+     "url",
+     "kemnaker.go.id"
+    ],
+    [
+     "h",
+     "Daftar Akun SIAPkerja"
+    ],
+    [
+     "input",
+     "NIK",
+     "1275 •••• •••• ••••"
+    ],
+    [
+     "input",
+     "Email",
+     "namamu@email.com"
+    ],
+    [
+     "btn",
+     "Daftar Sekarang"
+    ]
+   ],
+   "callout": "Pakai data sendiri, bukan milik calo",
+   "source": "Harian Jogja (30/10/2026); CNN Indonesia (21/10/2026)"
+  },
+  {
+   "type": "step",
+   "bg": "blue",
+   "no": 2,
+   "title": "Daftar pencari kerja, ajukan AK/I",
+   "body": "Masuk ke Karirhub, lengkapi profil, lalu ajukan kartu AK/I dan unggah berkas. Tunggu verifikasi.",
+   "screen": [
+    [
+     "url",
+     "karirhub.kemnaker.go.id"
+    ],
+    [
+     "h",
+     "Profil Pencari Kerja"
+    ],
+    [
+     "menu",
+     [
+      "Profil",
+      "Kartu AK/I"
+     ],
+     1
+    ],
+    [
+     "card",
+     [
+      "Status pengajuan",
+      "Menunggu verifikasi"
+     ]
+    ]
+   ],
+   "callout": "Lengkapi profil 100%",
+   "source": "CNN Indonesia (21/10/2026); Disnaker Lamongan (4/2026)"
+  },
+  {
+   "type": "compare",
+   "bg": "paper",
+   "title": "Setelah disetujui, lalu apa?",
+   "hl": "apa",
+   "bad": "Langsung pakai tanpa cek aturan daerah",
+   "good": "Tanya Disnaker kota: cukup PDF ber-TTE, atau perlu cetak/pengesahan?",
+   "body": "Tiap daerah bisa beda: ada yang mengirim kartu digital bertanda tangan elektronik, ada yang masih minta datang. Warga Binjai: tanyakan ke Disnaker Kota Binjai.",
+   "source": "deJurnal/Disnaker Ciamis (4/2026); CNN Indonesia (21/10/2026)"
+  },
+  {
+   "type": "closing",
+   "bg": "navy",
+   "title": "Lagi cari kerja di bidang apa?",
+   "items": [
+    "A Pabrik / gudang",
+    "B Toko / ritel",
+    "C Kantor / admin",
+    "D Lainnya, tulis!"
+   ],
+   "cta": "Jawab di komentar. Follow untuk tips urusan warga setiap Selasa."
+  }
+ ]
+}

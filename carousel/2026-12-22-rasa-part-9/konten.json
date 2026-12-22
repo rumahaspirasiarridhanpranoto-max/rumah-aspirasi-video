@@ -1,0 +1,28 @@
+{
+ "seed": 9222, "part": 9, "video": true,
+ "assets": "carousel/2026-12-22-rasa-part-9/assets",
+ "slides": [
+  {"type": "hook", "title": "Tak punya HP, tetap bisa melapor?", "hl": ["MELAPOR?"],
+   "sub": "RASA Part 9: Relawan RASA, ujung tombak di lapangan untuk warga Kota Binjai.",
+   "phone": "bantu_langsung.png", "crop": 28},
+  {"type": "phone", "tag": "BANTU WARGA", "side": "left", "phone": "bantu_langsung.png", "crop": 28,
+   "title": "Relawan isi bersama warga", "hl": ["BERSAMA"],
+   "points": [["Belum punya akun / HP", "Relawan bantu dari HP-nya"], ["Data sesuai KTP", "Nama, kecamatan, alamat"], ["Tercatat atas nama warga", "Diproses seperti laporan lain"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "IZIN WARGA", "side": "right", "phone": "bantu_langsung2.png", "crop": 0,
+   "title": "Warga hadir dan setuju", "hl": ["SETUJU"],
+   "points": [["Warga hadir langsung", "Bersama relawan saat mengisi"], ["Centang persetujuan", "Data hanya untuk urusan ini"], ["Lalu pilih layanan", "Laporan, dokumen, dll."]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "SUDAH PUNYA AKUN", "side": "left", "phone": "bantu_akun.png", "crop": 28,
+   "title": "Kabarnya tetap sampai ke warga", "hl": ["SAMPAI"],
+   "points": [["Cari akun warga", "Pakai nomor HP-nya"], ["Laporan dibuat relawan", "Muncul juga di akun warga"], ["Status bisa dipantau", "Seperti laporan biasa"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "MAU IKUT MEMBANTU?", "side": "right", "phone": "daftar_relawan.png", "crop": 0,
+   "title": "Kamu juga bisa jadi relawan", "hl": ["RELAWAN"],
+   "points": [["Dibantu daftar?", "Tulis nomor relawannya"], ["Bersedia membantu?", "Centang saat mendaftar"], ["Dihubungi tim", "Tetap warga sampai disetujui"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "closing", "title": "Siapa di rumahmu yang perlu dibantu?", "hl": ["DIBANTU?"],
+   "options": ["A Orang tua / lansia", "B Yang tak punya HP", "C Aku mau jadi relawan", "D Lainnya, tulis ya"],
+   "cta": "Tulis A/B/C/D + kecamatanmu di Kota Binjai. Follow supaya tidak ketinggalan saat RASA diluncurkan!"}
+ ]
+}
