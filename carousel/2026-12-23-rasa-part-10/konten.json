@@ -1,0 +1,164 @@
+{
+ "seed": 10230,
+ "part": 10,
+ "video": true,
+ "assets": "carousel/2026-12-23-rasa-part-10/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Data KTP-mu aman di RASA?",
+   "hl": [
+    "AMAN"
+   ],
+   "sub": "RASA Part 10: begini data warga Kota Binjai dijaga.",
+   "phone": "akun.png",
+   "crop": 28
+  },
+  {
+   "type": "phone",
+   "tag": "DISAMARKAN",
+   "side": "left",
+   "phone": "akun.png",
+   "crop": 28,
+   "title": "NIK tidak tampil utuh",
+   "hl": [
+    "UTUH"
+   ],
+   "points": [
+    [
+     "NIK disamarkan",
+     "Hanya sebagian angka terlihat"
+    ],
+    [
+     "Relawan & tim",
+     "Melihat data pribadi tersamar"
+    ],
+    [
+     "Warga",
+     "Hanya melihat laporannya sendiri"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "steps",
+   "tag": "AKSES DIBATASI",
+   "title": "Siapa boleh lihat apa?",
+   "hl": [
+    "APA?"
+   ],
+   "steps": [
+    [
+     "Warga",
+     "Hanya laporan & datanya sendiri"
+    ],
+    [
+     "Relawan & tim",
+     "Hanya warga yang mereka bantu, data tersamar"
+    ],
+    [
+     "Pengelola",
+     "Akses penuh terbatas, sesuai izin"
+    ],
+    [
+     "Dinas/instansi",
+     "Hanya sebatas yang perlu untuk tindak lanjut"
+    ]
+   ]
+  },
+  {
+   "type": "phone",
+   "tag": "PERUBAHAN DICATAT",
+   "side": "right",
+   "phone": "perbarui.png",
+   "crop": 28,
+   "title": "Ubah data? Diperiksa dulu",
+   "hl": [
+    "DIPERIKSA"
+   ],
+   "points": [
+    [
+     "Ajukan dari menu Akun",
+     "Nama, NIK, alamat, kelurahan"
+    ],
+    [
+     "Lampirkan foto KTP/KK",
+     "Dicocokkan dengan KTP"
+    ],
+    [
+     "Diperiksa tim",
+     "Disetujui, atau ditolak dengan alasan"
+    ]
+   ],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"
+  },
+  {
+   "type": "phone",
+   "tag": "JANJI KAMI",
+   "side": "left",
+   "phone": "privasi.png",
+   "crop": 0,
+   "title": "Datamu tidak dijual",
+   "hl": [
+    "TIDAK"
+   ],
+   "points": [
+    [
+     "Tidak dijual",
+     "Tidak dipakai untuk iklan"
+    ],
+    [
+     "Dipakai seperlunya",
+     "Proses laporan & kabar status"
+    ],
+    [
+     "Hakmu",
+     "Minta salinan, perbaikan, atau hapus data"
+    ]
+   ],
+   "caption": "Kebijakan Privasi RASA (versi uji coba)"
+  },
+  {
+   "type": "area",
+   "tag": "JAGA BERSAMA",
+   "title": "Kamu juga ikut menjaga",
+   "hl": [
+    "MENJAGA"
+   ],
+   "rows": [
+    [
+     "✓",
+     "PIN 6 angka cukup kamu yang tahu"
+    ],
+    [
+     "✓",
+     "Ganti PIN kapan saja di menu Akun"
+    ],
+    [
+     "✗",
+     "Jangan bagikan PIN atau kode OTP ke siapa pun"
+    ],
+    [
+     "✗",
+     "Jangan titipkan akunmu ke orang lain"
+    ]
+   ],
+   "note": "RASA khusus untuk warga Kota Binjai",
+   "icon": "shield"
+  },
+  {
+   "type": "closing",
+   "title": "Apa yang paling bikin kamu tenang?",
+   "hl": [
+    "TENANG?"
+   ],
+   "options": [
+    "A Data disamarkan",
+    "B Akses dibatasi",
+    "C Bisa minta hapus data",
+    "D Masih ragu, tulis ya"
+   ],
+   "cta": "Komentar A/B/C/D. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"
+  }
+ ]
+}

@@ -17,7 +17,7 @@ konten.json:
     {"type": "text", "tag": "...", "title": "...", "hl": [...], "body": "...", "bullets": ["..."], "icon": "chat|pin|clock|shield"},
     {"type": "phone", "tag": "...", "title": "...", "hl": [...], "phone": "lapor.png", "side": "right|left",
        "points": [["judul", "isi"], ...], "caption": "..."},
-    {"type": "area", "tag": "...", "title": "...", "hl": [...], "rows": [["✓", "teks"], ["✗", "teks"]], "note": "..."},
+    {"type": "area", "tag": "...", "title": "...", "hl": [...], "rows": [["✓", "teks"], ["✗", "teks"]], "note": "...", "icon": "pin (default)|shield|chat|clock"},
     {"type": "closing", "title": "...", "hl": [...], "options": ["A ...", ...], "cta": "..."},
     {"type": "steps", "tag": "...", "title": "...", "hl": [...], "steps": [["judul", "keterangan"], ...], "note": "..."}
   ]
@@ -204,7 +204,7 @@ def s_phone(base, d, sl, a, rnd):
 
 def s_area(base, d, sl, a, rnd):
     y = tag(d, M, 300, sl.get("tag", ""))
-    icon(d, "pin", W - M - 90, 360)
+    icon(d, sl.get("icon", "pin"), W - M - 90, 360)
     y = headline(d, M, y + 50, sl["title"], sl.get("hl"), W - 2 * M - 10, 140, 72, 4) + 20
     for mark, t in sl["rows"]:
         ok = mark == "✓"; f = F(DM, 46, 600); li = wrap(d, t, f, W - 2 * M - 120); h = len(li) * 60 + 56

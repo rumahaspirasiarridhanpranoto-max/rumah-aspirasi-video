@@ -18,6 +18,8 @@ konten.json:
     {"type": "closing", "title": "...", "options": ["A ...", "B ...", "C ..."], "cta": "..."}
   ]
 }
+Opsi video (22 Des 2026→23 Des): "video": true di root → petunjuk sampul jadi "> tonton sampai akhir_" (bukan
+"geser"); bisa diganti per sampul dengan "hint" (string kosong = tanpa petunjuk).
 Area aman TikTok: konten utama y 150-1560. Tanpa emoji (font tidak mendukung).
 """
 import json, math, os, random, sys
@@ -129,7 +131,8 @@ def s_cover(sl, c, rnd, i, n):
         for l in li: glitch(im, (80, y), l, f, CY if k == 1 else WHITE); y += int(f.size * 1.08)
     d = ImageDraw.Draw(im); y += 30
     fs, ls = fit(d, sl.get("sub", ""), FM, 46, W - 170, 220, 1.28); y = block(d, 80, y, ls, fs, TXT, 1.28)
-    d.text((80, min(y + 30, 1490)), "> geser untuk cek faktanya_", font=F(MONO, 32), fill=CY)
+    hint = sl.get("hint", "> tonton sampai akhir_" if c.get("video") else "> geser untuk cek faktanya_")
+    if hint: d.text((80, min(y + 30, 1490)), hint, font=F(MONO, 32), fill=CY)
     header(im, c, i, n); return im
 
 def s_fact(sl, c, rnd, i, n):
@@ -194,7 +197,7 @@ def s_scam(sl, c, rnd, i, n):
     st = Image.new("RGBA", (330, 120), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
     sd.rectangle((4, 4, 326, 116), outline=RED + (255,), width=8); sd.text((165, 62), "PENIPUAN", font=F(ARC, 52), fill=RED + (255,), anchor="mm")
     st = st.rotate(-10, expand=True, resample=Image.BICUBIC); im.alpha_composite(st, (W - 120 - st.width, int(y + h - 70)))
-    d = ImageDraw.Draw(im); y += h + 80
+    d = ImageDraw.Draw(im); y += h + 125  # beri ruang untuk stempel PENIPUAN
     for fl in sl.get("flags", []):
         ft, lt = fit(d, fl, FB, 42, W - 260, 110, 1.2)
         d.text((86, y), "!", font=F(ARC, 46), fill=RED); block(d, 140, y, lt, ft, TXT, 1.2); y += len(lt) * int(ft.size * 1.2) + 26
