@@ -24,7 +24,10 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 10 | 2026-12-23 19:00 | Data KTP-mu Aman di RASA? | Data warga dijaga: NIK tampil tersamar di Akun, relawan & tim hanya lihat data tersamar warga yang dibantu, warga hanya lihat laporannya sendiri, akses penuh pengelola terbatas sesuai izin, instansi hanya seperlunya, perubahan data diri lewat menu Akun + foto KTP/KK diperiksa tim, data tidak dijual/iklan, hak minta salinan/perbaikan/hapus (sumber: privasi.html, berlaku 20 Des 2026), tips jaga PIN/OTP | BUFFER 6b2b1b72e4cc67a486d3c7ef (VIDEO 'semangat', 32 dtk; layar demo Akun dengan kartu lencana & kartu nomor WA dihapus sebelum screenshot, badge NIK di form disembunyikan) |
 
-Berikutnya: Part 11 — Siapa yang bisa pakai? (hanya KTP Kota Binjai; pendatang berdomisili akses terbatas; luar Binjai tidak dilayani; dibuka bertahap per kecamatan).
+| 11 | 2026-12-24 19:00 | RASA Bisa Dipakai Siapa Saja? | Siapa yang bisa pakai: warga ber-KTP/KK Kota Binjai semua layanan (KK berawalan 1275), pendatang yang tinggal di Kota Binjai akses terbatas (pindah ke Binjai, lampu jalan, pelayanan publik, janji temu; wajib foto KTP, surat domisili opsional), luar Kota Binjai tidak dilayani, dibuka bertahap per kecamatan & diumumkan di akun ini | BUFFER 6b2c6d2df4651c6202c6475a (VIDEO 'semangat', 24 dtk; layar demo form daftar warga & pendatang, tanpa layar login) |
+
+Berikutnya: Part 12 — "Tanya RASA" (jawab pertanyaan warga dari komentar seri, tanpa link/tanggal) atau "Di balik layar RASA", bergantian.
+SELESAI: Part 11 — Siapa yang bisa pakai.
 SELESAI: Part 10 — Data warga dijaga.
 SELESAI: Part 9 — Relawan RASA.
 SELESAI: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
