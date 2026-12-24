@@ -1,0 +1,18 @@
+{"seed": 11240, "part": 11, "video": true, "assets": "carousel/2026-12-24-rasa-part-11/assets",
+ "slides": [
+  {"type":"hook","title":"RASA bisa dipakai siapa saja?","hl":["SIAPA"],"sub":"RASA Part 11: khusus warga Kota Binjai. Cek kamu masuk yang mana.","phone":"daftar_binjai.png","crop":28},
+  {"type":"phone","tag":"WARGA KOTA BINJAI","side":"left","phone":"daftar_kk.png","crop":0,"title":"KTP/KK Binjai: semua layanan","hl":["SEMUA"],
+   "points":[["Daftar sekali","Berlaku untuk semua layanan"],["Foto KTP","Data terisi otomatis untuk diperiksa"],["KK berawalan 1275","Tanda KK terdaftar di Kota Binjai"]],
+   "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type":"phone","tag":"PENDATANG","side":"right","phone":"daftar_pendatang.png","crop":28,"title":"Tinggal di Binjai, KTP belum?","hl":["BELUM?"],
+   "points":[["Akses terbatas","Hanya layanan tertentu"],["Pindah ke Binjai","Bantuan surat pindah datang"],["Lampu jalan & janji temu","Untuk tempat tinggal di Binjai"],["Wajib foto KTP","Surat domisili/keterangan RT opsional"]],
+   "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type":"area","tag":"WILAYAH","title":"Siapa yang dilayani RASA?","hl":["DILAYANI"],
+   "rows":[["✓","Warga ber-KTP Kota Binjai: semua layanan"],["✓","Pendatang yang tinggal di Kota Binjai: layanan terbatas"],["✗","Warga di luar Kota Binjai: tidak dilayani"]],
+   "note":"RASA dibuat khusus untuk mendengar warga Kota Binjai.","icon":"pin"},
+  {"type":"steps","tag":"BERTAHAP","title":"Dibuka per kecamatan","hl":["KECAMATAN"],
+   "steps":[["Uji coba","RASA sedang diuji Tim Rumah Aspirasi"],["Dibuka bertahap","Fitur dibuka per kecamatan di Kota Binjai"],["Diumumkan di sini","Kecamatan & fitur yang dibuka diumumkan di akun ini"]],
+   "note":"Binjai Kota · Binjai Utara · Binjai Barat · Binjai Timur · Binjai Selatan"},
+  {"type":"closing","title":"Kamu dari kecamatan mana?","hl":["KECAMATAN"],"options":["A  Binjai Kota","B  Binjai Utara","C  Binjai Barat","D  Binjai Timur","E  Binjai Selatan"],
+   "cta":"Follow supaya tidak ketinggalan saat RASA diluncurkan."}
+ ]}
