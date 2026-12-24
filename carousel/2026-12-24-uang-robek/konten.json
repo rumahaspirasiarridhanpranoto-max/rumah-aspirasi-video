@@ -1,0 +1,100 @@
+{
+ "seed": 1224,
+ "series": "BENAR ATAU SALAH? #3",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "BENAR ATAU SALAH? #3 · EDISI UANG",
+   "title": "Uang Robek,<br><b>Masih Laku?</b>",
+   "sub": "3 \"katanya\" soal uang rusak & uang receh. Tebak dulu sebelum jawabannya muncul."
+  },
+  {
+   "type": "ask",
+   "no": "1",
+   "claim": "Uang yang sudah robek tidak ada harganya lagi.",
+   "hint": "Tebak dulu: BENAR atau SALAH?",
+   "size": 118
+  },
+  {
+   "type": "answer",
+   "no": "1",
+   "verdict": "SALAH",
+   "title": "Bisa diganti senilai nominalnya, asal:",
+   "points": [
+    "Ukurannya <b style='color:#c81e1e'>lebih dari 2/3</b> ukuran asli",
+    "Ciri keasliannya masih bisa dikenali",
+    "Rusaknya <b style='color:#c81e1e'>tidak disengaja</b>",
+    "Masih satu lembar, atau 2 potongan dengan kedua nomor seri lengkap & sama"
+   ],
+   "note": "Sama dengan atau kurang dari 2/3 ukuran asli, atau sengaja dirusak = tidak diganti.",
+   "source": "Hukumonline 13/4/2026 (aturan BI); Metro TV 19/10/2026; Bisnis.com 4/7/2026"
+  },
+  {
+   "type": "ask",
+   "no": "2",
+   "claim": "Uang yang terbakar pasti hangus, tak bisa diganti.",
+   "hint": "Yang ini sering bikin warga pasrah...",
+   "size": 118
+  },
+  {
+   "type": "answer",
+   "no": "2",
+   "verdict": "SALAH",
+   "title": "Masih bisa diganti, asal keasliannya dikenali",
+   "points": [
+    "Uang terbakar sebagian diperiksa dulu oleh Bank Indonesia",
+    "Bila keasliannya masih dikenali, diganti senilai nominalnya",
+    "Uang lusuh (kusam, lecek) juga bisa diganti bila ciri keasliannya masih terlihat"
+   ],
+   "note": "Saran: simpan sisa lembarannya, jangan dibuang dulu.",
+   "source": "Hukumonline 13/4/2026 (aturan BI); Metro TV 19/10/2026"
+  },
+  {
+   "type": "ask",
+   "no": "3",
+   "claim": "Penjual boleh menolak uang receh, kan cuma Rp100.",
+   "hint": "Dari sisi pembeli & penjual, mana yang benar?",
+   "size": 118
+  },
+  {
+   "type": "answer",
+   "no": "3",
+   "verdict": "SALAH",
+   "title": "Rupiah tetap alat bayar yang sah",
+   "points": [
+    "UU 7/2011 tentang Mata Uang: setiap orang dilarang menolak Rupiah",
+    "Pengecualian: bila ada keraguan atas keaslian uangnya",
+    "Uang logam tetap sah, termasuk pecahan kecil"
+   ],
+   "note": "Kalau terjadi, sampaikan baik-baik. Tidak perlu ribut, cukup saling paham aturannya.",
+   "source": "UU 7/2011 Ps 23 ayat 1; Hukumonline; detikFinance 22/12/2025"
+  },
+  {
+   "type": "answer",
+   "no": "✓",
+   "verdict": "CARA TUKAR",
+   "color": "#1d4ed8",
+   "vsize": 104,
+   "title": "Uang rusak di Bank Indonesia",
+   "points": [
+    "Pesan jadwal lewat <b style='color:#1d4ed8'>pintar.bi.go.id</b>",
+    "Pilih lokasi, tanggal & jam",
+    "Bawa bukti pemesanan",
+    "Rapikan uang per pecahan, lalu tunggu petugas memeriksa"
+   ],
+   "note": "Jangan menitipkan uang rusak ke orang yang menawarkan 'jasa tukar' tak jelas.",
+   "source": "Bisnis.com 4/7/2026; detikJatim; Fortune IDN"
+  },
+  {
+   "type": "closing",
+   "title": "Kamu tim yang mana?",
+   "options": [
+    "A. Sudah pernah tukar uang rusak",
+    "B. Masih tersimpan di laci",
+    "C. Ditempel selotip, dipakai belanja",
+    "D. Baru tahu bisa ditukar"
+   ],
+   "cta": "Jawab A/B/C/D di komentar 👇 Follow untuk Benar atau Salah edisi berikutnya, dan kirim ke grup keluarga sebelum musim angpao akhir tahun."
+  }
+ ]
+}
