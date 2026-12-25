@@ -1,5 +1,7 @@
 # Log posting TikTok Rumah Aspirasi
 
+> **NARASI WAJIB (keputusan pemilik 25 Des 2026, berlaku mulai 26 Des 2026):** Konten 1 dan Konten 2 setiap hari harus bersuara narator Gemini + musik pelan. Baca dan ikuti `tools/NARASI.md` SEBELUM menjalankan slideshow.py. Bila suara gagal total, tetap tayang tepat waktu dengan musik saja dan laporkan.
+
 | Tanggal | Pilar | Tema | Judul | Metricool ID |
 |---|---|---|---|---|
 | 2026-11-26 03:05 | tes (hanya saya) | video | Seribu Suara | 442242123 |

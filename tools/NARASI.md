@@ -5,7 +5,9 @@ Batas gratis yang teramati: 10 permintaan TTS per hari PER MODEL (reset ±15.00 
 Maka satu video = satu model, supaya suaranya konsisten:
 - Konten 1 (10:00): `gemini-3.8-flash-tts`       (maks 9 slide, sisakan 1 untuk ulang)
 - Konten 2 (19:00): `gemini-3.8-flash-lite-tts`  (maks 9 slide, sisakan 1 untuk ulang)
-- Cadangan bila model habis/galat: `gemini-3.1-flash-tts-preview`, `gemini-2.5-flash-preview-tts` (jatah belum diuji).
+- Cadangan bila model habis/galat: `gemini-3.1-flash-tts-preview`, `gemini-2.5-flash-preview-tts` (keduanya sudah dites berfungsi 25 Des 2026).
+- KHUSUS 26 Des 2026 pagi: jatah `gemini-3.8-flash-tts` sudah habis dipakai uji coba (pulih ±15.00 WIB) dan flash-lite sisa ±8.
+  Pakai `gemini-3.1-flash-tts-preview` untuk Konten 1 hari itu.
 
 ## Naskah
 - Satu teks per slide, 1–4 kalimat pendek bahasa lisan; total video idealnya 35–60 detik. Jangan membaca semua teks slide.

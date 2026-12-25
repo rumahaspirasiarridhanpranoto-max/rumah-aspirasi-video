@@ -10,7 +10,7 @@ Pemakaian:
          tenang (pad + piano pelan 72 bpm)            -> cocok untuk topik serius/empati
   Default durasi: slide 1 = 3.5 dtk (hook), slide lain = 5 dtk (cukup untuk membaca teks padat di HP).
   Slide yang sangat padat boleh diberi durasi lebih panjang lewat file <folder>/durasi.json: {"3": 6.5, "5": 6}.
-NARASI (baru, 25 Des 2026): bila ada <folder>/narasi/n1.wav ... nN.wav (WAV mono 16-bit, satu berkas per slide),
+NARASI WAJIB untuk Konten 1 & Konten 2 (keputusan pemilik 25 Des 2026; ikuti tools/NARASI.md dulu): bila ada <folder>/narasi/n1.wav ... nN.wav (WAV mono 16-bit, satu berkas per slide),
   durasi slide otomatis mengikuti suara dan musik dikecilkan di belakang narator. Cara membuat suaranya: tools/NARASI.md.
 Hasil: 1080x1920, 30fps, H.264 + AAC, faststart. Cek 2-3 frame (ffmpeg -ss) dengan Read sebelum posting.
 """

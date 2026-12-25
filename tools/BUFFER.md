@@ -1,5 +1,7 @@
 # Posting TikTok lewat Buffer (mulai 14 Des 2026)
 
+> **NARASI WAJIB (keputusan pemilik 25 Des 2026, berlaku mulai 26 Des 2026):** Konten 1 dan Konten 2 setiap hari harus bersuara narator Gemini + musik pelan. Baca dan ikuti `tools/NARASI.md` SEBELUM menjalankan slideshow.py. Bila suara gagal total, tetap tayang tepat waktu dengan musik saja dan laporkan.
+
 Metricool paket gratis hanya 20 posting TERBIT per bulan (kuota Desember habis 14 Des). Sejak 14 Des 2026 posting
 harian memakai Buffer paket gratis (batas 10 posting ANTRE per channel dalam satu waktu, bukan per bulan).
 
