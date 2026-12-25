@@ -1,13 +1,14 @@
 # Narasi (voice over) Gemini — mulai 25 Des 2026, disetujui pemilik (suara pria "Charon")
 
 Akun: Composio toolkit `gemini` (kunci milik pemilik, PAKET GRATIS; jangan mengaktifkan pembayaran).
-Batas gratis yang teramati: 10 permintaan TTS per hari PER MODEL (reset ±15.00 WIB). Satu slide = satu permintaan.
-Maka satu video = satu model, supaya suaranya konsisten:
-- Konten 1 (10:00): `gemini-3.8-flash-tts`       (maks 9 slide, sisakan 1 untuk ulang)
-- Konten 2 (19:00): `gemini-3.8-flash-lite-tts`  (maks 9 slide, sisakan 1 untuk ulang)
-- Cadangan bila model habis/galat: `gemini-3.1-flash-tts-preview`, `gemini-2.5-flash-preview-tts` (keduanya sudah dites berfungsi 25 Des 2026).
-- KHUSUS 26 Des 2026 pagi: jatah `gemini-3.8-flash-tts` sudah habis dipakai uji coba (pulih ±15.00 WIB) dan flash-lite sisa ±8.
-  Pakai `gemini-3.1-flash-tts-preview` untuk Konten 1 hari itu.
+Batas gratis yang teramati: 10 permintaan TTS per hari PER MODEL (reset ±15.00 WIB). Yang dihitung permintaannya, bukan panjangnya,
+jadi 2-3 slide digabung dalam satu permintaan lewat `tools/narasi_gemini.py` (tes 25 Des 2026: 6 slide = 2 permintaan, semua cocok).
+Kebutuhan normal: 2-3 permintaan per video. Satu video = satu model supaya suaranya konsisten. Urutan model:
+1. `gemini-3.8-flash-tts` untuk Konten 1 DAN Konten 2 (suara utama)
+2. `gemini-3.8-flash-lite-tts`
+3. `gemini-3.1-flash-tts-preview`, lalu `gemini-2.5-flash-preview-tts`
+Bila model habis (429) di tengah video, ulangi SELURUH video dengan model berikutnya (hapus /mnt/files/narasi dulu).
+KHUSUS 26 Des 2026 pagi: jatah nomor 1 habis dipakai uji coba (pulih ±15.00 WIB), langsung mulai dari nomor 2.
 
 ## Naskah
 - Satu teks per slide, 1–4 kalimat pendek bahasa lisan; total video idealnya 35–60 detik. Jangan membaca semua teks slide.
@@ -17,30 +18,21 @@ Maka satu video = satu model, supaya suaranya konsisten:
 - JANGAN mengirim data warga (nama, NIK, nomor HP) ke Gemini: paket gratis memakai isi untuk pengembangan produk Google.
 
 ## Cara
-1. COMPOSIO_SEARCH_TOOLS (ambil session_id), lalu COMPOSIO_REMOTE_WORKBENCH. Alat GEMINI_GENERATE_CONTENT biasa gagal (respons terlalu besar).
+1. COMPOSIO_SEARCH_TOOLS (ambil session_id), lalu COMPOSIO_REMOTE_WORKBENCH. Alat GEMINI_GENERATE_CONTENT gagal (respons terlalu besar).
 ```python
-import base64, wave
-from concurrent.futures import ThreadPoolExecutor
-S = ["teks slide 1", "teks slide 2"]; MODEL = "gemini-3.8-flash-tts"
-def tts(k):
-    r, e = proxy_execute("POST", f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent", "gemini",
-      body={"contents":[{"parts":[{"text":S[k]}]}],"generationConfig":{"responseModalities":["AUDIO"],
-      "speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":"Charon"}}}}})
-    try: d = r["candidates"][0]["content"]["parts"][0]["inlineData"]
-    except Exception: return k+1, "GAGAL", str(e)[:300]
-    b = base64.b64decode(d["data"]); p = f"/mnt/files/n{k+1}.wav"
-    if b[:4] == b"RIFF": open(p, "wb").write(b)
-    else:
-        w = wave.open(p, "wb"); w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(b); w.close()
-    return k+1, "OK", len(b)/48000
-with ThreadPoolExecutor(3) as p: print(list(p.map(tts, range(len(S)))))
+import urllib.request
+exec(urllib.request.urlopen("https://raw.githubusercontent.com/rumahaspirasiarridhanpranoto-max/rumah-aspirasi-video/main/tools/narasi_gemini.py").read().decode(), globals())
+S = ["teks slide 1", "teks slide 2"]
+gagal = rekam(S, "gemini-3.8-flash-tts")
 ```
-2. PERIKSA: kirim semua WAV sebagai inlineData ke `gemini-3.5-flash-lite` (generateContent biasa) dengan permintaan transkrip per
-   potongan; bandingkan dengan naskah. Ulangi hanya slide yang salah.
-3. Pindahkan ke sini: sel workbench TERPISAH (satu toolkit per sel), zip semua WAV lalu
-   proxy_execute PUT https://api.github.com/repos/rumahaspirasiarridhanpranoto-max/rumah-aspirasi-video/contents/<folder>/narasi.zip
-   toolkit "github", body {message, content: base64, branch: "main"}. Lalu `git pull --ff-only` dan
-   `unzip -o <folder>/narasi.zip -d <folder>/narasi` (n1.wav ... nN.wav).
+2. rekam() sudah memotong, mentranskrip, mencocokkan, dan merekam ulang sendiri slide yang tidak cocok. Baca baris HASIL: tiap slide
+   harus lolos (nilai >= 0.8) dan transkripnya masuk akal. Bila sel kena batas waktu, jalankan lagi dengan S yang sama (yang lolos dilewati).
+3. Pindahkan ke sini, di sel TERPISAH (satu toolkit per sel):
+```python
+r, e = proxy_execute("PUT", "https://api.github.com/repos/rumahaspirasiarridhanpranoto-max/rumah-aspirasi-video/contents/<folder>/narasi.zip",
+  "github", body={"message": "narasi", "content": zip_narasi(len(S)), "branch": "main"}); print(str(e)[:300])
+```
+   Lalu `git pull --ff-only` dan `unzip -o <folder>/narasi.zip -d <folder>/narasi` (n1.wav ... nN.wav).
 4. `python3 -I tools/slideshow.py <folder> <folder>/video.mp4 <musik>`: durasi slide otomatis mengikuti suara, musik mengecil.
 5. Hapus narasi.zip dan folder narasi/ dari repo (git rm) sebelum commit video, supaya repo tidak membengkak.
 6. Saat createPost di Buffer pakai metadata.tiktok.isAiGenerated = true (suara AI wajib diberi label oleh TikTok).
