@@ -6,7 +6,7 @@
    "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
   {"type":"area","tag":"KALAU ADA YANG MINTA UANG","title":"Diminta imbalan?","hl":["IMBALAN?"],
    "rows":[["✓","Semua layanan RASA gratis"],["✗","Memberi uang atau imbalan kepada tim dilarang"],["✓","Laporkan bila ada yang meminta"]],
-   "note":"Aturan ini berlaku untuk semua pengguna, termasuk tim.","icon":"shield"},
+   "note":"Tertulis di menu Aturan & sanksi RASA, berlaku untuk semua pengguna.","icon":"shield"},
   {"type":"phone","tag":"PERTANYAAN 2","side":"left","phone":"aturan.png","crop":28,"title":"Boleh lapor asal-asalan?","hl":["ASAL-ASALAN?"],
    "points":[["Laporan palsu","Akun diblokir"],["Pakai data orang lain","Akun diblokir, data dihapus"],["Kasar atau mengancam tim","Peringatan, lalu ditangguhkan bila berulang"]],
    "caption":"Tampilan aplikasi versi uji coba (mode demo)"},
