@@ -26,7 +26,11 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 11 | 2026-12-24 19:00 | RASA Bisa Dipakai Siapa Saja? | Siapa yang bisa pakai: warga ber-KTP/KK Kota Binjai semua layanan (KK berawalan 1275), pendatang yang tinggal di Kota Binjai akses terbatas (pindah ke Binjai, lampu jalan, pelayanan publik, janji temu; wajib foto KTP, surat domisili opsional), luar Kota Binjai tidak dilayani, dibuka bertahap per kecamatan & diumumkan di akun ini | BUFFER 6b2c6d2df4651c6202c6475a (VIDEO 'semangat', 24 dtk; layar demo form daftar warga & pendatang, tanpa layar login) |
 
-Berikutnya: Part 12 — "Tanya RASA" (jawab pertanyaan warga dari komentar seri, tanpa link/tanggal) atau "Di balik layar RASA", bergantian.
+| 12 | 2026-12-25 19:00 | RASA Bayar Nggak, Sih? (Tanya RASA #1) | 3 pertanyaan: gratis & bukan layanan resmi pemerintah, laporan diteruskan ke dinas terkait, darurat tetap 112/119 (kartu Tentang RASA); memberi uang/imbalan ke tim dilarang, laporkan bila ada yang meminta; aturan & sanksi (laporan palsu diblokir, pakai data orang lain diblokir & data dihapus, kasar/mengancam tim → peringatan lalu ditangguhkan); kapan dipakai: uji coba, diumumkan di akun ini, waspadai pesan berantai | BUFFER 6b2dbe999150bd720a0c122d (VIDEO 'semangat', 27 dtk; layar demo beranda, Aturan & sanksi, kartu Tentang RASA — kartu WA & lencana disembunyikan sebelum screenshot) |
+
+Berikutnya: Part 13 — "Di balik layar RASA" (proses uji coba/cara kerja tim, tanpa menu internal), lalu Tanya RASA #2 dari komentar Part 12 bila ada. (Part 12 tidak memakai komentar warga karena belum ada pertanyaan RASA di komentar.)
+SELESAI: Part 12 — Tanya RASA #1 (gratis, bukan layanan pemerintah, aturan & sanksi, kapan dipakai).
+LAMA — Berikutnya: Part 12 — "Tanya RASA" (jawab pertanyaan warga dari komentar seri, tanpa link/tanggal) atau "Di balik layar RASA", bergantian.
 SELESAI: Part 11 — Siapa yang bisa pakai.
 SELESAI: Part 10 — Data warga dijaga.
 SELESAI: Part 9 — Relawan RASA.
