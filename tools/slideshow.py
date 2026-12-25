@@ -10,6 +10,8 @@ Pemakaian:
          tenang (pad + piano pelan 72 bpm)            -> cocok untuk topik serius/empati
   Default durasi: slide 1 = 3.5 dtk (hook), slide lain = 5 dtk (cukup untuk membaca teks padat di HP).
   Slide yang sangat padat boleh diberi durasi lebih panjang lewat file <folder>/durasi.json: {"3": 6.5, "5": 6}.
+NARASI (baru, 25 Des 2026): bila ada <folder>/narasi/n1.wav ... nN.wav (WAV mono 16-bit, satu berkas per slide),
+  durasi slide otomatis mengikuti suara dan musik dikecilkan di belakang narator. Cara membuat suaranya: tools/NARASI.md.
 Hasil: 1080x1920, 30fps, H.264 + AAC, faststart. Cek 2-3 frame (ffmpeg -ss) dengan Read sebelum posting.
 """
 import json, os, subprocess, sys, wave
@@ -108,6 +110,25 @@ def music(style, dur):
     return out / (np.abs(out).max() + 1e-9) * 0.8
 
 
+def baca_wav(p):
+    with wave.open(p) as w:
+        assert w.getnchannels() == 1 and w.getsampwidth() == 2, p
+        sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+    keras = np.where(np.abs(x) > 0.02)[0]  # buang hening di awal/akhir
+    if len(keras): x = x[max(0, keras[0] - sr // 20):keras[-1] + sr // 8]
+    n = int(len(x) * SR / sr)
+    return np.interp(np.arange(n) * sr / SR, np.arange(len(x)), x)
+
+
+def campur(musik, suara, mulai):
+    v = np.zeros(len(musik))
+    for x, t in zip(suara, mulai): put(v, x * 0.12 / (np.sqrt((x ** 2).mean()) + 1e-9), t)
+    k = int(0.25 * SR)
+    aktif = np.convolve(np.pad((np.abs(v) > 0.01).astype(float), (k, k)), np.ones(k) / k, "same")[k:-k]
+    out = np.tanh(v * 1.2) + musik * (0.30 - 0.20 * np.minimum(1, aktif * 2))
+    return out / np.abs(out).max() * 0.92
+
+
 def main():
     folder, outp = sys.argv[1], sys.argv[2]
     style = sys.argv[3] if len(sys.argv) > 3 else "chill"
@@ -119,8 +140,17 @@ def main():
     if os.path.exists(os.path.join(folder, "durasi.json")):
         extra = {int(k): float(v) for k, v in json.load(open(os.path.join(folder, "durasi.json"))).items()}
     durs = [extra.get(i + 1, d1 if i == 0 else dn) for i in range(len(slides))]
+    suara, mulai = [], []
+    if os.path.isdir(os.path.join(folder, "narasi")):
+        suara = [baca_wav(os.path.join(folder, "narasi", f"n{i + 1}.wav")) for i in range(len(slides))]
+        t = 0.0
+        for i, x in enumerate(suara):
+            jeda = 0.15 if i == 0 else XF  # mulai bicara setelah transisi selesai
+            durs[i] = max(3.0, round((jeda + len(x) / SR + 0.25 + (XF if i < len(suara) - 1 else 1.2)) * FPS) / FPS)
+            mulai.append(t + jeda); t += durs[i] - XF
     total = sum(durs) - XF * (len(slides) - 1)
     a = music(style, total)
+    if suara: a = campur(a, suara, mulai)
     wav = outp + ".wav"
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
