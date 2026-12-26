@@ -39,3 +39,7 @@ r, e = proxy_execute("PUT", "https://api.github.com/repos/rumahaspirasiarridhanp
 
 Bila satu slide tetap gagal setelah model cadangan dicoba: hapus folder narasi/, buat video musik saja, tetap tayang tepat waktu,
 dan sebutkan di laporan. Narasi tidak boleh membuat posting terlambat.
+
+## Catatan 26 Des 2026
+- `gemini-3.8-flash-lite-tts` pagi ini 503 "high demand" lalu 429 batas PER MENIT (3 permintaan/menit/model): rekam() dengan 3 grup paralel + rekam ulang per slide langsung menabrak batas itu. Satu percobaan gagal = 11 permintaan terbuang.
+- `gemini-3.1-flash-tts-preview` berhasil (Konten 1: 8 slide per=4 → 3 permintaan + 1 ulang; Konten 2: 5 slide per=3 → 2 permintaan). Saran: pakai per=4 untuk 7–9 slide, dan bila 503 pindah model, jangan diulang terus.
