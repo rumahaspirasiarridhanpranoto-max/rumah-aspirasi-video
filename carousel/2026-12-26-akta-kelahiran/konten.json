@@ -1,0 +1,134 @@
+{
+ "seed": 1226,
+ "series": "TIPS SABTU",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "ANAK BARU LAHIR ATAU BELUM PUNYA AKTA?",
+   "title": "Akta Anak Belum Diurus Juga?",
+   "hl": "Belum|Diurus",
+   "sub": "Batas waktu, berkas, dan jalan keluar kalau ada surat yang tidak punya.",
+   "cardtitle": "AKTA KELAHIRAN",
+   "stamp": "Rp0",
+   "card": [
+    "SEGERA DILAPORKAN",
+    "DITUNDA?"
+   ],
+   "cardrows": [
+    [
+     "BATAS",
+     "60 hari"
+    ],
+    [
+     "BIAYA",
+     "Rp0"
+    ]
+   ],
+   "stampdy": -300,
+   "stampdx": 40
+  },
+  {
+   "type": "doc",
+   "no": "01",
+   "title": "Batasnya 60 hari sejak lahir",
+   "hl": "60 hari",
+   "big": "60 HARI",
+   "body": "Kelahiran dilaporkan ke Dukcapil paling lambat 60 hari sejak anak lahir. Lewat dari itu tetap bisa dicatat, tapi dianggap terlambat dan biasanya perlu dokumen atau verifikasi tambahan.",
+   "stamp": "JANGAN TUNDA",
+   "source": "UU 24/2013; Antara (27/8/2025); detik (31/3/2026)"
+  },
+  {
+   "type": "checklist",
+   "title": "Berkas yang disiapkan",
+   "hl": "Berkas",
+   "items": [
+    "Formulir F-2.01 (ada di Dukcapil)",
+    "Surat keterangan lahir dari RS, puskesmas, dokter, atau bidan (lahir di rumah: dari lurah)",
+    "Buku nikah atau akta perkawinan orang tua",
+    "Kartu Keluarga tempat anak didaftarkan"
+   ],
+   "foot": "Kalau mengurus online, foto atau pindai berkas ASLI, bukan fotokopi.",
+   "source": "Ditjen Dukcapil Kemendagri; Antara (27/8/2025)"
+  },
+  {
+   "type": "doc",
+   "no": "02",
+   "title": "Tidak punya surat keterangan lahir?",
+   "hl": "surat keterangan lahir?",
+   "big": "SPTJM + 2 saksi",
+   "body": "Bisa diganti Surat Pernyataan Tanggung Jawab Mutlak (SPTJM) kebenaran data kelahiran, formulir F-2.03, dengan dua orang saksi.",
+   "source": "Ditjen Dukcapil Kemendagri; Antara (27/8/2025)"
+  },
+  {
+   "type": "doc",
+   "no": "03",
+   "title": "Buku nikah belum ada?",
+   "hl": "Buku nikah",
+   "big": "SPTJM pasangan",
+   "body": "Bisa dibuat SPTJM kebenaran sebagai pasangan suami istri, formulir F-2.04, juga dengan dua orang saksi. Hal yang belum jelas, tanyakan langsung ke petugas Dukcapil.",
+   "source": "Ditjen Dukcapil Kemendagri; Antara (27/8/2025)"
+  },
+  {
+   "type": "receipt",
+   "title": "Biaya akta kelahiran: berapa?",
+   "sub": "tarif resmi",
+   "head": [
+    "",
+    "",
+    ""
+   ],
+   "rows": [
+    [
+     "Pencatatan kelahiran",
+     "",
+     "Rp0",
+     "green"
+    ],
+    [
+     "Kutipan akta",
+     "",
+     "Rp0",
+     "green"
+    ],
+    [
+     "Fotokopi & ongkos",
+     "",
+     "milik sendiri",
+     ""
+    ]
+   ],
+   "total": [
+    "BIAYA DUKCAPIL",
+    "",
+    "Rp0"
+   ],
+   "note": "Pengurusan dan penerbitan dokumen kependudukan tidak dipungut biaya. Kalau ada yang minta bayar, minta rincian dan dasar aturannya.",
+   "stamp": "GRATIS",
+   "source": "UU 24/2013 Pasal 79A; Antara (27/8/2025)"
+  },
+  {
+   "type": "compare",
+   "title": "Kenapa jangan ditunda?",
+   "hl": "ditunda?",
+   "bad": [
+    "DITUNDA",
+    "Baru diurus saat mau daftar sekolah. Berkas tambahan, verifikasi, dan antre di waktu yang mepet."
+   ],
+   "good": [
+    "SEGERA",
+    "Diurus dalam 60 hari selagi surat dari tempat lahir masih lengkap. Akta siap sebelum dibutuhkan."
+   ],
+   "source": "detik (31/3/2026)"
+  },
+  {
+   "type": "closing",
+   "title": "Anakmu sudah punya akta kelahiran?",
+   "options": [
+    "A Sudah, diurus segera",
+    "B Sudah, tapi telat",
+    "C Belum, bingung berkasnya"
+   ],
+   "cta": "Jawab A/B/C di komentar. Simpan dan kirim ke grup keluarga yang baru punya bayi."
+  }
+ ]
+}
