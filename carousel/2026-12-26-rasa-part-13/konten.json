@@ -1,0 +1,95 @@
+{
+ "seed": 11261,
+ "part": 13,
+ "video": true,
+ "assets": "carousel/2026-12-26-rasa-part-13/assets",
+ "slides": [
+  {
+   "type": "hook",
+   "title": "Di balik layar: siapa yang bekerja?",
+   "hl": [
+    "SIAPA"
+   ],
+   "sub": "RASA Part 13: cara kerja tim di balik aplikasi untuk warga Kota Binjai.",
+   "phone": "home.png"
+  },
+  {
+   "type": "text",
+   "tag": "MASA UJI COBA",
+   "title": "Berlatih dulu, baru melayani",
+   "hl": [
+    "BERLATIH"
+   ],
+   "body": "Sebelum dipakai warga, tim dan relawan berlatih memakai RASA dengan data contoh, bukan data warga asli.",
+   "bullets": [
+    "Alur yang kurang pas terus diperbaiki selama uji coba",
+    "Kabar peluncuran diumumkan di akun ini"
+   ],
+   "icon": "clock"
+  },
+  {
+   "type": "steps",
+   "tag": "CARA KERJA TIM",
+   "title": "Setiap tugas tercatat",
+   "hl": [
+    "TERCATAT"
+   ],
+   "steps": [
+    [
+     "Tugas diberikan",
+     "Jelas siapa yang mengerjakan"
+    ],
+    [
+     "Ada batas waktu",
+     "Tugas yang lewat batas ditandai"
+    ],
+    [
+     "Dikerjakan & dilaporkan",
+     "Belum sesuai? Dikembalikan untuk diperbaiki"
+    ],
+    [
+     "Selesai dengan bukti",
+     "Wajib foto bukti & catatan hasil"
+    ]
+   ]
+  },
+  {
+   "type": "area",
+   "tag": "JUJUR SAJA",
+   "title": "Yang bisa & tidak bisa",
+   "hl": [
+    "JUJUR"
+   ],
+   "rows": [
+    [
+     "✓",
+     "Tim dekat warga: dibagi per kelurahan"
+    ],
+    [
+     "✓",
+     "Tidak ada kata 'selesai' tanpa bukti"
+    ],
+    [
+     "✗",
+     "Tidak semua masalah langsung beres: keputusan tetap di dinas yang berwenang"
+    ]
+   ],
+   "note": "RASA membantu menyampaikan dan memantau, bukan menggantikan tugas instansi.",
+   "icon": "shield"
+  },
+  {
+   "type": "closing",
+   "title": "Apa yang paling penting dari tim RASA?",
+   "hl": [
+    "PENTING"
+   ],
+   "options": [
+    "A  Cepat merespons",
+    "B  Jujur soal kabar laporan",
+    "C  Turun langsung ke lapangan",
+    "D  Ramah ke warga"
+   ],
+   "cta": "Jawab di komentar, ya. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai."
+  }
+ ]
+}
