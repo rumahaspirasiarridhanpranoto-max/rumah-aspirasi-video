@@ -33,7 +33,11 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 13 | 2026-12-26 19:00 | Di Balik Layar: Siapa yang Bekerja? (Di balik layar #1) | Uji coba: tim & relawan berlatih dengan data contoh, alur terus diperbaiki; cara kerja tim: tugas jelas siapa pengerjanya, batas waktu (lewat batas ditandai), belum sesuai dikembalikan untuk diperbaiki, selesai wajib foto bukti & catatan hasil; tim dibagi per kelurahan; jujur: keputusan tetap di dinas berwenang (sumber: tugas.js & riwayat commit repo rasa; layar internal TIDAK ditampilkan) | BUFFER 6b2f101073b72b98a4e7742b (VIDEO 'semangat' + narasi Gemini, 55 dtk) |
 
-Berikutnya: Part 14 — Tanya RASA #2 dari komentar Part 12–13 bila ada pertanyaan; bila tidak ada, Di balik layar #2 (mis. cara relawan dilatih / cara laporan dipilah per dinas — hanya dari aplikasi demo, tanpa menu internal).
+| 14 | 2026-12-27 19:00 | Bingung Mulai dari Mana? Tanya ASRI (fitur warga: asisten otomatis) | ASRI = Asisten Rumah Aspirasi, chatbot di dalam RASA berbasis menu & kata kunci (gratis); topik: syarat KTP/KK/akta, lapor lampu jalan, ambulans, janji temu, status laporan; contoh syarat KTP (baru/hilang/rusak/ubah data, ubah data wajib ke Disdukcapil), biaya gratis & laporkan bila diminta uang; jujur: bukan pengganti tim, tidak memutuskan laporan (sumber: asri.js & layar demo; nomor WA ASRI SENGAJA tidak ditampilkan) | BUFFER 6b30624ab240e18b87304558 (VIDEO 'semangat' + narasi Gemini, 64 dtk) |
+
+Berikutnya: Part 15 — Tanya RASA #2 bila ada pertanyaan warga di komentar Part 12–14; bila tidak, Di balik layar #2 (mis. cara laporan diperiksa tim sebelum diteruskan / cara relawan dilatih — hanya dari aplikasi demo, tanpa menu internal).
+SELESAI: Part 14 — Tanya ASRI (asisten otomatis).
+LAMA — Berikutnya: Part 14 — Tanya RASA #2 dari komentar Part 12–13 bila ada pertanyaan; bila tidak ada, Di balik layar #2 (mis. cara relawan dilatih / cara laporan dipilah per dinas — hanya dari aplikasi demo, tanpa menu internal).
 SELESAI: Part 13 — Di balik layar #1 (uji coba & tugas tim tercatat).
 LAMA — Berikutnya: Part 13 — "Di balik layar RASA" (proses uji coba/cara kerja tim, tanpa menu internal), lalu Tanya RASA #2 dari komentar Part 12 bila ada. (Part 12 tidak memakai komentar warga karena belum ada pertanyaan RASA di komentar.)
 SELESAI: Part 12 — Tanya RASA #1 (gratis, bukan layanan pemerintah, aturan & sanksi, kapan dipakai).

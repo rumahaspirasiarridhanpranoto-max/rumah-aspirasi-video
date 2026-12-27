@@ -104,3 +104,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 
 ## 26 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - Tidak ada balasan: Windsor tidak mencatat komentar baru 24–26 Des.
+
+## 27 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- 7723720758409773844 (@mrkuy25, video aspal mengembang 7723575922950933766): 'jln gunung Sinabung belum di aspal juga' → dicatat, minta info kelurahan/patokan ruas & foto agar bisa disampaikan ke dinas terkait. Balasan 7723757933405750037.
+- Tidak dibalas (dukungan/emoji): 7723579335152272129 (@dedi3178), 7723642671975842561 (@dejavu_scrp).
