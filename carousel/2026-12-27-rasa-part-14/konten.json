@@ -1,0 +1,18 @@
+{"seed": 11270, "part": 14, "video": true, "assets": "carousel/2026-12-27-rasa-part-14/assets",
+ "slides": [
+  {"type":"hook","title":"Bingung mulai dari mana? Tanya ASRI","hl":["ASRI"],"sub":"RASA Part 14: kenalan dengan ASRI, asisten di dalam aplikasi RASA untuk warga Kota Binjai.","phone":"home.png"},
+  {"type":"phone","tag":"APA ITU ASRI?","side":"right","phone":"asri0.png","crop":28,"title":"Asisten otomatis di dalam RASA","hl":["ASISTEN"],
+   "points":[["ASRI = Asisten Rumah Aspirasi","Ketik pertanyaan atau pilih topik"],["Topik siap pakai","Syarat KTP, lampu jalan, ambulans, janji temu, status laporan"],["Gratis","Bekerja dengan menu & kata kunci"]],
+   "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type":"phone","tag":"CONTOH 1","side":"left","phone":"asri_ktp.png","crop":28,"title":"Tanya syarat dokumen","hl":["SYARAT"],
+   "points":[["Ketik 'syarat KTP'","Muncul syarat untuk KTP baru, hilang, rusak, dan ubah data"],["Ubah data","Tetap wajib datang langsung ke Disdukcapil"],["Langsung ajukan","Ada tombol untuk mulai mengajukan"]],
+   "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type":"phone","tag":"CONTOH 2","side":"right","phone":"asri_biaya.png","crop":28,"title":"Tanya biaya & cara lapor","hl":["BIAYA"],
+   "points":[["Semua layanan gratis","Ada yang minta uang atas nama Rumah Aspirasi? Laporkan"],["Lampu jalan mati","1 foto lampu & tiang, alamat, titik lokasi"]],
+   "caption":"Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type":"area","tag":"JUJUR SOAL ASRI","title":"ASRI bukan pengganti tim","hl":["BUKAN"],
+   "rows":[["✓","Menjawab pertanyaan umum lebih cepat"],["✗","Tidak memutuskan laporanmu"],["✓","Yang belum dimengerti diarahkan ke tim Rumah Aspirasi"]],
+   "note":"Laporan tetap diperiksa tim dan diteruskan ke dinas yang berwenang.","icon":"chat"},
+  {"type":"closing","title":"Mau tanya apa ke ASRI duluan?","hl":["ASRI"],"options":["A  Syarat dokumen","B  Cara melapor","C  Ambulans gratis","D  Janji temu"],
+   "cta":"Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai."}
+ ]}

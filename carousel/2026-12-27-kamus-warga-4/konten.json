@@ -1,0 +1,139 @@
+{
+ "style": "kamus",
+ "seed": 1227,
+ "video": true,
+ "series": "KAMUS WARGA 60 DETIK",
+ "part": "PART 4",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Uang pusat yang mengalir ke daerah",
+   "title": "DAU, DAK, DBH: uang kota dari mana?",
+   "words": [
+    "DAU",
+    "DAK",
+    "DBH"
+   ],
+   "sub": "Ada tebakan di tengah video. Tonton sampai akhir!"
+  },
+  {
+   "type": "entry",
+   "letter": "T",
+   "word": "TKD",
+   "syll": "Transfer ke Daerah",
+   "cls": "",
+   "icon": "wallet",
+   "defs": [
+    "Dana yang bersumber dari APBN dan merupakan bagian dari belanja negara, dialokasikan untuk dikelola daerah.",
+    "Jenisnya antara lain DAU, DAK, dan DBH."
+   ],
+   "warga": "Kiriman uang dari pusat ke kas daerah.",
+   "source": "Sumber: UU 1/2022 (HKPD) Pasal 1 & Pasal 106"
+  },
+  {
+   "type": "trio",
+   "title": "Tiga nama yang paling sering disebut",
+   "rows": [
+    [
+     "1",
+     "DAU",
+     "Dana Alokasi Umum: memperkecil jurang kemampuan keuangan antar-daerah"
+    ],
+    [
+     "2",
+     "DAK",
+     "Dana Alokasi Khusus: untuk program atau kegiatan tertentu yang sudah ditentukan"
+    ],
+    [
+     "3",
+     "DBH",
+     "Dana Bagi Hasil: dibagi berdasarkan persentase pendapatan tertentu dalam APBN"
+    ]
+   ],
+   "source": "Sumber: UU 1/2022 (HKPD); DDTCNews 3/9/2025"
+  },
+  {
+   "type": "quiz",
+   "title": "Dana dari pusat yang peruntukannya sudah ditentukan disebut...",
+   "options": [
+    [
+     "A",
+     "DAU"
+    ],
+    [
+     "B",
+     "DAK"
+    ],
+    [
+     "C",
+     "DBH"
+    ]
+   ],
+   "hint": "Pause, tebak dulu! Jawabannya sebentar lagi."
+  },
+  {
+   "type": "compare",
+   "title": "Jawaban: B, DAK",
+   "wrong": "Semua uang dari pusat bebas dipakai untuk apa saja.",
+   "right": "DAK sudah ada peruntukannya, jadi tidak bisa dipindah ke kegiatan lain sesuka hati.",
+   "body": "Makanya satu jenis dana tidak otomatis bisa menutup kebutuhan lain.",
+   "source": "Sumber: UU 1/2022 (HKPD); DDTCNews 3/9/2025"
+  },
+  {
+   "type": "equation",
+   "title": "Berapa besar TKD tahun 2027?",
+   "terms": [
+    [
+     "",
+     "Perkiraan 2026",
+     "Rp696,9 T"
+    ],
+    [
+     "+",
+     "Naik sekitar",
+     "5,5%"
+    ],
+    [
+     "=",
+     "TKD 2027",
+     "Rp735 T"
+    ]
+   ],
+   "body": "Total untuk seluruh daerah di Indonesia.",
+   "source": "Sumber: DDTCNews 16/8/2026; Ortax 25/9/2026"
+  },
+  {
+   "type": "trio",
+   "title": "Kenapa warga perlu tahu?",
+   "rows": [
+    [
+     "1",
+     "Pembangunan di kotamu",
+     "sebagian bisa dibiayai dana dari pusat, bukan hanya pendapatan daerah"
+    ],
+    [
+     "2",
+     "Tiap dana punya aturan",
+     "tidak semuanya bebas dipakai, ada yang sudah ditentukan peruntukannya"
+    ],
+    [
+     "3",
+     "Boleh bertanya",
+     "kegiatan ini dibiayai dana apa? Tanyakan lewat kanal resmi"
+    ]
+   ],
+   "body": "Bertanya soal anggaran itu hak warga, bukan menuduh."
+  },
+  {
+   "type": "closing",
+   "title": "Di lingkunganmu, apa yang paling butuh dana?",
+   "items": [
+    "A  Jalan & drainase",
+    "B  Sekolah",
+    "C  Puskesmas",
+    "D  Lampu jalan"
+   ],
+   "cta": "Tulis A/B/C/D + kelurahanmu. Follow untuk Kamus Warga Part 5!"
+  }
+ ]
+}
