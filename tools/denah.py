@@ -22,6 +22,8 @@ konten.json:
     {"type": "closing", "tag": "...", "title": "...", "hl": [...], "options": ["A ...", "B ..."], "cta": "..."}
   ]
 }
+Cover opsi "road": ["TITIK 1", ...] menggambar denah ruas jalan dengan titik kerusakan (pengganti bidang tanah).
+Opsi "video": true di konten.json (28 Des 2026): label "geser >>" diganti "simak >>" untuk video slideshow.
 Setiap slide wajib dicek dengan Read (preview.jpg + slide yang padat).
 """
 import json, math, os, random, sys
@@ -100,7 +102,7 @@ def titleblock(d, meta, i, n):
     d.text((x0 + 18, y0 + 102), "dari warga ke kebijakan", font=F(MONO, 26), fill=LINE)
     d.text((c1 + 14, y0 + 10), "TANGGAL", font=fs, fill=CYAN); d.text((c1 + 14, y0 + 36), meta.get("tanggal", ""), font=fb, fill=WHITE)
     d.text((c2 + 14, y0 + 10), "LEMBAR", font=fs, fill=CYAN); d.text((c2 + 14, y0 + 36), f"{i:02d} / {n:02d}", font=fb, fill=WHITE)
-    nx = "geser >>" if i < n else "selesai"
+    nx = ("simak >>" if meta.get("video") else "geser >>") if i < n else "selesai"
     d.text((c1 + 14, y0 + 92), "SKALA 1:1 · WARGA", font=fs, fill=LINE)
     d.text((c2 + 14, y0 + 88), nx, font=F(MONOB, 34), fill=YEL)
 
@@ -178,13 +180,40 @@ def check(d, x, y, s=34, col=YEL):
     d.line([(x + 7, y + s / 2), (x + s / 2 - 2, y + s - 8), (x + s - 5, y + 6)], fill=col, width=5)
 
 
+def road(d, rnd, labels):
+    """Denah ruas jalan miring dengan marka & titik kerusakan (label = daftar nama titik, maks 4)."""
+    import math as _m
+    x0, y0, x1, y1 = 260, 700, 960, 400   # sumbu jalan
+    ang = _m.atan2(y1 - y0, x1 - x0); nx, ny = -_m.sin(ang), _m.cos(ang); hw = 70
+    poly = [(x0 + nx * hw, y0 + ny * hw), (x1 + nx * hw, y1 + ny * hw), (x1 - nx * hw, y1 - ny * hw), (x0 - nx * hw, y0 - ny * hw)]
+    d.polygon(poly, outline=LINE, fill=(20, 55, 120))
+    L = _m.hypot(x1 - x0, y1 - y0)
+    for t in range(0, int(L), 60):
+        a, b = t / L, min(1, (t + 32) / L)
+        d.line([(x0 + (x1 - x0) * a, y0 + (y1 - y0) * a), (x0 + (x1 - x0) * b, y0 + (y1 - y0) * b)], fill=WHITE, width=5)
+    f = F(MONOB, 26)
+    for k, lab in enumerate(labels[:4]):
+        a = (k + 0.6) / (len(labels[:4]) + 0.2); side = 1 if k % 2 else -1
+        cx = x0 + (x1 - x0) * a + nx * 30 * side; cy = y0 + (y1 - y0) * a + ny * 30 * side
+        rx, ry = rnd.randint(22, 32), rnd.randint(14, 20)
+        d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=YEL, width=4)
+        lx, ly = cx + nx * 120 * side, cy + ny * 120 * side
+        d.line([(cx, cy), (lx, ly)], fill=YEL, width=2)
+        tw = d.textlength(lab, font=f); tx = min(max(lx - tw / 2, 60), W - 60 - tw)
+        d.rectangle((tx - 8, ly - 4 if side > 0 else ly - 34, tx + tw + 8, ly + 30 if side > 0 else ly), fill=BG2, outline=YEL, width=2)
+        d.text((tx, ly if side > 0 else ly - 32), lab, font=f, fill=YEL)
+
+
 # ---------------------------------------------------------------- slide
 def s_cover(base, d, sl, meta, i, n, rnd):
     d.text((M, 170), meta.get("rubrik", ""), font=F(MONOB, 34), fill=CYAN)
     y = tag(d, M, 226, sl.get("kicker", ""))
-    pts = parcel(d, (230, 380, 850, 760), rnd)
-    dim(d, pts[0][0], 360, pts[1][0], 360, "12,00 m", off=0)
-    dim(d, 870, pts[1][1], 870, pts[2][1], "20,00 m", off=0)
+    if sl.get("road"):  # denah ruas jalan: badan jalan, marka putus-putus, titik kerusakan bertanda
+        road(d, rnd, sl["road"])
+    else:
+        pts = parcel(d, (230, 380, 850, 760), rnd)
+        dim(d, pts[0][0], 360, pts[1][0], 360, "12,00 m", off=0)
+        dim(d, 870, pts[1][1], 870, pts[2][1], "20,00 m", off=0)
     compass(d, 150, 520)
     y = headline(d, M, 830, sl["title"], sl.get("hl"), W - 2 * M, 136, 90, 4)
     y = para(d, M, y + 24, sl.get("sub", ""), 42, LINE)
@@ -193,7 +222,7 @@ def s_cover(base, d, sl, meta, i, n, rnd):
 def s_point(base, d, sl, meta, i, n, rnd):
     y = tag(d, M, 170, sl.get("tag", ""))
     if sl.get("num"):
-        f = F(ANTON, 300); d.text((W - M - d.textlength(sl["num"], font=f), H - 640), sl["num"], font=f, fill=(40, 80, 150))
+        f = F(ANTON, 300); d.text((W - M - d.textlength(sl["num"], font=f), H - 780), sl["num"], font=f, fill=(40, 80, 150))
     y = headline(d, M, y + 40, sl["title"], sl.get("hl"), W - 2 * M - 40, 112, 70, 3)
     d.line([(M, y + 14), (M + 220, y + 14)], fill=YEL, width=6)
     y = para(d, M, y + 46, sl.get("body", ""), 44)
@@ -295,7 +324,7 @@ KIND = {"cover": s_cover, "point": s_point, "cost": s_cost, "split": s_split, "c
 
 def main(cfg_path, out):
     cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True)
-    rnd = random.Random(cfg.get("seed", 1)); meta = {k: cfg.get(k, "") for k in ("rubrik", "proyek", "tanggal")}
+    rnd = random.Random(cfg.get("seed", 1)); meta = {k: cfg.get(k, "") for k in ("rubrik", "proyek", "tanggal", "video")}
     n = len(cfg["slides"]); thumbs = []
     for i, sl in enumerate(cfg["slides"], 1):
         base = bg(rnd); d = ImageDraw.Draw(base)

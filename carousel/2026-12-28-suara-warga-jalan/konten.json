@@ -1,0 +1,32 @@
+{
+ "seed": 1228, "video": true, "rubrik": "SUARA WARGA MINGGU INI", "proyek": "JALAN KITA", "tanggal": "28 DES 2026",
+ "slides": [
+  {"type": "cover", "kicker": "20+ KOMENTAR DALAM 2 HARI", "road": ["TEUKU UMAR", "MT HARYONO", "DIPONEGORO", "G. SINABUNG"],
+   "title": "Jalan rusak dekat rumah, lapor ke siapa?", "hl": ["LAPOR", "SIAPA?"],
+   "sub": "Rangkuman suara warga di kolom komentar pekan ini, plus cara menyampaikannya lewat jalur resmi."},
+  {"type": "point", "tag": "YANG WARGA SAMPAIKAN", "num": "01", "title": "Bukan cuma satu jalan", "hl": ["SATU", "JALAN"],
+   "body": "Setelah video aspal mengembang, warga menyebut ruas lain:",
+   "chips": ["Jl. Teuku Umar: belum seminggu sudah pecah", "Jl. MT Haryono: aspal baru langsung menimpa yang lama?", "Jl. Diponegoro arah Mencirim–Tunggurono", "Jl. Gunung Sinabung: sudah dikeraskan, belum diaspal"],
+   "source": "Sumber: komentar warga 26–27 Des 2026 (belum dicek di lapangan)"},
+  {"type": "split", "tag": "DUGAAN & USUL WARGA", "title": "Warga punya dugaan, juga usul", "hl": ["DUGAAN,", "USUL"],
+   "left": ["DUGAAN WARGA", ["Bekas galian pipa", "Truk besar sering lewat", "Diaspal saat basah", "Lapisan kurang tebal"]],
+   "right": ["USUL WARGA", ["Dibeton untuk lintasan truk", "Tanam pohon kurangi debu"]],
+   "source": "Penyebab pasti hanya bisa diketahui lewat pemeriksaan teknis"},
+  {"type": "point", "tag": "PENTING DIKETAHUI", "num": "02", "title": "Setiap jalan ada penanggung jawabnya", "hl": ["PENANGGUNG", "JAWABNYA"],
+   "body": "Menurut UU Jalan, status jalan menentukan siapa yang mengurus:",
+   "chips": ["Jalan nasional: Pemerintah Pusat", "Jalan provinsi: Pemerintah Provinsi", "Jalan kota: Pemerintah Kota"],
+   "box": "Contoh: Kelurahan Lalang masuk Kota Medan, jadi laporannya ke Pemko Medan.",
+   "source": "Sumber: UU 2/2022 Ps 9, 14, 15, 16; BPS Medan Sunggal Dalam Angka 2025"},
+  {"type": "quiz", "tag": "TEBAK DULU", "title": "Laporan mana yang lebih cepat dicek?", "hl": ["LEBIH", "CEPAT"],
+   "options": ["A  \"Jalan di Binjai hancur semua!\"", "B  \"Jl. Teuku Umar dekat simpang, lubang ±1 meter, foto terlampir\""],
+   "answer": "B", "explain": "Petugas butuh titik yang jelas supaya bisa langsung dicek.",
+   "steps": ["Nama jalan + kelurahan", "Patokan terdekat", "Foto dekat & jauh", "Kapan mulai rusak"], "source": ""},
+  {"type": "checklist", "tag": "JALUR RESMI", "title": "Sampaikan lewat jalur ini", "hl": ["JALUR"],
+   "items": ["Dinas PUTR Kota Binjai, untuk jalan kota", "SP4N-LAPOR! di lapor.go.id", "Musrenbang kelurahan, untuk usulan perbaikan", "Komentar di akun ini: kami catat & teruskan ke dinas terkait"],
+   "note": "Sampaikan faktanya, hindari tuduhan. Laporan yang rapi lebih mudah ditindaklanjuti.",
+   "source": "Sumber: lapor.go.id"},
+  {"type": "closing", "tag": "GILIRANMU", "title": "Di gangmu, masalahnya apa?", "hl": ["GANGMU"],
+   "options": ["A  Jalan berlubang", "B  Belum diaspal", "C  Genangan / parit", "D  Debu & truk"],
+   "cta": "Tulis huruf + nama jalan & kelurahan. Follow untuk Suara Warga pekan depan."}
+ ]
+}
