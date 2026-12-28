@@ -35,7 +35,11 @@ Gaya seri: tools/rasa_mockup.py (layar MODE DEMO; jangan pakai layar login karen
 
 | 14 | 2026-12-27 19:00 | Bingung Mulai dari Mana? Tanya ASRI (fitur warga: asisten otomatis) | ASRI = Asisten Rumah Aspirasi, chatbot di dalam RASA berbasis menu & kata kunci (gratis); topik: syarat KTP/KK/akta, lapor lampu jalan, ambulans, janji temu, status laporan; contoh syarat KTP (baru/hilang/rusak/ubah data, ubah data wajib ke Disdukcapil), biaya gratis & laporkan bila diminta uang; jujur: bukan pengganti tim, tidak memutuskan laporan (sumber: asri.js & layar demo; nomor WA ASRI SENGAJA tidak ditampilkan) | BUFFER 6b30624ab240e18b87304558 (VIDEO 'semangat' + narasi Gemini, 64 dtk) |
 
-Berikutnya: Part 15 — Tanya RASA #2 bila ada pertanyaan warga di komentar Part 12–14; bila tidak, Di balik layar #2 (mis. cara laporan diperiksa tim sebelum diteruskan / cara relawan dilatih — hanya dari aplikasi demo, tanpa menu internal).
+| 15 | 2026-12-28 19:00 | Laporan Dikirim, Lalu Diapakan? (Di balik layar #2) | Laporan diperiksa tim dulu (foto, lokasi, wilayah Kota Binjai, dinas berwenang); bila kurang: status Berkas kurang + catatan tim + unggah berkas tambahan + diperiksa ulang; bila lengkap: diteruskan ke dinas (contoh lampu jalan → Dinas Perkim), tahap bertanggal; bila tidak bisa: Tidak dapat ditindaklanjuti + alasan (contoh lokasi di luar Kota Binjai) (sumber: index.html ST/STL/vPerbarui & layar demo; laporan & catatan contoh disuntik ke mode demo; kartu nomor WA dihapus sebelum screenshot) | BUFFER 6b31b372cd21efd262d1f5d8 (VIDEO 'semangat' + narasi Gemini, 61 dtk) |
+
+Berikutnya: Part 16 — Tanya RASA #2 bila ada pertanyaan warga di komentar Part 12–15; bila tidak, Di balik layar #3 (mis. cara relawan dilatih — hanya dari aplikasi demo, tanpa menu internal). Fitur baru di repo (lapor lewat WA, kabar duka) BELUM dibahas: perlu izin pemilik karena menyangkut nomor WA/santunan.
+SELESAI: Part 15 — Di balik layar #2 (laporan diperiksa dulu).
+LAMA — Berikutnya: Part 15 — Tanya RASA #2 bila ada pertanyaan warga di komentar Part 12–14; bila tidak, Di balik layar #2 (mis. cara laporan diperiksa tim sebelum diteruskan / cara relawan dilatih — hanya dari aplikasi demo, tanpa menu internal).
 SELESAI: Part 14 — Tanya ASRI (asisten otomatis).
 LAMA — Berikutnya: Part 14 — Tanya RASA #2 dari komentar Part 12–13 bila ada pertanyaan; bila tidak ada, Di balik layar #2 (mis. cara relawan dilatih / cara laporan dipilah per dinas — hanya dari aplikasi demo, tanpa menu internal).
 SELESAI: Part 13 — Di balik layar #1 (uji coba & tugas tim tercatat).

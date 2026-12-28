@@ -108,3 +108,12 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 27 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - 7723720758409773844 (@mrkuy25, video aspal mengembang 7723575922950933766): 'jln gunung Sinabung belum di aspal juga' → dicatat, minta info kelurahan/patokan ruas & foto agar bisa disampaikan ke dinas terkait. Balasan 7723757933405750037.
 - Tidak dibalas (dukungan/emoji): 7723579335152272129 (@dedi3178), 7723642671975842561 (@dejavu_scrp).
+
+## 28 Des 2026 pagi (tugas harian, otomatis, maks 5) — semua di video aspal mengembang 7723575922950933766
+- 7723906330960003841 (@njoss1, MT Haryono aspal ditimpa tanpa pembersihan, sesuai SOP?) → yang memastikan pengawas & Dinas PUTR, titik dicatat, minta foto & patokan. Balasan 7724135620410393396.
+- 7723903484977824532 (@balqispulpi, Teuku Umar belum seminggu pecah) → dicatat, minta patokan & foto. Balasan 7724129245181985543.
+- 7723977978134299412 (@indralina30, Diponegoro simpang Mencirim–jalan baru Megawati) → dicatat. Balasan 7724127629372752647.
+- 7723947856106554164 (@rangga8.8 + pertanyaan @_tiktod1 7724009234925421333 'Kp Lalang di bawah Pemkot Binjai?') → Kampung Lalang Kec. Medan Sunggal = Kota Medan, laporan ke Pemko Medan; bila ruas di Binjai kabari. Balasan 7724131854093746996.
+- 7724026906609353478 (@ficha9799, usul jalan dibeton) → usul dicatat, jenis perkerasan lewat kajian teknis & anggaran. Balasan 7724129337658934034.
+- Tidak dibalas (untuk review pemilik): 7723860122183402292 (@putraa2188 debu/pohon/pipa PDAM), 7723871025033708340 (@63m63ng timbunan berair), 7724002548139901714 (@alpino189 bekas galian pipa?), 7723978310170493716 (@indralina30 galian pipa), 7723892709258298132 (@kita__kita4 truk tambang), 7723814319410381620 (@89wibowo diaspal saat genangan), 7723870653292479253 (@yongki.22.kiki kurang tebal), 7723794140933178132 (@mrkuy25 lanjutan Gunung Sinabung: sudah pengerasan belum diaspal). Dilewati (tag pejabat/politis/emoji): 7723888361249243924, 7723866854522897159, 7723997133049414407, 7723840603213120263.
+
