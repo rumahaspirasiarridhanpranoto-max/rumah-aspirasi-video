@@ -1,0 +1,18 @@
+{"seed": 11280, "part": 15, "video": true, "assets": "carousel/2026-12-28-rasa-part-15/assets",
+ "slides": [
+  {"type":"hook","title":"Laporan dikirim, lalu diapakan?","hl":["DIAPAKAN?"],"sub":"RASA Part 15 · Di balik layar: laporan warga Kota Binjai diperiksa tim dulu sebelum diteruskan.","phone":"daftar.png"},
+  {"type":"steps","tag":"DI BALIK LAYAR #2","title":"Diperiksa dulu, baru diteruskan","hl":["DIPERIKSA"],
+   "steps":[["Foto","Kondisi & patokan terlihat jelas?"],["Lokasi","Alamat & titik lokasi sudah tepat?"],["Wilayah","Masih di Kota Binjai?"],["Tujuan","Dinas mana yang berwenang?"]],
+   "note":"Hasilnya tercatat di halaman status."},
+  {"type":"phone","tag":"KALAU KURANG LENGKAP","side":"right","phone":"status1.png","title":"Kamu diberi tahu apa yang kurang","hl":["KURANG"],
+   "points":[["Status 'Berkas kurang'","Catatan tim menjelaskan yang perlu dilengkapi"],["Unggah berkas tambahan","Langsung dari halaman status"],["Diperiksa ulang","Tim memeriksa kembali"]],
+   "caption":"Mode demo, laporan & catatan hanya contoh"},
+  {"type":"phone","tag":"KALAU SUDAH LENGKAP","side":"left","phone":"status2.png","title":"Diteruskan ke dinas berwenang","hl":["DITERUSKAN"],
+   "points":[["Contoh","Lampu jalan mati ke Dinas Perkim"],["Setiap tahap bertanggal","Kamu tahu laporanmu sudah sampai mana"]],
+   "caption":"Mode demo, laporan & catatan hanya contoh"},
+  {"type":"phone","tag":"KALAU TIDAK BISA","side":"right","phone":"status3.png","title":"Alasannya tetap ditulis","hl":["ALASANNYA"],
+   "points":[["'Tidak dapat ditindaklanjuti'","Selalu disertai catatan dari tim"],["Contoh","Lokasi di luar Kota Binjai"],["Jujur sejak awal","Tidak digantung tanpa kabar"]],
+   "caption":"Mode demo, laporan & catatan hanya contoh"},
+  {"type":"closing","title":"Apa yang paling sering bikin laporan tertunda?","hl":["TERTUNDA?"],"options":["A  Foto kurang jelas","B  Alamat tidak lengkap","C  Bingung ke dinas mana","D  Tidak ada kabar"],
+   "cta":"Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai."}
+ ]}
