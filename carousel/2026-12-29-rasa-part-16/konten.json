@@ -1,0 +1,28 @@
+{
+ "seed": 16229, "part": 16, "video": true,
+ "assets": "carousel/2026-12-29-rasa-part-16/assets",
+ "slides": [
+  {"type": "hook", "title": "Lupa PIN? Akunmu tetap aman", "hl": ["AMAN"],
+   "sub": "Tanya RASA #2: keamanan akun, khusus untuk warga Kota Binjai.", "phone": "kunci.png", "crop": 28},
+  {"type": "phone", "tag": "TERKUNCI OTOMATIS", "side": "right", "phone": "kunci.png", "crop": 28,
+   "title": "HP ditinggal? RASA terkunci sendiri", "hl": ["TERKUNCI"],
+   "points": [["Tidak aktif 5 menit", "Aplikasi langsung terkunci"], ["Buka pakai PIN", "6 angka milikmu sendiri"], ["Lebih tenang", "Saat HP dipinjam orang lain"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "LUPA PIN", "side": "left", "phone": "lupa.png", "crop": 28,
+   "title": "Lupa PIN? Minta atur ulang", "hl": ["ATUR ULANG"],
+   "points": [["Isi nomor & NIK", "Yang terdaftar di akunmu"], ["Tim memastikan", "Benar kamu pemiliknya"], ["PIN sementara", "Lalu buat PIN baru"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "steps", "tag": "ALURNYA", "title": "Dari lupa sampai masuk lagi", "hl": ["MASUK LAGI"],
+   "steps": [["Kirim permintaan", "Isi nomor terdaftar & NIK"], ["Tim menghubungimu", "Memastikan itu benar kamu"], ["Dapat PIN sementara", "Dipakai untuk masuk"], ["Buat PIN baru", "Diminta saat masuk"]]},
+  {"type": "phone", "tag": "SATU KTP, SATU AKUN", "side": "right", "phone": "dipakai.png", "crop": 28,
+   "title": "NIK-mu sudah terdaftar?", "hl": ["TERDAFTAR?"],
+   "points": [["Satu identitas", "Hanya untuk satu akun"], ["Itu akunmu?", "Pakai Lupa PIN"], ["Tak pernah daftar?", "Hubungi Tim Rumah Aspirasi"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "INGAT YA", "icon": "shield", "title": "PIN itu kunci rumahmu", "hl": ["KUNCI"],
+   "rows": [["✓", "PIN hanya untuk kamu sendiri"], ["✗", "Jangan bagikan PIN ke siapa pun"], ["✓", "Lupa? Ada jalur atur ulang lewat tim"]],
+   "note": "Khusus warga Kota Binjai. RASA masih tahap uji coba."},
+  {"type": "closing", "title": "Kamu sering lupa PIN?", "hl": ["LUPA PIN?"],
+   "options": ["A Sering banget", "B Kadang-kadang", "C Hampir tidak pernah"],
+   "cta": "Tulis A/B/C di komentar. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"}
+ ]
+}
