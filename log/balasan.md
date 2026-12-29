@@ -117,3 +117,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 - 7724026906609353478 (@ficha9799, usul jalan dibeton) → usul dicatat, jenis perkerasan lewat kajian teknis & anggaran. Balasan 7724129337658934034.
 - Tidak dibalas (untuk review pemilik): 7723860122183402292 (@putraa2188 debu/pohon/pipa PDAM), 7723871025033708340 (@63m63ng timbunan berair), 7724002548139901714 (@alpino189 bekas galian pipa?), 7723978310170493716 (@indralina30 galian pipa), 7723892709258298132 (@kita__kita4 truk tambang), 7723814319410381620 (@89wibowo diaspal saat genangan), 7723870653292479253 (@yongki.22.kiki kurang tebal), 7723794140933178132 (@mrkuy25 lanjutan Gunung Sinabung: sudah pengerasan belum diaspal). Dilewati (tag pejabat/politis/emoji): 7723888361249243924, 7723866854522897159, 7723997133049414407, 7723840603213120263.
 
+
+## 29 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- 7724192639798002433 (@dhanafi4, video Suara Warga #2 jalan 7724184381790702866): 'jalan samanhudi bg simpang itu sudah rusak' → dicatat, minta patokan simpang/kelurahan & foto dekat-jauh, akan disampaikan ke dinas terkait. Balasan 7724499139996222216.
+- Windsor tidak mencatat komentar baru lain 27–29 Des.
