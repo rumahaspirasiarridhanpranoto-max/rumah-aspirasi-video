@@ -18,6 +18,9 @@ konten.json:
     {"type": "closing", "label": "JAWABAN", "answer": "...", "title": "...", "options": ["A..."], "cta": "..."}
   ]
 }
+Opsi tambahan (29 Des 2026): "video": true (stub tanpa teks "Geser", untuk slideshow bermusik),
+"kicker": teks kecil di pita kepala (bawaan "BOARDING PASS · WARGA CERDAS"), "icon": "cross" (palang kesehatan
+menggantikan pesawat, mis. tiket pindah faskes), slide versus boleh "heads": ["KURANG TEPAT", "LEBIH TEPAT"].
 Setiap slide wajib dicek dengan Read (preview.jpg): teks tidak terpotong/menumpuk.
 """
 import json, math, os, random, sys
@@ -99,6 +102,16 @@ def background(rnd):
     return im
 
 
+def icon(d, cx, cy, s, fill):
+    """Ikon kepala tiket: pesawat (bawaan) atau palang kesehatan ("icon": "cross")."""
+    if CFG.get("icon") == "cross":
+        a, b = s * .78, s * .26
+        d.rounded_rectangle((cx - b, cy - a, cx + b, cy + a), radius=int(b * .5), fill=fill)
+        d.rounded_rectangle((cx - a, cy - b, cx + a, cy + b), radius=int(b * .5), fill=fill)
+    else:
+        plane(d, cx, cy, s, fill)
+
+
 def badge(d):
     f = F(POP, 32); s = "Rumah Aspirasi · Arridhan Pranoto"
     w = d.textlength(s, font=f); x = (W - w) / 2 - 30
@@ -117,9 +130,9 @@ def card(im, acc, label, idx, n, source, rnd, last=False):
     # pita kepala
     d.rounded_rectangle((CX0, CY0, CX1, CY0 + 120), radius=36, fill=acc)
     d.rectangle((CX0, CY0 + 60, CX1, CY0 + 120), fill=acc)
-    plane(d, CX0 + 70, CY0 + 60, 34, WHITE)
+    icon(d, CX0 + 70, CY0 + 60, 34, WHITE)
     f = F(ARCH, 32); d.text((CX0 + 120, CY0 + 20), label.upper(), font=f, fill=WHITE)
-    f2 = F(MONO, 24); d.text((CX0 + 122, CY0 + 70), "BOARDING PASS · WARGA CERDAS", font=f2, fill=(255, 255, 255))
+    f2 = F(MONO, 24); d.text((CX0 + 122, CY0 + 70), CFG.get("kicker", "BOARDING PASS · WARGA CERDAS"), font=f2, fill=(255, 255, 255))
     s = f"{idx}/{n}"; fs = F(ANTON, 64)
     d.text((CX1 - 40 - d.textlength(s, font=fs), CY0 + 18), s, font=fs, fill=YEL)
     # perforasi + takik
@@ -139,7 +152,7 @@ def card(im, acc, label, idx, n, source, rnd, last=False):
         d.text((tx, by - 4), "SUMBER", font=F(MONO, 24), fill=acc)
         block(d, tx, by + 30, source, fsrc, INK, CX1 - 50 - tx, 1.28)
     else:
-        d.text((bx + 340, by + 30), "Follow untuk seri berikutnya" if last else "Geser untuk lanjut  >>", font=F(POP, 34), fill=INK)
+        d.text((bx + 340, by + 30), "Follow untuk seri berikutnya" if last else ("Simak sampai akhir" if CFG.get("video") else "Geser untuk lanjut  >>"), font=F(POP, 34), fill=INK)
     return d, CY0 + 160
 
 
@@ -182,7 +195,7 @@ def s_cover(im, s, acc, i, n, rnd):
     wb = d.textlength(b, font=fr); d.text((CX1 - 55 - wb, y - 10), b, font=fr, fill=INK)
     xa = CX0 + 55 + d.textlength(a, font=fr) + 30; xb = CX1 - 55 - wb - 30
     for x in range(int(xa), int(xb) - 60, 22): d.line([(x, y + 120), (x + 10, y + 120)], fill=acc, width=5)
-    plane(d, xb - 40, y + 120, 44, acc)
+    icon(d, xb - 40, y + 120, 44, acc)
     y += 230
     fx = CX0 + 55; colw = (CX1 - CX0 - 110) / 3
     for k, (lab, val) in enumerate(s.get("fields", [])):
@@ -197,6 +210,15 @@ def s_cover(im, s, acc, i, n, rnd):
         y += 160
         if s.get("price_note"):
             y = block(d, CX0 + 58, y, s["price_note"], F(POP, 34), MUTE, 440) + 10
+    if not s.get("price") and CFG.get("video"):
+        # tanpa harga: judul lebih besar, cap di bawah teks (tidak menimpa judul)
+        y = title(d, s["title"], y + 30, INK, 128, 3, 84)
+        if s.get("sub"): y = block(d, CX0 + 55, y + 24, s["sub"], F(POP, 44), (60, 60, 76), CX1 - CX0 - 110)
+        if s.get("stamp"):
+            st = stamp_img(s["stamp"], 110, RED, 8)
+            if y + 30 + st.height < CY1 - STUB - 10:   # hanya bila muat, tidak menimpa teks
+                paste_stamp(im, st, CX1 - st.width - 60, y + 30)
+        return
     y = title(d, s["title"], y + 30, INK, 112, 2)
     if s.get("sub"): block(d, CX0 + 55, y + 34, s["sub"], F(POP, 42), (60, 60, 76), CX1 - CX0 - 110)
     if s.get("stamp"):
@@ -209,35 +231,38 @@ def s_fact(im, s, acc, i, n, rnd):
     y = title(d, s["title"], y, INK, 100, 3)
     y += 24
     if s.get("quote"):
-        fq = F(POP, 44); lines = wrap(d, "“" + s["quote"] + "”", fq, CX1 - CX0 - 170)
+        fq = F(POP, 48 if CFG.get("video") else 44); lines = wrap(d, "“" + s["quote"] + "”", fq, CX1 - CX0 - 170)
         fw = F(POPR, 30); wl = wrap(d, s.get("who", ""), fw, CX1 - CX0 - 170) if s.get("who") else []
-        hq = len(lines) * 58 + 40 + len(wl) * 40 + (10 if wl else 0)
+        hq = len(lines) * int(fq.size * 1.3) + 40 + len(wl) * 40 + (10 if wl else 0)
         d.rounded_rectangle((CX0 + 55, y, CX1 - 55, y + hq), radius=24, fill=(236, 240, 252))
         d.rectangle((CX0 + 55, y, CX0 + 67, y + hq), fill=acc)
         yy = y + 20
-        for ln in lines: d.text((CX0 + 95, yy), ln, font=fq, fill=INK); yy += 58
+        for ln in lines: d.text((CX0 + 95, yy), ln, font=fq, fill=INK); yy += int(fq.size * 1.3)
         for ln in wl: d.text((CX0 + 95, yy + 6), ln, font=fw, fill=MUTE); yy += 40
         y += hq + 30
+    fp = F(POP, 46 if CFG.get("video") else 40)
     for p in s.get("points", []):
-        d.ellipse((CX0 + 60, y + 14, CX0 + 84, y + 38), fill=acc)
-        y = block(d, CX0 + 105, y, p, F(POP, 40), INK, CX1 - CX0 - 165) + 18
+        y += 20 if CFG.get("video") else 0
+        d.ellipse((CX0 + 60, y + 16, CX0 + 86, y + 42), fill=acc)
+        y = block(d, CX0 + 105, y, p, fp, INK, CX1 - CX0 - 165) + 18
 
 
 def s_quiz(im, s, acc, i, n, rnd):
     d, y = card(im, acc, s.get("label", "TEBAK DULU"), i, n, s.get("source"), rnd)
     y = title(d, s["title"], y, INK, 100, 3) + 40
     for k, o in enumerate(s["options"]):
-        fo = F(POP, 40); lines = wrap(d, o[3:] if o[1:3] == ". " else o, fo, CX1 - CX0 - 290)
-        h = max(120, len(lines) * 54 + 40)
+        fo = F(POP, 48 if CFG.get("video") else 40); lines = wrap(d, o[3:] if o[1:3] == ". " else o, fo, CX1 - CX0 - 290)
+        h = max(170 if CFG.get("video") else 120, len(lines) * int(fo.size * 1.35) + 40)
         d.rounded_rectangle((CX0 + 55, y, CX1 - 55, y + h), radius=22, fill=WHITE, outline=(205, 200, 188), width=3)
         d.rounded_rectangle((CX0 + 55, y, CX0 + 175, y + h), radius=22, fill=acc)
         d.rectangle((CX0 + 150, y, CX0 + 175, y + h), fill=acc)
         fl = F(ANTON, 76); L = o[0]
         d.text((CX0 + 115 - d.textlength(L, font=fl) / 2, y + h / 2 - 52), L, font=fl, fill=WHITE)
-        yy = y + (h - len(lines) * 54) / 2 - 4
-        for ln in lines: d.text((CX0 + 205, yy), ln, font=fo, fill=INK); yy += 54
-        y += h + 22
-    if s.get("body"): block(d, CX0 + 55, y + 10, s["body"], F(POP, 38), acc, CX1 - CX0 - 110)
+        lh = int(fo.size * 1.35)
+        yy = y + (h - len(lines) * lh) / 2 - 4
+        for ln in lines: d.text((CX0 + 205, yy), ln, font=fo, fill=INK); yy += lh
+        y += h + (34 if CFG.get("video") else 22)
+    if s.get("body"): block(d, CX0 + 55, y + 10, s["body"], F(POP, 44 if CFG.get("video") else 38), acc, CX1 - CX0 - 110)
 
 
 def s_list(im, s, acc, i, n, rnd):
@@ -248,21 +273,32 @@ def s_list(im, s, acc, i, n, rnd):
     avail = CY1 - STUB - 40 - y
     big = len(items) <= 4
     ft, fb = F(ARCH, 46 if big else 42), F(POPR, 38 if big else 35)
+    gap = 24
+    if CFG.get("video"):
+        if len(items) <= 3: ft, fb = F(ARCH, 56), F(POPR, 46)
+        elif len(items) == 4: ft, fb = F(ARCH, 50), F(POPR, 42)
+        mw = CX1 - CX0 - 215
+        tot = sum(max(len(wrap(d, t, ft, mw)) * int(ft.size * 1.2) + 2 + len(wrap(d, b, fb, mw)) * int(fb.size * 1.3) + 4, 86) for t, b in items)
+        free = avail - 40 - tot - 24 * len(items)
+        if free > 0:
+            gap = 24 + min(free * .6 / max(len(items) - 1, 1), 110); y += int(free * .15)
     for k, (t, b) in enumerate(items):
         d.ellipse((CX0 + 55, y, CX0 + 135, y + 80), fill=col)
         num = str(k + 1); fn = F(ANTON, 56)
         d.text((CX0 + 95 - d.textlength(num, font=fn) / 2, y + 2), num, font=fn, fill=WHITE)
         yy = block(d, CX0 + 160, y + 4, t, ft, INK, CX1 - CX0 - 215, 1.2)
         yy = block(d, CX0 + 160, yy + 2, b, fb, (70, 70, 86), CX1 - CX0 - 215, 1.3)
-        y = max(yy, y + 86) + 24
+        y = max(yy, y + 86) + int(gap)
         if k < len(items) - 1:
-            for x in range(CX0 + 160, CX1 - 55, 18): d.line([(x, y - 12), (x + 8, y - 12)], fill=(210, 204, 190), width=3)
+            ly = y - int(gap / 2)
+            for x in range(CX0 + 160, CX1 - 55, 18): d.line([(x, ly), (x + 8, ly)], fill=(210, 204, 190), width=3)
 
 
 def s_versus(im, s, acc, i, n, rnd):
     d, y = card(im, acc, s.get("label", ""), i, n, s.get("source"), rnd)
     y = title(d, s["title"], y, INK, 92, 2) + 40
-    for key, col, head in (("bad", RED, "KURANG AMAN"), ("good", GREEN, "LEBIH AMAN")):
+    hb, hg = s.get("heads", ["KURANG AMAN", "LEBIH AMAN"])
+    for key, col, head in (("bad", RED, hb), ("good", GREEN, hg)):
         d.rounded_rectangle((CX0 + 55, y, CX0 + 400, y + 62), radius=31, fill=col)
         d.text((CX0 + 80, y + 8), head, font=F(ARCH, 36), fill=WHITE)
         y += 82
@@ -272,8 +308,8 @@ def s_versus(im, s, acc, i, n, rnd):
                 d.line([(CX0 + 66, y + 12), (CX0 + 96, y + 42)], fill=col, width=8); d.line([(CX0 + 96, y + 12), (CX0 + 66, y + 42)], fill=col, width=8)
             else:
                 d.line([(CX0 + 62, y + 28), (CX0 + 78, y + 44), (CX0 + 104, y + 10)], fill=col, width=8)
-            y = block(d, CX0 + 125, y, t, F(POPR, 40), INK, CX1 - CX0 - 185, 1.28) + 18
-        y += 22
+            y = block(d, CX0 + 125, y, t, F(POPR, 44 if CFG.get("video") else 40), INK, CX1 - CX0 - 185, 1.25) + (20 if CFG.get("video") else 18)
+        y += 22 if not CFG.get("video") else 34
 
 
 def s_closing(im, s, acc, i, n, rnd):
@@ -285,26 +321,28 @@ def s_closing(im, s, acc, i, n, rnd):
         yy = y + 22
         for ln in lines: d.text((CX0 + 85, yy), ln, font=fa, fill=(14, 80, 48)); yy += 52
         y += h + 34
-    y = title(d, s["title"], y, INK, 96, 3) + 14
+    y = title(d, s["title"], y, INK, 96, 3) + (34 if CFG.get("video") else 14)
+    v = 1.2 if CFG.get("video") else 1.0
     for o in s.get("options", []):
-        d.rounded_rectangle((CX0 + 55, y, CX1 - 55, y + 76), radius=38, fill=(238, 236, 228))
-        d.text((CX0 + 85, y + 13), o, font=F(POP, 38), fill=INK); y += 92
+        d.rounded_rectangle((CX0 + 55, y, CX1 - 55, y + int(76 * v)), radius=38, fill=(238, 236, 228))
+        d.text((CX0 + 85, y + int(13 * v)), o, font=F(POP, int(38 * v)), fill=INK); y += int(92 * v)
     if s.get("cta"):
         y += 14
-        fc = F(POP, 36); lines = wrap(d, s["cta"], fc, CX1 - CX0 - 170)
-        h = len(lines) * 50 + 40
+        fc = F(POP, 40 if CFG.get("video") else 36); lines = wrap(d, s["cta"], fc, CX1 - CX0 - 170)
+        h = len(lines) * int(fc.size * 1.38) + 40
         d.rounded_rectangle((CX0 + 55, y, CX1 - 55, y + h), radius=24, fill=BLUE)
         yy = y + 20
-        for ln in lines: d.text((CX0 + 85, yy), ln, font=fc, fill=WHITE); yy += 50
+        for ln in lines: d.text((CX0 + 85, yy), ln, font=fc, fill=WHITE); yy += int(fc.size * 1.38)
 
 
 SERIES = ""
+CFG = {}
 TYPES = {"cover": s_cover, "fact": s_fact, "quiz": s_quiz, "list": s_list, "versus": s_versus, "closing": s_closing}
 
 
 def main(cfg_path, out):
-    global SERIES
-    cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True)
+    global SERIES, CFG
+    cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True); CFG = cfg
     SERIES = cfg.get("series", "")
     acc = ACC.get(cfg.get("accent", "red"), RED)
     slides = cfg["slides"]; n = len(slides); paths = []

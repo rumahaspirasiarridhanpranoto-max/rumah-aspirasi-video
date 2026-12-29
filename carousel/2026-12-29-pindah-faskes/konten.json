@@ -1,0 +1,52 @@
+{
+  "seed": 1229, "series": "TIPS SELASA", "accent": "blue", "video": true, "icon": "cross",
+  "kicker": "TIKET PINDAH FASKES · WARGA CERDAS",
+  "slides": [
+    {"type": "cover", "label": "TIPS SELASA", "route": ["LAMA", "BARU"],
+     "fields": [["PESERTA", "JKN"], ["SYARAT", "3 BULAN"], ["AKTIF", "TGL 1"]],
+     "stamp": "PINDAH?",
+     "title": "Mau Pindah Puskesmas BPJS? Cek Dulu",
+     "sub": "Pindah faskes bisa dari HP. Tapi ada aturan yang sering bikin permohonan gagal."},
+
+    {"type": "quiz", "label": "TEBAK DULU", "title": "Sudah Pindah Faskes, Kapan Bisa Berobat di Sana?",
+     "options": ["A. Hari itu juga", "B. Besok paginya", "C. Tanggal 1 bulan berikutnya"],
+     "body": "Tulis A, B, atau C di komentar. Jawabannya di akhir video!"},
+
+    {"type": "fact", "label": "ATURAN 1", "title": "Tunggu Minimal 3 Bulan",
+     "quote": "Pada prinsipnya peserta JKN memang umumnya dapat mengajukan perubahan FKTP setelah terdaftar minimal tiga bulan.",
+     "who": "Rizzky Anugerah, BPJS Kesehatan (Agustus 2026)",
+     "points": ["FKTP = faskes pertama: puskesmas, klinik, atau dokter praktik tempatmu terdaftar.",
+                "Hitungannya sejak terdaftar di faskes yang sekarang."],
+     "source": "detikHealth (2 Agu 2026); Bisnis.com (31 Jul 2026); CNN Indonesia (23 Des 2026)"},
+
+    {"type": "list", "label": "PENGECUALIAN", "title": "Boleh Pindah Tanpa Tunggu 3 Bulan", "tone": "good",
+     "items": [["Pindah domisili", "Kamu pindah tempat tinggal."],
+               ["Ikut keluarga pindah", "Mengikuti anggota keluarga yang pindah rumah."],
+               ["Pindah kerja / tugas dinas", "Pindah tempat kerja atau ditugaskan ke luar daerah."]],
+     "source": "detikHealth (2 Agu 2026); Bisnis.com (31 Jul 2026)"},
+
+    {"type": "list", "label": "LEWAT HP", "title": "Langkahnya di Mobile JKN", "tone": "good", "accent": "green",
+     "items": [["Masuk ke Mobile JKN", "Buka aplikasinya, lalu login."],
+               ["Perubahan Data Peserta", "Ada di halaman utama atau di Menu Lainnya. Pilih peserta."],
+               ["Fasilitas Kesehatan Tingkat I", "Pilih provinsi, kota, lalu faskes baru. Centang \"Perubahan Satu Keluarga\" bila perlu."],
+               ["Simpan & verifikasi", "Klik Simpan, Setuju, lalu masukkan PIN."]],
+     "source": "CNN Indonesia (23 Des 2026); Bisnis.com (13 Sep 2026)"},
+
+    {"type": "versus", "label": "KENAPA GAGAL?", "title": "Sebelum Klik Simpan, Cek Ini",
+     "heads": ["SERING GAGAL", "LEBIH LANCAR"],
+     "bad": ["Iuran masih menunggak: permohonan tidak bisa diproses", "Faskes tujuan kuotanya sudah penuh", "Berharap langsung aktif hari itu"],
+     "good": ["Pastikan status kepesertaan aktif", "Siapkan pilihan faskes lain yang dekat", "Ingat: aktif tanggal 1 bulan berikutnya"],
+     "source": "CNN Indonesia (23 Des 2026); Bisnis.com (13 Sep 2026)"},
+
+    {"type": "list", "label": "TANPA APLIKASI", "title": "Tak Pakai Aplikasi? Masih Bisa", "tone": "good", "accent": "orange",
+     "items": [["WhatsApp PANDAWA", "Layanan chat resmi BPJS Kesehatan: 0811-8165-165."],
+               ["Care Center 165", "Telepon untuk bertanya atau dibantu."],
+               ["Kantor cabang BPJS Kesehatan", "Datang langsung bila perlu dibantu petugas."]],
+     "source": "CNN Indonesia (23 Des 2026); Bisnis.com (13 Sep & 31 Jul 2026)"},
+
+    {"type": "closing", "label": "JAWABAN", "answer": "C. Faskes baru aktif mulai tanggal 1 bulan berikutnya.",
+     "title": "Kenapa Kamu Ingin Pindah?",
+     "options": ["A. Faskes terlalu jauh", "B. Antrean terlalu lama", "C. Baru pindah rumah"],
+     "cta": "Jawab A, B, atau C di komentar. Simpan & kirim ke grup keluarga. Follow untuk tips Selasa berikutnya!"}
+  ]
+}
