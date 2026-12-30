@@ -1,0 +1,25 @@
+{
+ "seed": 17330, "part": 17, "video": true,
+ "assets": "carousel/2026-12-30-rasa-part-17/assets",
+ "slides": [
+  {"type": "hook", "title": "Dokumen aslimu dititipkan? Tercatat rapi", "hl": ["TERCATAT"],
+   "sub": "Di balik layar #3: saat dibantu urus Dukcapil, khusus untuk warga Kota Binjai.", "phone": "home.png", "crop": 28},
+  {"type": "text", "tag": "KENAPA PENTING", "icon": "shield", "title": "KK asli itu berharga", "hl": ["BERHARGA"],
+   "body": "Saat dibantu mengurus dokumen Dukcapil, kadang dokumen asli perlu dibawa ke Disdukcapil. Kamu berhak tahu dokumenmu sedang di mana.",
+   "bullets": ["Diterima tim kapan?", "Sudah di Dukcapil atau belum?", "Kapan kembali ke tanganku?"]},
+  {"type": "phone", "tag": "DOKUMEN ASLIMU", "side": "right", "phone": "fisik.png", "crop": 0,
+   "title": "Dicatat satu per satu", "hl": ["SATU PER SATU"],
+   "points": [["Tanggal diterima", "Saat kamu serahkan ke tim"], ["Label Di Dukcapil", "Saat sudah diserahkan ke dinas"], ["Tanggal kembali", "Saat dokumen kembali ke tanganmu"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "PANTAU STATUS", "side": "left", "phone": "status_top.png", "crop": 28,
+   "title": "Sampai mana urusanmu?", "hl": ["SAMPAI MANA"],
+   "points": [["Diteruskan", "Ke Disdukcapil Kota Binjai"], ["Sedang diproses", "Oleh Disdukcapil"], ["Selesai", "Dokumen siap diambil"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "INGAT YA", "icon": "shield", "title": "Yang perlu kamu tahu", "hl": ["TAHU"],
+   "rows": [["✓", "Dokumen dikembalikan saat urusan selesai"], ["✓", "Bawa nomor tiket saat mengambil"], ["✓", "Perubahan data tetap wajib datang langsung ke Dukcapil"]],
+   "note": "Khusus warga Kota Binjai. RASA masih tahap uji coba."},
+  {"type": "closing", "title": "Apa yang bikin kamu tenang?", "hl": ["TENANG?"],
+   "options": ["A Dokumen dicatat satu per satu", "B Ada nomor tiket", "C Lebih suka urus sendiri"],
+   "cta": "Tulis A/B/C di komentar. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"}
+ ]
+}

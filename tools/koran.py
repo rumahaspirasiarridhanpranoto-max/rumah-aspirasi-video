@@ -19,6 +19,7 @@ konten.json:
     {"type": "closing", "tag": "...", "title": "...", "options": ["A ...", "B ..."], "cta": "..."}
   ]
 }
+Opsional "video": true (30 Des 2026) = untuk video slideshow: footer "simak terus >>" menggantikan "bersambung, geser >>".
 Setiap slide wajib dicek dengan Read (preview.jpg + slide yang padat).
 """
 import json, math, os, random, sys
@@ -113,7 +114,7 @@ def footer(d, i, n):
     y = H - 118
     d.line([(M, y), (W - M, y)], fill=INK, width=2)
     f = F(BITTER, 30, "SemiBold")
-    if i < n: d.text((M, y + 18), "bersambung, geser >>", font=f, fill=RED)
+    if i < n: d.text((M, y + 18), "simak terus >>" if VIDEO else "bersambung, geser >>", font=f, fill=RED)
     s = "dari warga ke kebijakan"
     d.text((W - M - d.textlength(s, font=f), y + 18), s, font=f, fill=GREY)
 
@@ -350,8 +351,13 @@ KIND = {"cover": s_cover, "quiz": s_quiz, "point": s_point, "checklist": s_check
         "versus": s_versus, "closing": s_closing}
 
 
+VIDEO = False
+
+
 def main(cfg_path, out):
+    global VIDEO
     cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True)
+    VIDEO = bool(cfg.get("video"))
     rnd = random.Random(cfg.get("seed", 1)); meta = {"rubrik": cfg.get("rubrik", ""), "edisi": cfg.get("edisi", "")}
     n = len(cfg["slides"]); thumbs = []
     for i, sl in enumerate(cfg["slides"], 1):

@@ -1,0 +1,106 @@
+{
+ "seed": 3012,
+ "video": true,
+ "rubrik": "WASPADA PENIPUAN #5",
+ "edisi": "Rabu, 30 Desember 2026",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Lowongan akhir tahun",
+   "title": "Digaji Cuma Nonton Drama? Tunggu Dulu",
+   "sub": "OJK sudah berkali-kali mengingatkan modus 'tugas nonton' ini. Kenali polanya sebelum kamu transfer sepeser pun.",
+   "ads": [
+    [
+     "DICARI",
+     "Kerja santai dari HP. Cukup nonton drama & iklan, komisi cair tiap hari."
+    ],
+    [
+     "LOWONGAN",
+     "Admin toko. Lamar langsung ke kantor, bawa CV & fotokopi KTP."
+    ]
+   ],
+   "circle": 0,
+   "circle_note": "terlalu enak?"
+  },
+  {
+   "type": "quiz",
+   "tag": "TEBAK DULU",
+   "title": "Disuruh transfer 'deposit' dulu supaya komisi bisa cair. Wajar?",
+   "options": [
+    "A. Wajar, namanya juga modal",
+    "B. Tidak, itu tanda penipuan",
+    "C. Wajar kalau nominalnya kecil"
+   ],
+   "note": "jawabannya di halaman 4"
+  },
+  {
+   "type": "point",
+   "tag": "KATA OJK",
+   "num": "1",
+   "title": "Imbalan besar untuk kerja sepele",
+   "body": "OJK meminta warga mewaspadai penipuan yang menjanjikan imbalan dari kegiatan sepele, mulai dari menonton drama China hingga iklan. Satgas PASTI juga menemukan skema 'pembelian hak cipta film' dengan janji untung setelah menyelesaikan tugas tertentu.",
+   "hl": "Kerja sepele, bayaran besar = sinyal bahaya.",
+   "source": "Sumber: CNBC Indonesia (24/12/2026, mengutip OJK); Katadata (3/12/2026)"
+  },
+  {
+   "type": "point",
+   "tag": "JAWABAN TEBAKAN: B",
+   "num": "2",
+   "title": "Polanya: kasih tugas, lalu minta transfer",
+   "body": "Pelaku menawarkan kerja paruh waktu atau tugas daring lewat aplikasi pesan dan media sosial. Korban lalu diminta mentransfer uang untuk menyelesaikan tugas, dengan iming-iming komisi.",
+   "hl": "Komisi yang dijanjikan tidak pernah dibayarkan.",
+   "box_title": "INGAT",
+   "box": "Pekerjaan asli menggaji kamu, bukan meminta kamu menyetor uang.",
+   "source": "Sumber: Katadata (3/12/2026, data Satgas PASTI & OJK)"
+  },
+  {
+   "type": "checklist",
+   "tag": "TANDA BAHAYA",
+   "title": "Lowongan 'tugas' yang patut dicurigai",
+   "items": [
+    "Ditawari lewat chat atau medsos",
+    "Kerjanya sepele, imbalannya besar dan cepat",
+    "Diminta deposit atau transfer supaya komisi cair",
+    "Didesak cepat transfer tanpa sempat mengecek",
+    "Diminta PIN, kata sandi, atau kode OTP"
+   ],
+   "note": "Satu tanda saja, berhenti.",
+   "source": "Sumber: Katadata (3/12/2026); CNBC Indonesia (24/12/2026)"
+  },
+  {
+   "type": "checklist",
+   "tag": "RUMUS DARI OJK",
+   "title": "Ingat S.T.O.P. sebelum transfer",
+   "items": [
+    "S: Sadari kejanggalan, untung tinggi dan cepat itu janggal",
+    "T: Tahan diri, jangan buru-buru transfer",
+    "O: Observasi, cek legalitas lewat kanal resmi OJK",
+    "P: Proteksi data & dana, jangan beri PIN atau OTP"
+   ],
+   "note": "Tanya legalitas ke Kontak OJK 157.",
+   "source": "Sumber: Katadata (3/12/2026); detikFinance (3/3/2026)"
+  },
+  {
+   "type": "point",
+   "tag": "TERLANJUR TRANSFER?",
+   "num": "3",
+   "title": "Jangan diam, segera lapor",
+   "body": "Hubungi bank atau dompet digitalmu untuk minta pemblokiran, simpan bukti chat dan transfer, lalu laporkan ke iasc.ojk.go.id agar rekening pelaku bisa ditelusuri dan diblokir.",
+   "hl": "Jangan transfer lagi, apa pun alasannya.",
+   "box_title": "KANAL RESMI",
+   "box": "Korban: iasc.ojk.go.id. Aktivitas keuangan ilegal: sipasti.ojk.go.id.",
+   "source": "Sumber: Katadata (3/12/2026); Metro TV (26/12/2026)"
+  },
+  {
+   "type": "closing",
+   "tag": "GILIRANMU",
+   "title": "Pernah dapat tawaran 'kerja nonton' begini?",
+   "options": [
+    "A Pernah, lewat chat",
+    "B Pernah, di media sosial",
+    "C Belum pernah"
+   ],
+   "cta": "Tulis A/B/C di komentar, simpan, lalu kirim ke grup keluarga. Follow untuk Waspada Penipuan Rabu depan."
+  }
+ ]
+}
