@@ -121,3 +121,7 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 29 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - 7724192639798002433 (@dhanafi4, video Suara Warga #2 jalan 7724184381790702866): 'jalan samanhudi bg simpang itu sudah rusak' → dicatat, minta patokan simpang/kelurahan & foto dekat-jauh, akan disampaikan ke dinas terkait. Balasan 7724499139996222216.
 - Windsor tidak mencatat komentar baru lain 27–29 Des.
+
+## 30 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- 7724526495821431553 (@kiandra9571, video Suara Warga #2 jalan 7724184381790702866): 'jalan tengku amir hamja stabat kel. sambirejo, sendang rejo' → Stabat = Kabupaten Langkat, di luar kewenangan Kota Binjai; lapor ke Pemkab Langkat / lapor.go.id dengan nama jalan, patokan, foto. Balasan 7724884805502452498.
+- Windsor tidak mencatat komentar baru lain 28–30 Des.
