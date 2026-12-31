@@ -125,3 +125,10 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 ## 30 Des 2026 pagi (tugas harian, otomatis, maks 5)
 - 7724526495821431553 (@kiandra9571, video Suara Warga #2 jalan 7724184381790702866): 'jalan tengku amir hamja stabat kel. sambirejo, sendang rejo' → Stabat = Kabupaten Langkat, di luar kewenangan Kota Binjai; lapor ke Pemkab Langkat / lapor.go.id dengan nama jalan, patokan, foto. Balasan 7724884805502452498.
 - Windsor tidak mencatat komentar baru lain 28–30 Des.
+
+## 31 Des 2026 pagi (tugas harian, otomatis, maks 5)
+- 7724942741738488596 (@ridhomadhon, video aspal 7723575922950933766): Jl. Raimin & Jl. Takraw, Kel. Timbang Langkat, Binjai Timur → dicatat, minta patokan & foto dekat-jauh. Balasan 7725251049602843393.
+- 7724892941806174983 (@alfaqih.purnama4): Jl. Labu Paya Roba rusak akibat pemasangan pipa PAM → dicatat, minta foto & patokan. Balasan 7725252411061437205.
+- 7725130541515408149 (@balqispulpi, + 7725130049024017173 'sudah ditambal' Teuku Umar): Jl. Kemuning arah Teuku Umar berlubang → dicatat, minta foto. Balasan 7725251689041298196.
+- 7724214025353233173 (@sikitaaa286): Danau Melinjau Binjai Utara → dicatat, minta nama jalan/patokan. Balasan 7725255859227525940.
+- Tidak dibalas (review pemilik): 7724349759192285970 (@raihan_f7: di Kampung Binje ada 'pengutipan 80 rb semeter' agar diratakan — dugaan pungutan, perlu kehati-hatian). Dilewati: 7724525897038529300 (Stabat, sudah dijawab di komentar lain).
