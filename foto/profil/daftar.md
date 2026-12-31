@@ -12,3 +12,4 @@ Kedua foto berlatar polos → cocok untuk remove-background di Canva.
 Pemilik ingin pin NasDem di dada jas tetap terlihat. Canva sering menghilangkannya saat memproses formal_jas.jpg.
 Jika hasil Canva memakai formal_jas.jpg dan pin hilang: tempel ulang dari foto/profil/pin_nasdem_crop.png (potongan asli dari formal_jas.jpg area 688,795–832,928), skala ≈ lebar saku di kartu / 147 px, letakkan tepat di atas saku dada kiri jas (sisi kanan gambar), samakan warna kain (geser rata-rata warna pojok potongan ke warna jas di kartu), tepi diberi mask membulat ber-feather, lalu cek hasil dengan Read.
 Contoh hasil benar: ucapan/2026-12-22-hari-ibu/kartu_final.jpg
+- 2026-12-31 → ucapan Tahun Baru 2027 memakai foto/profil/santai_blazer.jpg (latar dipotong dengan rembg isnet-general-use; hasil lebih bersih dari GrabCut).
