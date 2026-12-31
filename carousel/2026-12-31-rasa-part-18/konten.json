@@ -1,0 +1,26 @@
+{
+ "seed": 18331, "part": 18, "video": true,
+ "assets": "carousel/2026-12-31-rasa-part-18/assets",
+ "slides": [
+  {"type": "hook", "title": "Tak sempat mengetik? Cukup bicara", "hl": ["BICARA"],
+   "sub": "RASA Part 18: rekam suara saat melapor. Khusus untuk warga Kota Binjai.", "phone": "home.png", "crop": 28},
+  {"type": "text", "tag": "KENAPA ADA", "icon": "chat", "title": "Tidak semua lancar mengetik", "hl": ["MENGETIK"],
+   "body": "Ada yang matanya sudah kurang awas, ada yang sedang di jalan, ada juga yang lebih enak bercerita langsung.",
+   "bullets": ["Orang tua & lansia", "Sedang sibuk bekerja", "Ceritanya panjang"]},
+  {"type": "phone", "tag": "CARANYA", "side": "right", "phone": "rekam.png", "crop": 240,
+   "title": "Tekan, lalu ceritakan", "hl": ["CERITAKAN"],
+   "points": [["Tombol Rekam suara", "Ada di form laporan masalah"], ["Maksimal 2 menit", "Cukup untuk menjelaskan"], ["Alamat & foto tetap diisi", "Supaya lokasinya jelas"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "SEBELUM KIRIM", "side": "left", "phone": "rekam_ok.png", "crop": 240,
+   "title": "Dengar dulu, baru kirim", "hl": ["DENGAR"],
+   "points": [["Putar ulang", "Pastikan suaramu jelas"], ["Kurang pas? Hapus", "Lalu rekam lagi"], ["Kirim laporan", "Rekaman ikut terkirim ke tim"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "INGAT YA", "side": "right", "phone": "darurat.png", "crop": 330,
+   "title": "Darurat? Langsung telepon", "hl": ["TELEPON"],
+   "points": [["112", "Layanan darurat"], ["119", "Ambulans gawat darurat"], ["RASA", "Untuk laporan yang diteruskan tim ke dinas"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "closing", "title": "Kamu tim yang mana?", "hl": ["TIM"],
+   "options": ["A Lebih suka mengetik", "B Lebih suka rekam suara", "C Tergantung situasi"],
+   "cta": "Tulis A/B/C di komentar. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"}
+ ]
+}

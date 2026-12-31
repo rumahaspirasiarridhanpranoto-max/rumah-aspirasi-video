@@ -1,0 +1,184 @@
+{
+ "seed": 1231,
+ "series": "CEK FAKTA KAMIS",
+ "glow": [
+  120,
+  78,
+  8
+ ],
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "EDISI MALAM TAHUN BARU",
+   "title": "Pesan Ini Masuk Grup Keluargamu?",
+   "hl": "Grup|Keluargamu?",
+   "sub": "Tiap akhir tahun, pesan berantai yang sama muncul lagi. Cek dulu sebelum diteruskan.",
+   "chat": {
+    "name": "Grup Keluarga Besar",
+    "sub": "diteruskan berkali-kali · ilustrasi",
+    "msgs": [
+     {
+      "t": "text",
+      "txt": "PERTAMINA - Hadiah Tahun Baru. Isi kuesioner, dapat Rp1.500.000!"
+     },
+     {
+      "t": "link",
+      "url": "hadiah-tahunbaru.xyz",
+      "txt": "Klaim hadiah sekarang"
+     }
+    ]
+   },
+   "stamp": "CEK DULU"
+  },
+  {
+   "type": "quiz",
+   "title": "Mana yang HOAKS?",
+   "a": {
+    "name": "Grup Keluarga",
+    "sub": "pesan diteruskan · ilustrasi",
+    "msgs": [
+     {
+      "t": "text",
+      "txt": "Pertamina bagi hadiah tahun baru Rp1,5 juta. Cukup isi kuesioner di link ini."
+     }
+    ]
+   },
+   "b": {
+    "name": "Grup Alumni",
+    "sub": "pesan diteruskan · ilustrasi",
+    "msgs": [
+     {
+      "t": "text",
+      "txt": "Gubernur Jakarta izinkan warga nyalakan knalpot brong saat malam tahun baru 2027."
+     }
+    ]
+   },
+   "foot": "Tulis A, B, atau C (dua-duanya) di komentar! Jawabannya sebentar lagi."
+  },
+  {
+   "type": "scam",
+   "no": "KLAIM 1 · HOAKS",
+   "title": "Pertamina bagi Rp1,5 juta lewat kuesioner?",
+   "chat": {
+    "name": "Grup Keluarga Besar",
+    "sub": "pesan diteruskan · ilustrasi",
+    "msgs": [
+     {
+      "t": "link",
+      "url": "hadiah-tahunbaru.xyz",
+      "txt": "Isi kuesioner, dapat Rp1.500.000"
+     },
+     {
+      "t": "text",
+      "txt": "Bagikan ke 5 grup atau 20 teman supaya hadiah bisa diklaim"
+     }
+    ]
+   },
+   "marks": [
+    [
+     0,
+     "Alamatnya bukan situs resmi Pertamina"
+    ],
+    [
+     1,
+     "Disuruh menyebarkan = ciri pesan berantai"
+    ]
+   ],
+   "fact": "Pesan ini beredar lagi akhir Desember 2026. Versi yang sama tahun lalu dinyatakan hoaks: tautannya bukan milik Pertamina dan mengarah ke pengambilan data. Promo resmi hanya di pertamina.com, @pertamina, dan aplikasi MyPertamina.",
+   "source": "Liputan6 (30/12/2026); Tirto (25/12/2025); Merdeka (29/12/2025)"
+  },
+  {
+   "type": "scam",
+   "no": "KLAIM 2 · HOAKS",
+   "title": "Gubernur izinkan knalpot brong malam tahun baru",
+   "chat": {
+    "name": "Grup Alumni",
+    "sub": "pesan diteruskan · ilustrasi",
+    "msgs": [
+     {
+      "t": "text",
+      "txt": "Resmi! Malam tahun baru 2027 boleh pakai knalpot brong. Siapkan motornya!"
+     }
+    ]
+   },
+   "marks": [
+    [
+     0,
+     "Foto asli, tapi tulisannya sudah diganti"
+    ]
+   ],
+   "fact": "Fotonya asli, narasinya diubah: unggahan awalnya soal kembang api. Gubernur Jakarta Pramono Anung membantah pada 16 Desember 2026: \"Saya enggak pernah mengizinkan siapa pun brang-brong.\"",
+   "source": "IDN Times (24/12/2026); Liputan6 (30/12/2026)"
+  },
+  {
+   "type": "scam",
+   "no": "KLAIM 3 · PERNAH HOAKS",
+   "title": "\"Garis badai\" hantam malam tahun baru",
+   "chat": {
+    "name": "Grup RT",
+    "sub": "pesan diteruskan · ilustrasi",
+    "msgs": [
+     {
+      "t": "text",
+      "txt": "AWAS! Garis badai (squall line) akan menghantam saat malam tahun baru. Jangan keluar rumah!"
+     }
+    ]
+   },
+   "marks": [
+    [
+     0,
+     "Peringatan cuaca tanpa menyebut sumber resmi"
+    ]
+   ],
+   "fact": "Kabar seperti ini beredar pada malam tahun baru lalu dan dipastikan BMKG tidak benar. Bisa muncul lagi. Peringatan dini cuaca yang resmi datang dari BMKG: cek aplikasi InfoBMKG.",
+   "source": "detikNews (31/12/2025); Metro TV (3/1/2026)"
+  },
+  {
+   "type": "checklist",
+   "kicker": "JAWABAN: C, DUA-DUANYA",
+   "title": "4 Tanda Pesan Berantai Patut Dicurigai",
+   "items": [
+    "Hadiah besar cuma dengan isi kuesioner",
+    "Disuruh sebar ke banyak grup dulu",
+    "Foto asli, tapi tulisannya beda dengan sumber aslinya",
+    "Peringatan bencana atau cuaca tanpa sumber resmi"
+   ],
+   "source": "Tirto (25/12/2025); IDN Times (24/12/2026); detikNews (31/12/2025)"
+  },
+  {
+   "type": "steps",
+   "title": "Sebelum Klik Teruskan",
+   "hl": "Teruskan",
+   "items": [
+    [
+     "Cek akun atau situs resminya",
+     "Mis. pertamina.com & MyPertamina untuk promo, InfoBMKG untuk cuaca."
+    ],
+    [
+     "Ketik judulnya + \"cek fakta\"",
+     "Hoaks musiman biasanya sudah dibahas media."
+    ],
+    [
+     "Ragu? Jangan teruskan",
+     "Tanya balik di grup: \"Sumbernya dari mana?\""
+    ],
+    [
+     "Jangan isi data pribadi",
+     "Tautan hadiah palsu bisa dipakai mencuri data."
+    ]
+   ],
+   "source": "Merdeka (29/12/2025); Tirto (25/12/2025); detikNews (31/12/2025)"
+  },
+  {
+   "type": "closing",
+   "title": "Pesan apa yang paling sering mampir?",
+   "options": [
+    "A Hadiah & bantuan",
+    "B Info cuaca & bencana",
+    "C Kabar pejabat",
+    "D Promo belanja"
+   ],
+   "cta": "Jawab di komentar & kirim video ini ke grup keluarga sebelum malam tahun baru. Follow untuk cek fakta tiap Kamis!"
+  }
+ ]
+}
