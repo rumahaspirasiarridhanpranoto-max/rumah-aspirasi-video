@@ -63,3 +63,4 @@ SELESAI: Part 9 — Relawan RASA.
 SELESAI: Part 8 — Janji temu dengan Bapak Arridhan (lihat jam kosong, ajukan, tunggu persetujuan; Senin–Jumat).
 SELESAI: Part 7 — Pantau status laporanmu.
 SELESAI: Part 6 — Lapor masalah lingkungan & bansos/BPJS (sampah ke DLH, drainase/jalan gang ke Perkim, yang besar ke PU, bansos & BPJS ke Dinsos).
+SELESAI: Part 19 — Tanya RASA #3 (panduan 3 langkah & tombol Tutorial). Berikutnya: Part 20 — Di balik layar #4 (tanpa menu internal) atau Tanya RASA #4 bila ada pertanyaan warga di komentar.
