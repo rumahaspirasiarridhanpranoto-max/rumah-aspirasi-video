@@ -1,0 +1,25 @@
+{
+ "seed": 19019, "part": 19, "video": true,
+ "assets": "carousel/2027-01-01-rasa-part-19/assets",
+ "slides": [
+  {"type": "hook", "title": "Nggak jago HP? Cukup 3 langkah", "hl": ["3", "LANGKAH"],
+   "sub": "RASA Part 19: panduan ada di dalam aplikasi. Khusus untuk warga Kota Binjai.", "phone": "home.png", "crop": 28},
+  {"type": "text", "tag": "TANYA RASA #3", "icon": "chat", "title": "Tidak semua terbiasa pakai aplikasi", "hl": ["TERBIASA"],
+   "body": "Banyak warga baru pertama kali memakai aplikasi layanan. Karena itu cara pakai RASA dibuat sesederhana mungkin.",
+   "bullets": ["Pilihan layanan langsung di beranda", "Tidak perlu pandai mengetik", "Panduan ada di dalam aplikasi"]},
+  {"type": "phone", "tag": "SETELAH DAFTAR", "side": "left", "phone": "panduan_langkah.png", "crop": 28,
+   "title": "Langsung disambut panduan", "hl": ["PANDUAN"],
+   "points": [["1 · Pilih layanan", "Urus dokumen, lapor lampu atau jalan"], ["2 · Isi & kirim", "Foto, alamat, cerita singkat"], ["3 · Pantau di HP", "Kabar muncul di menu Notifikasi"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "phone", "tag": "LUPA CARANYA?", "side": "right", "phone": "home.png", "crop": 28,
+   "title": "Tekan tombol Tutorial", "hl": ["TUTORIAL"],
+   "points": [["Pojok kanan atas beranda", "Bisa dibuka kapan saja"], ["Video panduan ±2 menit", "Ada suara penjelasan"], ["Tonton ulang", "Sampai benar-benar paham"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "MASIH BINGUNG?", "icon": "chat", "title": "Ada yang siap membantu", "hl": ["MEMBANTU"],
+   "rows": [["✓", "Tanya ASRI di beranda: syarat KTP, status tiket"], ["✓", "Minta bantuan relawan RASA di kecamatanmu"], ["✓", "Datang langsung ke Rumah Aspirasi"]],
+   "note": "RASA khusus warga Kota Binjai · masih tahap uji coba"},
+  {"type": "closing", "title": "Siapa yang paling perlu panduan ini?", "hl": ["PANDUAN"],
+   "options": ["A Orang tua di rumah", "B Saya sendiri", "C Tetangga atau kerabat"],
+   "cta": "Tulis A/B/C di komentar. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"}
+ ]
+}
