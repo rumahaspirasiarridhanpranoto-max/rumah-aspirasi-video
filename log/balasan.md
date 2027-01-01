@@ -132,3 +132,8 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 - 7725130541515408149 (@balqispulpi, + 7725130049024017173 'sudah ditambal' Teuku Umar): Jl. Kemuning arah Teuku Umar berlubang → dicatat, minta foto. Balasan 7725251689041298196.
 - 7724214025353233173 (@sikitaaa286): Danau Melinjau Binjai Utara → dicatat, minta nama jalan/patokan. Balasan 7725255859227525940.
 - Tidak dibalas (review pemilik): 7724349759192285970 (@raihan_f7: di Kampung Binje ada 'pengutipan 80 rb semeter' agar diratakan — dugaan pungutan, perlu kehati-hatian). Dilewati: 7724525897038529300 (Stabat, sudah dijawab di komentar lain).
+
+## 1 Jan 2027 pagi (tugas harian, otomatis, maks 5)
+- 7725314396763177749 (@ridhomadhon, video aspal 7723575922950933766; + 7725313686688465685 'mau dikirim ke mana fotonya', 7725314289007854357, 7725296030442488597): 'sudah saya kirim ke DM' → terima kasih, foto digabung dengan catatan Jl. Raimin & Jl. Takraw. Balasan 7725627944261370631.
+- 7725282956323586868 (@sikitaaa286): Jl. Danau Melinjo depan Kolam Qitaro, banyak lubang → dicatat, minta foto dekat & jauh. Balasan 7725628923606221575.
+- Windsor tidak mencatat komentar baru lain 29 Des–1 Jan.

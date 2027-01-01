@@ -16,7 +16,9 @@ konten.json:
     {"type": "closing", "tag": "...", "title": "...", "cta": "..."}
   ]
 }
-status baris board: WASPADA (merah) / AMAN (hijau) / "" .  art: cabai, dolar, timbangan, mi, rumah, none.
+status baris board: WASPADA (merah) / AMAN (hijau) / TETAP, NAIK, TURUN (biru/merah/hijau) / "" .
+art: cabai, dolar, timbangan, mi, rumah, pompa (pompa bensin, 1 Jan 2027), lampu (bohlam listrik, 1 Jan 2027), none.
+"video": true di tingkat atas (1 Jan 2027) = untuk video slideshow: tulisan "geser >>" diganti "simak terus".
 Setiap slide wajib dicek dengan Read (preview.jpg + slide yang padat).
 """
 import json, math, os, random, sys
@@ -128,11 +130,14 @@ def hang_tag(base, text, x, y, ang, color=KRAFT):
     return y + t.height
 
 
+VIDEO = False
+
+
 def pager(c, i, n):
     f = F(CAVEAT, 46, "Bold"); s = f"{i}/{n}"
     c.d.text((BX1 - 50 - c.d.textlength(s, font=f), BY0 + 26), s, font=f, fill=CHALK)
     fl = F(CAVEAT, 42, "Bold")
-    if i < n: c.d.text((BX0 + 50, BY1 - 78), "geser  >>", font=fl, fill=CYEL)
+    if i < n: c.d.text((BX0 + 50, BY1 - 78), "simak terus" if VIDEO else "geser  >>", font=fl, fill=CYEL)
     s2 = "dari warga ke kebijakan"; c.d.text((BX1 - 50 - c.d.textlength(s2, font=fl), BY1 - 78), s2, font=fl, fill=CHALK)
 
 
@@ -219,7 +224,33 @@ def art_rumah(d, cx, cy, s):
     d.text((cx + s * .38, cy - s * .38), "fixed? floating?", font=F(CAVEAT, int(s * .12), "Bold"), fill=CBLU)
 
 
-ART = {"cabai": art_cabai, "dolar": art_dolar, "timbangan": art_timbangan, "mi": art_mi, "rumah": art_rumah}
+def art_pompa(d, cx, cy, s):
+    """Pompa bensin kapur: badan, layar angka, selang dan nozel."""
+    x0, x1, y0, y1 = cx - s * .32, cx + s * .12, cy - s * .42, cy + s * .42
+    d.rounded_rectangle((x0, y0, x1, y1), radius=18, outline=CHALK, width=10)
+    d.rectangle((x0 + s * .06, y0 + s * .08, x1 - s * .06, y0 + s * .3), outline=CYEL, width=7)
+    d.text(((x0 + x1) / 2, y0 + s * .19), "Rp", font=F(ANTON, int(s * .13)), fill=CYEL, anchor="mm")
+    d.line([(x0 - s * .06, y1), (x1 + s * .06, y1)], fill=CHALK, width=12)
+    pts = [(x1, y0 + s * .42), (x1 + s * .18, y0 + s * .48), (x1 + s * .24, y0 + s * .2), (x1 + s * .3, y0 + s * .02)]
+    d.line(pts, fill=CHALK, width=9, joint="curve")
+    d.polygon([(x1 + s * .24, y0 + s * .04), (x1 + s * .4, y0 - s * .02), (x1 + s * .42, y0 + s * .06), (x1 + s * .3, y0 + s * .1)], fill=CGRN)
+    d.text((x1 + s * .2, y0 + s * .62), "tetap?", font=F(CAVEAT, int(s * .14), "Bold"), fill=CBLU)
+
+
+def art_lampu(d, cx, cy, s):
+    """Bohlam listrik kapur dengan garis cahaya."""
+    r = s * .26
+    d.ellipse((cx - r, cy - r * 1.3, cx + r, cy + r * .7), outline=CYEL, width=10)
+    d.rectangle((cx - r * .45, cy + r * .7, cx + r * .45, cy + r * 1.2), outline=CHALK, width=8)
+    for k in range(3): d.line([(cx - r * .45, cy + r * (.82 + k * .14)), (cx + r * .45, cy + r * (.82 + k * .14))], fill=CHALK, width=4)
+    d.line([(cx - r * .3, cy - r * .1), (cx, cy - r * .45), (cx + r * .3, cy - r * .1)], fill=CYEL, width=6)
+    for a in range(-150, -20, 26):
+        ax, ay = math.cos(math.radians(a)), math.sin(math.radians(a))
+        d.line([(cx + ax * r * 1.35, cy - r * .3 + ay * r * 1.35), (cx + ax * r * 1.75, cy - r * .3 + ay * r * 1.75)], fill=CYEL, width=7)
+    d.text((cx + r * 1.2, cy + r * .6), "kWh", font=F(CAVEAT, int(s * .14), "Bold"), fill=CBLU)
+
+
+ART = {"pompa": art_pompa, "lampu": art_lampu, "cabai": art_cabai, "dolar": art_dolar, "timbangan": art_timbangan, "mi": art_mi, "rumah": art_rumah}
 
 
 def draw_art(c, kind, cx, cy, s):
@@ -284,7 +315,7 @@ def s_board(base, c, sl, meta, i, n, rnd):
         c.d.text((M + TW, y - 8), price, font=fprice, fill=CYEL, anchor="ra")
         d.text((M, y + 58), sub, font=fsub, fill=(200, 214, 204))
         if st:
-            col = (210, 50, 50) if st.upper() == "WASPADA" else (30, 140, 80)
+            col = {"WASPADA": (210, 50, 50), "NAIK": (210, 50, 50), "TETAP": (52, 78, 184)}.get(st.upper(), (30, 140, 80))
             tw = d.textlength(st, font=fst)
             x0 = M + d.textlength(sub, font=fsub) + 24
             d.rounded_rectangle((x0, y + 58, x0 + tw + 30, y + 100), radius=10, fill=col)
@@ -346,7 +377,8 @@ KIND = {"cover": s_cover, "point": s_point, "board": s_board, "versus": s_versus
 
 
 def main(cfg_path, out):
-    cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True)
+    global VIDEO
+    cfg = json.load(open(cfg_path)); os.makedirs(out, exist_ok=True); VIDEO = bool(cfg.get("video"))
     rnd = random.Random(cfg.get("seed", 1)); meta = {"series": cfg.get("series", "")}
     n = len(cfg["slides"]); thumbs = []
     for i, sl in enumerate(cfg["slides"], 1):

@@ -1,0 +1,19 @@
+{
+  "seed": 20270101, "series": "DUNIA KE DAPUR", "video": true,
+  "slides": [
+    {"type": "cover", "kicker": "Jumat, 1 Januari 2027", "title": "Tahun Baru, BBM Ikut Naik?", "sub": "Kabar BBM dan listrik per 1 Januari untuk warga Sumut, plus cara menjaga dompet tetap tenang.", "art": "pompa"},
+    {"type": "point", "tag": "JAWABANNYA", "title": "Harga BBM ditahan", "body": "Pertamina tidak mengubah harga BBM di SPBU per 1 Januari 2027. Harganya masih sama dengan yang berlaku sejak 2 September 2026.", "note": "isi bensin hari ini = sama seperti bulan lalu", "source": "Sumber: CNBC Indonesia & Bloomberg Technoz (1/1/2027); Metro TV (31/12/2026)", "art": "pompa"},
+    {"type": "board", "tag": "SPBU SUMUT", "title": "Harga BBM hari ini", "unit": "berlaku 1 Januari 2027 · wilayah Sumatera Utara", "rows": [
+      ["Pertalite", "Rp10.000", "BBM subsidi", "TETAP"],
+      ["Biosolar", "Rp6.800", "BBM subsidi", "TETAP"],
+      ["Pertamax", "Rp16.300", "RON 92", "TETAP"],
+      ["Pertamax Turbo", "Rp20.000", "RON 98", "TETAP"],
+      ["Dexlite", "Rp24.200", "solar nonsubsidi", "TETAP"],
+      ["Pertamina Dex", "Rp25.750", "solar nonsubsidi", "TETAP"]],
+      "source": "Sumber: Bloomberg Technoz (1/1/2027); iNews (27/12/2026)"},
+    {"type": "point", "tag": "KABAR YANG BEREDAR", "title": "Pertalite Rp12 ribu? Belum ada keputusan", "body": "Isu kenaikan harga Pertalite sempat ramai jelang tahun baru. Pemerintah menyatakan belum ada keputusan; kebijakan BBM masih ditimbang.", "note": "jangan ikut sebar angka yang belum resmi", "source": "Sumber: CNBC Indonesia (1/1/2027); KatadataOTO (1/1/2027, mengutip Antara)", "art": "timbangan"},
+    {"type": "point", "tag": "LISTRIK", "title": "Tarif Januari belum diumumkan", "body": "Sampai 31 Desember, pemerintah belum mengumumkan tarif listrik Januari–Maret 2027. Selama belum ada pengumuman, PLN masih memakai tarif Oktober–Desember 2026.", "note": "900 VA subsidi Rp605/kWh · 1.300 VA Rp1.444,70/kWh", "source": "Sumber: Metro TV (31/12/2026); Medcom.id (30/12/2026); Industry.co.id (19/12/2026)", "art": "lampu"},
+    {"type": "versus", "tag": "BIAR DOMPET TENANG", "title": "Awal tahun, atur bensin & listrik", "bad": ["Percaya pesan berantai 'BBM naik besok' lalu panik isi penuh", "Menyimpan bensin di jeriken di dalam rumah", "Membiarkan lampu & charger menyala saat tidak dipakai"], "good": ["Cek harga resmi di aplikasi MyPertamina atau situs Pertamina", "Isi secukupnya; rawat tekanan ban & servis rutin", "Matikan yang tak dipakai; cek sisa token sebelum habis"]},
+    {"type": "closing", "tag": "GILIRANMU", "title": "Dompetmu lebih berat di bensin atau listrik?", "cta": "Tulis A: bensin/solar, B: listrik/token, C: dua-duanya. Follow untuk Dunia ke Dapur Jumat depan!", "art": "lampu"}
+  ]
+}
