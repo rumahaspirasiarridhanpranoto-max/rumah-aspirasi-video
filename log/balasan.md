@@ -137,3 +137,6 @@ Format: tanggal kirim | video | comment_id yang dibalas | catatan singkat
 - 7725314396763177749 (@ridhomadhon, video aspal 7723575922950933766; + 7725313686688465685 'mau dikirim ke mana fotonya', 7725314289007854357, 7725296030442488597): 'sudah saya kirim ke DM' → terima kasih, foto digabung dengan catatan Jl. Raimin & Jl. Takraw. Balasan 7725627944261370631.
 - 7725282956323586868 (@sikitaaa286): Jl. Danau Melinjo depan Kolam Qitaro, banyak lubang → dicatat, minta foto dekat & jauh. Balasan 7725628923606221575.
 - Windsor tidak mencatat komentar baru lain 29 Des–1 Jan.
+
+## 2 Jan 2027 pagi (tugas harian, otomatis, maks 5)
+- Tidak ada balasan. Windsor hanya mencatat 1 komentar baru 31 Des–2 Jan: 7725681728786514696 (@wongkamfu25, video BBM 7725668797050260757): info harga gas CNG tetap Rp4.500/lt → bukan pertanyaan, dibiarkan untuk review pemilik.
