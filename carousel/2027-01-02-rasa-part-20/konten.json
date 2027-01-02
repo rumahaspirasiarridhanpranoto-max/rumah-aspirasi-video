@@ -1,0 +1,24 @@
+{
+ "seed": 20020, "part": 20, "video": true,
+ "assets": "carousel/2027-01-02-rasa-part-20/assets",
+ "slides": [
+  {"type": "hook", "title": "Laporanmu dibaca atau cuma numpuk?", "hl": ["NUMPUK?"],
+   "sub": "RASA Part 20 · Di balik layar #4. Khusus untuk warga Kota Binjai.", "phone": "home.png", "crop": 28},
+  {"type": "text", "tag": "DI BALIK LAYAR #4", "icon": "clock", "title": "Laporan baru tidak dibiarkan diam", "hl": ["DIAM"],
+   "body": "Setiap laporan baru yang belum diperiksa membuat HP tim berdering, seperti telepon masuk.",
+   "bullets": ["Berbunyi sampai ada yang membuka", "Notifikasi dikirim ulang tiap menit", "Permintaan ambulans juga begitu"]},
+  {"type": "steps", "tag": "ALURNYA", "title": "Dari HP-mu ke HP tim", "hl": ["HP TIM"],
+   "steps": [["Kamu kirim laporan", "Foto, alamat, cerita singkat"], ["HP tim berdering", "Tanda ada laporan belum disentuh"], ["Diperiksa & diteruskan", "Ke dinas yang berwenang"], ["Kabar masuk ke HP-mu", "Lewat menu Notifikasi"]],
+   "note": "Jujur: tidak semua masalah langsung selesai."},
+  {"type": "phone", "tag": "PANTAU DARI HP", "side": "right", "phone": "notif.png", "crop": 28,
+   "title": "Kabarnya muncul di Notifikasi", "hl": ["NOTIFIKASI"],
+   "points": [["Kode laporan & tanggal", "Setiap tahap tercatat"], ["Catatan dari tim", "Mis. diteruskan ke Dinas Perkim"], ["Ketuk kabarnya", "Lihat riwayat lengkap"]],
+   "caption": "Tampilan aplikasi versi uji coba (mode demo, data contoh)"},
+  {"type": "area", "tag": "KENAPA BEGINI?", "icon": "shield", "title": "Supaya tidak ada yang tercecer", "hl": ["TERCECER"],
+   "rows": [["✓", "Laporan tidak hilang di antara chat"], ["✓", "Tim tahu mana yang belum disentuh"], ["✓", "Kamu tahu laporanmu sampai di mana"]],
+   "note": "RASA khusus warga Kota Binjai · masih tahap uji coba"},
+  {"type": "closing", "title": "Mana yang paling penting buatmu?", "hl": ["PENTING"],
+   "options": ["A Cepat dilihat tim", "B Bisa dipantau sendiri", "C Dua-duanya"],
+   "cta": "Tulis A/B/C di komentar. Follow supaya tidak ketinggalan saat RASA diluncurkan untuk warga Kota Binjai!"}
+ ]
+}
