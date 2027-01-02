@@ -1,0 +1,69 @@
+{
+ "style": "poster",
+ "seed": 102,
+ "video": true,
+ "series": "BINJAI PUNYA CERITA #2",
+ "accent": "green",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Binjai Punya Cerita #2",
+   "title": "Kenapa Binjai berulang tahun tiap",
+   "big": "17 MEI?",
+   "sub": "Tanggalnya bukan dipilih asal. Ada cerita perlawanan di baliknya.",
+   "art": "calendar",
+   "cal_top": "MEI",
+   "cal_big": "17"
+  },
+  {
+   "type": "story",
+   "num": "01",
+   "title": "Berawal dari sengketa tanah",
+   "body": "Tahun 1872, Sultan Deli memberikan konsesi tanah di wilayah Sunggal kepada pengusaha perkebunan asing. Datuk Sunggal dan rakyatnya menolak.",
+   "source": "Sumber: detikSumut, 10 Mei 2026; GNFI, 24 Feb 2023",
+   "art": "tree"
+  },
+  {
+   "type": "story",
+   "num": "02",
+   "title": "Benteng rakyat di Timbang Langkat",
+   "body": "Di bawah pimpinan Datuk Sunggal, rakyat membangun benteng pertahanan di Timbang Langkat, Binjai, untuk menghadapi Belanda.",
+   "source": "Sumber: GNFI, 24 Feb 2023; Jurnal Anthropos Unimed Vol. 3 No. 1, 2017",
+   "art": "fort"
+  },
+  {
+   "type": "number",
+   "big": "1872",
+   "title": "17 Mei: pertempuran sengit",
+   "body": "Pada 17 Mei 1872 terjadi pertempuran sengit antara masyarakat dan Belanda. Peristiwa inilah yang diperingati setiap tahun sebagai Hari Jadi Kota Binjai.",
+   "source": "Sumber: GNFI, 24 Feb 2023; Jurnal Anthropos Unimed, 2017"
+  },
+  {
+   "type": "story",
+   "num": "03",
+   "title": "Bagian dari Perang Sunggal",
+   "body": "Perlawanan ini dikenal sebagai bagian dari Perang Sunggal. Jadi, ulang tahun kota kita lahir dari warga yang mempertahankan tanahnya.",
+   "source": "Sumber: detikSumut, 10 Mei 2026; GNFI, 24 Feb 2023",
+   "art": "monument"
+  },
+  {
+   "type": "story",
+   "num": "04",
+   "title": "Sejarah terus diteliti",
+   "body": "Kajian di Jurnal Anthropos Unimed (2017) menelaah ulang penetapan hari jadi ini dan menekankan tanggal harus berdasar fakta dan data. Sejarah kota kita hidup: boleh dipelajari dan didiskusikan.",
+   "source": "Sumber: Wiwik Lestari, 'Hari Jadi Kota Binjai Dalam Tinjauan Historis', Anthropos Unimed, 2017",
+   "art": "river"
+  },
+  {
+   "type": "closing",
+   "title": "Sekarang kamu tahu",
+   "items": [
+    "17 Mei = Hari Jadi Kota Binjai",
+    "Berawal dari sengketa tanah 1872",
+    "Benteng rakyat di Timbang Langkat"
+   ],
+   "cta": "Tempat bersejarah mana lagi? Tulis di komentar!",
+   "art": "fort"
+  }
+ ]
+}

@@ -13,7 +13,9 @@ konten.json:
     {"type": "closing", "title": "...", "items": ["..."], "cta": "..."}
   ]
 }
-art: tree, river, rambutan, pin, map, monument, tanker (kapal tanker terbakar), pot (panci + tahu tempe), phone (HP + label harga naik), none.
+art: tree, river, rambutan, pin, map, monument, tanker (kapal tanker terbakar), pot (panci + tahu tempe), phone (HP + label harga naik),
+     fort (benteng kayu/pagar runcing + bendera, 2 Jan 2027), calendar (sobekan kalender; isi "cal_top"/"cal_big" di slide, default MEI/17), none.
+Opsi "video": true (2 Jan 2027) -> teks "Geser >>" diganti "Simak terus" (untuk slideshow video bermusik).
 """
 import json, math, os, random, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -70,7 +72,7 @@ def masthead(d, series, acc, i, n):
 def footer(d, i, n, acc):
     d.line([(70, H - 170), (W - 70, H - 170)], fill=INK, width=2)
     f = F(POP, 30)
-    if i < n: d.text((70, H - 150), "Geser  >>", font=f, fill=INK)
+    if i < n: d.text((70, H - 150), NEXT[0], font=f, fill=INK)
     s = "DARI WARGA KE KEBIJAKAN"; d.text((W - 70 - d.textlength(s, font=f), H - 150), s, font=f, fill=acc)
 
 # ---------- ilustrasi ----------
@@ -182,7 +184,32 @@ def art_phone(d, cx, cy, s, acc, rnd):
     d.line([(ax, cy + s * .55), (ax, cy - s * .45)], fill=acc, width=int(s * .09))
     d.polygon([(ax - s * .2, cy - s * .4), (ax + s * .2, cy - s * .4), (ax, cy - s * .7)], fill=acc)
 
-ART = {"phone": art_phone, "tanker": art_tanker, "pot": art_pot, "tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
+def art_fort(d, cx, cy, s, acc, rnd):
+    d.line([(cx - s * 1.3, cy + s * .7), (cx + s * 1.3, cy + s * .7)], fill=INK, width=5)
+    for k in range(-2, 3):  # pohon latar
+        art_tree(d, cx + k * s * .55, cy - s * .35, s * .32, acc, rnd) if k % 2 else None
+    wood = [(122, 82, 48), (104, 68, 40), (140, 96, 58)]
+    x = cx - s * 1.15
+    while x < cx + s * 1.15:
+        w = s * rnd.uniform(.09, .11); top = cy - s * rnd.uniform(.05, .2)
+        d.polygon([(x, cy + s * .7), (x + w, cy + s * .7), (x + w, top), (x + w / 2, top - s * .14), (x, top)], fill=rnd.choice(wood), outline=INK)
+        x += w + 3
+    for yy in (cy + s * .2, cy + s * .5): d.rectangle((cx - s * 1.18, yy, cx + s * 1.18, yy + s * .05), fill=(80, 52, 30), outline=INK)
+    d.rectangle((cx - s * .16, cy + s * .25, cx + s * .16, cy + s * .7), fill=INK)  # gerbang
+    fx = cx + s * .7; d.line([(fx, cy - s * .2), (fx, cy - s * .95)], fill=INK, width=6)
+    d.polygon([(fx, cy - s * .95), (fx + s * .42, cy - s * .85), (fx, cy - s * .72)], fill=acc)
+
+def art_calendar(d, cx, cy, s, acc, rnd, top="MEI", big="17"):
+    d.rounded_rectangle((cx - s * .75 + 14, cy - s * .8 + 16, cx + s * .75 + 14, cy + s * .85 + 16), radius=int(s * .08), fill=(60, 56, 52))
+    d.rounded_rectangle((cx - s * .75, cy - s * .8, cx + s * .75, cy + s * .85), radius=int(s * .08), fill=WHITE, outline=INK, width=5)
+    d.rounded_rectangle((cx - s * .75, cy - s * .8, cx + s * .75, cy - s * .35), radius=int(s * .08), fill=acc, outline=INK, width=5)
+    d.rectangle((cx - s * .72, cy - s * .45, cx + s * .72, cy - s * .35), fill=acc)
+    for k in (-.4, .4):
+        d.rounded_rectangle((cx + k * s - s * .05, cy - s * .95, cx + k * s + s * .05, cy - s * .65), radius=10, fill=INK)
+    f = F(ARCH, int(s * .26)); d.text((cx, cy - s * .58), top, font=f, fill=WHITE, anchor="mm")
+    fb = F(ANTON, int(s * .9)); d.text((cx, cy + s * .25), big, font=fb, fill=INK, anchor="mm")
+
+ART = {"fort": art_fort, "calendar": art_calendar, "phone": art_phone, "tanker": art_tanker, "pot": art_pot, "tree": art_tree, "river": art_river, "rambutan": art_rambutan, "pin": art_pin, "map": art_map, "monument": art_monument}
 
 def text_block(d, x, y, text, f, fill, maxw, gap=1.32):
     for ln in wrap(d, text, f, maxw):
@@ -204,10 +231,14 @@ def source(d, y, s, acc):
     text_block(d, 70, y, s, f, (90, 84, 80), 940, 1.3)
 
 # ---------- slide ----------
+def call_art(art, d, cx, cy, s, acc, rnd, sl):
+    if art == "calendar": art_calendar(d, cx, cy, s, acc, rnd, sl.get("cal_top", "MEI"), sl.get("cal_big", "17"))
+    elif art in ART: ART[art](d, cx, cy, s, acc, rnd)
+
 def s_cover(sl, rnd, acc, meta):
     im = paper(rnd); d = ImageDraw.Draw(im)
     art = sl.get("art", "tree")
-    if art in ART: ART[art](d, W * .5, 560, 300, acc, rnd)
+    call_art(art, d, W * .5, 590 if art == "calendar" else 560, 300, acc, rnd, sl)
     y = 960
     f = F(ARCH, 40); d.text((70, y), sl.get("kicker", "").upper(), font=f, fill=acc); y += 70
     ft = F(LORA, 76, "Bold"); y = text_block(d, 70, y, sl["title"], ft, INK, 940, 1.15)
@@ -222,7 +253,7 @@ def s_story(sl, rnd, acc, meta):
     if sl.get("num"):
         fn = F(ANTON, 300); d.text((60, 250), sl["num"], font=fn, fill=tuple(int(c * .25 + 246 * .75) for c in acc))
     art = sl.get("art", "none")
-    if art in ART: ART[art](d, W * .62, 520, 250, acc, rnd)
+    call_art(art, d, W * .62, 520, 250, acc, rnd, sl)
     y = 880
     ft = anton_fit(d, sl["title"].upper(), 940, 120, maxlines=3)
     for ln in wrap(d, sl["title"].upper(), ft, 940): d.text((70, y), ln, font=ft, fill=INK); y += int(ft.size * 1.22)
@@ -290,8 +321,11 @@ def s_closing(sl, rnd, acc, meta):
 
 LAY = {"cover": s_cover, "story": s_story, "number": s_number, "list": s_list, "closing": s_closing}
 
+NEXT = ["Geser  >>"]
+
 def render(spec, out):
     os.makedirs(out, exist_ok=True)
+    NEXT[0] = "Simak terus" if spec.get("video") else "Geser  >>"
     rnd = random.Random(spec.get("seed", 1)); acc = ACC.get(spec.get("accent", "red"), ACC["red"])
     n = len(spec["slides"]); files = []
     for i, sl in enumerate(spec["slides"], 1):
@@ -304,7 +338,7 @@ def render(spec, out):
         else:
             f = F(POP, 30); s = f"{i}/{n}"
             d.text((W - 70 - d.textlength(s, font=f), H - 150), s, font=f, fill=PAPER)
-            if i < n: d.text((70, H - 150), "Geser  >>", font=f, fill=PAPER)
+            if i < n: d.text((70, H - 150), NEXT[0], font=f, fill=PAPER)
         fn = os.path.join(out, f"slide_{i}.jpg"); im.save(fn, quality=92); files.append(fn)
     th = [Image.open(f).resize((270, 480)) for f in files]
     cols = min(4, n); rows = (n + cols - 1) // cols
